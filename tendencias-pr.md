@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-11-27 13:28 AST
+# Tendencias en Puerto Rico - 2026-11-28 13:16 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [génesis dávila](https://trends.google.com/trending/rss?geo=PR)
-- [donald trump](https://trends.google.com/trending/rss?geo=PR)
-- [lluvia](https://trends.google.com/trending/rss?geo=PR)
-- [corrupción](https://trends.google.com/trending/rss?geo=PR)
-- [manifestación](https://trends.google.com/trending/rss?geo=PR)
-- [amazon](https://trends.google.com/trending/rss?geo=PR)
-- [autoridad de energía eléctrica de puerto rico](https://trends.google.com/trending/rss?geo=PR)
-- [estadio](https://trends.google.com/trending/rss?geo=PR)
-- [best buy](https://trends.google.com/trending/rss?geo=PR)
-- [american eagle](https://trends.google.com/trending/rss?geo=PR)
+- [anthony ramos](https://trends.google.com/trending/rss?geo=PR)
+- [avión](https://trends.google.com/trending/rss?geo=PR)
+- [san juan](https://trends.google.com/trending/rss?geo=PR)
+- [pepe gámez](https://trends.google.com/trending/rss?geo=PR)
+- [demanda judicial](https://trends.google.com/trending/rss?geo=PR)
+- [warriors - trail blazers](https://trends.google.com/trending/rss?geo=PR)
+- [lakers - spurs](https://trends.google.com/trending/rss?geo=PR)
+- [american airlines](https://trends.google.com/trending/rss?geo=PR)
+- [76ers - pacers](https://trends.google.com/trending/rss?geo=PR)
+- [agua](https://trends.google.com/trending/rss?geo=PR)
