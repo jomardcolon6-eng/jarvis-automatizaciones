@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-11-27 15:02 UTC (10:15 AM AST)
+Actualizado: 2026-11-28 14:55 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
-- [This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus](https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/)
-  - Publicado: Fri, 27 Nov 2026 14:48:15 +0000
-- [Wheel-E Podcast: Juiced Scrambler Mini, ALSO pauses e-bikes, more](https://electrek.co/2026/11/27/wheel-e-podcast-juiced-scrambler-mini-also-pauses-e-bikes-more/)
-  - Publicado: Fri, 27 Nov 2026 13:56:48 +0000
-- [Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more](https://electrek.co/2026/11/27/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/)
-  - Publicado: Fri, 27 Nov 2026 13:27:31 +0000
-- [Congress just passed a major e-bike safety law. Here’s what it actually means](https://electrek.co/2026/11/27/congress-just-passed-a-major-e-bike-safety-law-heres-what-it-actually-means/)
-  - Publicado: Fri, 27 Nov 2026 11:24:13 +0000
-- [Review: Volvo’s 2028 XC60/90 PHEVs get 80 miles of EV range, changing the game](https://electrek.co/2026/11/27/review-2028-volvos-xc60-90-phevs-get-80-miles-of-ev-range-changing-the-game/)
-  - Publicado: Fri, 27 Nov 2026 09:57:17 +0000
-- [Amazon main event Black Friday sale now live! Apple, Google, Anker, LEGO, TVs, more](https://9to5toys.com/2026/11/27/amazon-official-black-friday-sale-live-2026/)
-  - Publicado: Fri, 27 Nov 2026 08:02:14 +0000
-- [Roborock RockMow robot mowers up to $2,249 off at best prices, Yozma IN 10 Pro e-dirt bike exclusive new $1,519 low, more](https://electrek.co/2026/11/26/roborock-rockmow-robot-mowers-yozma-in-10-pro-electric-dirt-bike-more/)
-  - Publicado: Thu, 26 Nov 2026 19:00:00 +0000
-- [Tesla deploys 29 mobile Supercharger stalls for Thanksgiving travel rush](https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/)
-  - Publicado: Thu, 26 Nov 2026 17:33:21 +0000
-- [Denver man traps Waymo robotaxis with cones, eggs them at least 30 times](https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/)
-  - Publicado: Thu, 26 Nov 2026 14:36:17 +0000
-- [Thanksgiving 2026 Green Deals Hub: EVs, e-bikes, power stations, tools, appliances, more](https://electrek.co/2026/11/26/thanksgiving-2026-green-deals-hub-evs-e-bikes-power-stations-tools-appliances-more/)
-  - Publicado: Thu, 26 Nov 2026 13:57:45 +0000
-- [These are the e-bike sales you should really care about this Black Friday](https://electrek.co/2026/11/26/these-are-the-e-bike-sales-you-should-really-care-about-this-black-friday/)
-  - Publicado: Thu, 26 Nov 2026 13:31:29 +0000
-- [If I could only use one bike lock, it’d be this: FoldyLock Elite 110 review](https://electrek.co/2026/11/26/if-i-could-only-use-one-bike-lock-itd-be-this-foldylock-elite-110-review/)
-  - Publicado: Thu, 26 Nov 2026 10:22:56 +0000
-- [ChargePoint and PistenBully have a charging plan for ski resorts](https://electrek.co/2026/11/25/chargepoint-and-pistenbully-have-a-charging-plan-for-ski-resorts/)
-  - Publicado: Wed, 25 Nov 2026 22:25:23 +0000
-- [Kia, Lucid, and Volkswagen are slashing EV prices by $10,000+ for Black Friday](https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/)
-  - Publicado: Wed, 25 Nov 2026 21:31:38 +0000
-- [Tesla quietly sets up a company at German machine maker EMAG’s HQ](https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/)
-  - Publicado: Wed, 25 Nov 2026 21:00:40 +0000
+- [Not sold on Tesla Powerwall? There are great battery alternatives out there [update]](https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/)
+  - Publicado: Sat, 28 Nov 2026 14:00:13 +0000
+- [Harbinger scores $340M in latest funding rounds [update]](https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/)
+  - Publicado: Sat, 28 Nov 2026 13:40:00 +0000
+- [Volvo celebrates a half century of electric cars as Elbil turns 50](https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/)
+  - Publicado: Sat, 28 Nov 2026 12:58:18 +0000
+- [IONNA’s got a 50% discount off EV charging over Thanksgiving weekend](https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/)
+  - Publicado: Sat, 28 Nov 2026 00:20:41 +0000
+- [Podcast: Tesla FSD v15, Volvo XC60/90 PHEVs, Porsche Boxster EV, and more](https://electrek.co/2026/11/27/podcast-tesla-fsd-v15-volvo-xc60-90-phevs-porsche-boxster-ev-and-more/)
+  - Publicado: Fri, 27 Nov 2026 20:58:02 +0000
+- [Volvo A40 Electric articulated haul trucks get to work in the UK](https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/)
+  - Publicado: Fri, 27 Nov 2026 20:51:59 +0000
+- [Volkswagen’s new ID. Buzz Beach electric camper goes on sale, starting at over $70,000](https://electrek.co/2026/11/27/vw-id-buzz-beach-ev-camper-goes-on-sale-starting-over-70000/)
+  - Publicado: Fri, 27 Nov 2026 20:28:58 +0000
+- [Zoomlion shows off SIXTY electrified, AI equipment assets at bauma 2026](https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/)
+  - Publicado: Fri, 27 Nov 2026 20:13:56 +0000
+- [World’s largest electric bulk cargo shop packs MASSIVE 23.5 MWh battery](https://electrek.co/2026/11/27/worlds-largest-electric-bulk-cargo-shop-packs-massive-23-5-mwh-battery/)
+  - Publicado: Fri, 27 Nov 2026 19:22:01 +0000
+- [Velotric e-bikes hit new Black Friday lows $760 off, EGO 8-inch cordless auger $449, Greenworks cordless snow blowers, more](https://electrek.co/2026/11/27/velotric-final-black-friday-phase-e-bike-lows-ego-8-inch-cordless-auger-greenworks-snow-blowers-more/)
+  - Publicado: Fri, 27 Nov 2026 19:00:00 +0000
+- [BYD’s flagship electric minivan debuts with a new style and 559 miles of range](https://electrek.co/2026/11/27/byd-whale-flagship-electric-minivan-debuts-559-miles-range/)
+  - Publicado: Fri, 27 Nov 2026 18:40:39 +0000
+- [Prevost unveils Electric coach bus: 600 hp, 540 kWh, 250-mile range](https://electrek.co/2026/11/27/prevost-h3-45-electric-coach-540-kwh-mcs/)
+  - Publicado: Fri, 27 Nov 2026 17:23:17 +0000
+- [Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027](https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/)
+  - Publicado: Fri, 27 Nov 2026 17:18:59 +0000
+- [Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K](https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/)
+  - Publicado: Fri, 27 Nov 2026 17:06:53 +0000
+- [EGO Power+ Nexus 1,400W portable inverter + generator hits new $579 low, Matter Outdoor Smart Plug new $22 low, more](https://electrek.co/2026/11/27/ego-power-nexus-1400w-portable-inverter-generator-matter-outdoor-smart-plug-more/)
+  - Publicado: Fri, 27 Nov 2026 16:16:03 +0000
