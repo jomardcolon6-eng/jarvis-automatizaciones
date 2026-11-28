@@ -1,9 +1,23 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-11-27 17:20 UTC (12:15 PM AST)
+Actualizado: 2026-11-28 16:59 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Turkish Airlines Miles&Smiles program: Complete guide to earning and redeeming miles](https://thepointsguy.com/loyalty-programs/all-about-turkish-miles-smiles/)
+  - Publicado: 2026-11-28T16:00:29.000Z
+- [10 easy-to-earn credit card welcome bonuses](https://thepointsguy.com/credit-cards/10-easiest-credit-card-sign-up-bonuses-to-earn/)
+  - Publicado: 2026-11-28T14:00:46.000Z
+- [Brian Kelly's wallet: My go-to card for earning miles on business expenses](https://thepointsguy.com/credit-cards/brian-kelly-wallet-venture-x-business-worth-it/)
+  - Publicado: 2026-11-28T12:00:06.000Z
+- [Could 5 million Americans a year soon be sailing with MSC Cruises?](https://thepointsguy.com/cruise/msc-cruises-north-american-growth/)
+  - Publicado: 2026-11-28T11:20:06.000Z
+- [BermudAir adds 18 routes, 10 new cities in massive expansion](https://thepointsguy.com/news/bermudair-new-us-caribbean-routes/)
+  - Publicado: 2026-11-27T21:00:13.000Z
+- [Black Friday special: Earn a Southwest Companion Pass by flying just 1 round trip](https://thepointsguy.com/deals/earn-southwest-companion-pass-promotion/)
+  - Publicado: 2026-11-27T20:37:53.000Z
+- [These are some of my favorite travel experiences this year](https://thepointsguy.com/travel/brian-kelly-favorite-trips-2026/)
+  - Publicado: 2026-11-27T18:00:56.000Z
 - [The best business credit cards for the bills behind Small Business Saturday](https://thepointsguy.com/credit-cards/best-business-credit-cards-small-business-saturday/)
   - Publicado: 2026-11-27T16:00:22.000Z
 - [The best Black Friday, Cyber Monday and Travel Tuesday hotel deals in 2026](https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals/)
@@ -20,17 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-11-27T14:00:18.000Z
 - [The best Black Friday deals on luggage, tech and gear in 2026](https://thepointsguy.com/deals/black-friday-shopping-deals/)
   - Publicado: 2026-11-27T13:00:07.000Z
-- [The 5 best credit cards for digital nomads and long-term travelers](https://thepointsguy.com/credit-cards/the-best-credit-cards-for-digital-nomads-and-long-term-travel/)
-  - Publicado: 2026-11-26T20:00:47.000Z
-- [5 tips to maximize rewards and avoid debt this holiday shopping season](https://thepointsguy.com/credit-cards/holiday-shopping-avoid-debt/)
-  - Publicado: 2026-11-26T17:00:33.000Z
-- [Amazing sweet spot or a terrible night's sleep? I tested Wyndham Rewards' new 5,000-point hotel redemptions](https://thepointsguy.com/loyalty-programs/wyndham-rewards-5000-point-hotel-test/)
-  - Publicado: 2026-11-26T15:00:15.000Z
-- [Marriott Bonvoy elite status 'soft landing' policy: How to requalify for status](https://thepointsguy.com/news/expiring-marriott-status/)
-  - Publicado: 2026-11-26T14:00:06.000Z
-- [How I use my Amex Platinum credits to save during the holidays](https://thepointsguy.com/credit-cards/maximize-amex-platinum-credits-holidays/)
-  - Publicado: 2026-11-26T13:00:05.000Z
-- [Long-haul budget airline Norse Atlantic suspends flights, files for bankruptcy](https://thepointsguy.com/news/norse-atlantic-airways-budget-airline-shuts-down/)
-  - Publicado: 2026-11-25T22:18:34.000Z
-- [Is the Citi / AAdvantage Executive Mastercard worth its $695 annual fee?](https://thepointsguy.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard-worth-annual-fee/)
-  - Publicado: 2026-11-25T21:00:23.000Z
