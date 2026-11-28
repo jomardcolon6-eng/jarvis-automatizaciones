@@ -1,9 +1,23 @@
 # Cine estrenos diario
 
-Actualizado: 2026-11-27 14:26 UTC (9:15 AM AST)
+Actualizado: 2026-11-28 14:15 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [An Iconic Hollywood Actor Inspired The Look Of Marvel's Tony Stark](https://www.slashfilm.com/2329913/marvel-tony-stark-look-hollywood-actor-inspiration-errol-flynn/)
+  - Publicado: Sat, 28 Nov 2026 14:00:00 +0000
+- [Dune 3 Will Set A Box Office Record For The Franchise (But It Can't Compete With Doomsday)](https://www.slashfilm.com/2327399/dune-part-three-box-office-preview/)
+  - Publicado: Sat, 28 Nov 2026 12:45:00 +0000
+- [44 Years Later, E.T.'s Most Famous Line Is Still The Greatest Spielberg Quote Ever](https://www.slashfilm.com/2323653/et-most-famous-line-greatest-spielberg-quote/)
+  - Publicado: Sat, 28 Nov 2026 09:10:00 +0000
+- [5 Best New Movies And Shows To Stream This Weekend On Netflix, Prime Video, HBO Max, And More (Nov. 27-29)](https://www.slashfilm.com/2327378/best-movies-tv-shows-streaming-netflix-prime-video-hbo-max-november-27-29/)
+  - Publicado: Fri, 27 Nov 2026 23:00:00 +0000
+- [It's 2026, And I Just Watched Daniel Craig's James Bond Movies For The First Time – These Are My Honest Thoughts](https://www.slashfilm.com/2329744/daniel-craig-james-bond-movies-2026-first-watch-thoughts/)
+  - Publicado: Fri, 27 Nov 2026 19:42:37 +0000
+- [​​Big Changes Are Coming To The DC Universe In 2027](https://www.slashfilm.com/2329230/dc-universe-2027-changes-explained/)
+  - Publicado: Fri, 27 Nov 2026 19:00:00 +0000
+- [Pedro Pascal's New Movie Is A Must-Watch In Theaters (And It's Not Avengers: Doomsday)](https://www.slashfilm.com/2322649/pedro-pascal-movie-must-watch-theaters-not-avengers-doomsday-behemoth/)
+  - Publicado: Fri, 27 Nov 2026 15:00:00 +0000
 - [What Makes Blade Runner 2099's Mercerism Subplot So Relevant [Exclusive]](https://www.slashfilm.com/2328572/blade-runner-2099-mercerism-subplot-explained-showrunner/)
   - Publicado: Fri, 27 Nov 2026 14:00:00 +0000
 - [Everything New On Prime Video In December 2026: Full List Of Movies & TV Shows](https://www.slashfilm.com/2329412/new-prime-video-movies-tv-shows-december-2026/)
@@ -20,17 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Thu, 26 Nov 2026 21:27:11 +0000
 - [Why Mags Flanagan From The Hunger Games: Sunrise On The Reaping Looks So Familiar](https://www.slashfilm.com/2328251/mags-flanagan-the-hunger-games-sunrise-on-the-reaping-actor-lili-taylor/)
   - Publicado: Thu, 26 Nov 2026 17:00:00 +0000
-- [5 Best Book Series To Read If You Like The Hunger Games](https://www.slashfilm.com/2328429/best-book-series-like-the-hunger-games/)
-  - Publicado: Thu, 26 Nov 2026 16:00:00 +0000
-- [The Best Scene In Focker In-Law, According To Director John Hamburg [Exclusive]](https://www.slashfilm.com/2328114/focker-in-law-best-scene-director-john-hamburg/)
-  - Publicado: Thu, 26 Nov 2026 15:00:00 +0000
-- [Blade Runner 2099's Showrunner Had One Perfect Mandate To Keep Pushing Boundaries [Exclusive]](https://www.slashfilm.com/2325755/blade-runner-299-showrunner-mandate-push-boundaries/)
-  - Publicado: Thu, 26 Nov 2026 14:00:00 +0000
-- [Focker In-Law Has A Clever Tropic Thunder Tribute You Probably Missed](https://www.slashfilm.com/2329110/focker-in-law-tropic-thunder-tribute/)
-  - Publicado: Thu, 26 Nov 2026 13:29:26 +0000
-- [The Further Mis-Adventures Of Cliff Booth Doubles Down On A Once Upon A Time In Hollywood Controversy](https://www.slashfilm.com/2328724/the-further-mis-adventures-of-cliff-booth-once-upon-a-time-in-hollywood-controversy/)
-  - Publicado: Thu, 26 Nov 2026 13:00:00 +0000
-- [84 Years Later, Casablanca's Best Line Is Still The Most Romantic Quote In Movie History](https://www.slashfilm.com/2324871/casablanca-best-line-most-romantic-quote-movie-history/)
-  - Publicado: Thu, 26 Nov 2026 09:10:00 +0000
-- [The Hunting Wives Season 2 Review: The Steamy Netflix Drama Hits The Mark Again](https://www.slashfilm.com/2326359/the-hunting-wives-season-2-review-netflix/)
-  - Publicado: Thu, 26 Nov 2026 08:00:00 +0000
