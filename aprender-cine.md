@@ -1,7 +1,11 @@
-# Aprender cine - 2026-11-27 10:49 AST
+# Aprender cine - 2026-11-28 10:42 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Sekonic’s New Light Meter Aims to Bring Incredibly Precise Measurements of Ambient and Artificial Light](https://nofilmschool.com/sekonic-l-878du-light-meter)
+- [10 Christmas Movies That Shaped America's National Identity](https://nofilmschool.com/american-christmas-movies)
+- [All The Holiday Characters and Ideas in the Public Domain](https://nofilmschool.com/holiday-characters-the-public-domain)
+- [5 Family-Gathering Horror Movies to Watch After Dinner](https://nofilmschool.com/family-gathering-horror-movies)
 - [No Film School's Best Black Friday Deals for Filmmakers in 2026](https://nofilmschool.com/best-black-friday-deals-for-filmmakers-in-2026)
 - [Here’s Yet Another Film Emulation Plugin to Spice Up Your Grades in Your Favorite Editors](https://nofilmschool.com/cinemalab-film-emulation-plugin)
 - [100 Thanksgiving Movie Ideas Across All Genres](https://nofilmschool.com/thanksgiving-movie-ideas)
@@ -18,7 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [This Free UK Documentary Fellowship Offers Seed Grants, Mentorship, and a £20,000 Grand Prize](https://nofilmschool.com/free-uk-documentary-contest)
 - [The Most Heartbreaking John Candy Line in 'Planes, Trains and Automobiles' Is Also Its Most Human](https://nofilmschool.com/planes-trains-automobiles-like-me)
 - [In 1983, Shirley MacLaine Delivered a Line About Love That Still Hits Hard Today](https://nofilmschool.com/terms-of-endearment-quote)
-- [5 Cinematography Lessons From the DP Behind David Fincher's 'Fight Club'](https://nofilmschool.com/jeff-cronenweth-fight-club-lessons)
-- [3 Screenwriting Lessons From Thanksgiving Movies](https://nofilmschool.com/screenwriting-lessons-from-thanksgiving-movies)
-- [The Chroma Awards Are Back as ElevenLabs’ Flagship Competition for AI Creators is Live](https://nofilmschool.com/chroma-awards-season-2)
-- [The Panasonic LUMIX GH7 Drops Well Below $2,000 With New Holiday Savings Deal](https://nofilmschool.com/panasonic-lumix-gh7-holiday-savings-deal)
