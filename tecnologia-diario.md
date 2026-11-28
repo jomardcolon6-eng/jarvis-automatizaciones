@@ -1,9 +1,11 @@
 # Tecnología diaria
 
-Actualizado: 2026-11-27 14:30 UTC (9:30 AM AST)
+Actualizado: 2026-11-28 14:19 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+  - Publicado: Sat, 28 Nov 2026 14:00:00 +0000
 - [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
   - Publicado: Thu, 26 Nov 2026 20:03:54 +0000
 - [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)
@@ -32,5 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Wed, 25 Nov 2026 18:11:46 +0000
 - [DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers](https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/)
   - Publicado: Wed, 25 Nov 2026 17:36:51 +0000
-- [Character.AI’s plan to auction off users’ private chats challenged by state AGs](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/)
-  - Publicado: Wed, 25 Nov 2026 17:35:58 +0000
