@@ -1,4 +1,4 @@
-# Ahorro dinero - 2026-11-28
+# Ahorro dinero - 2026-11-29
 
 Fuente: https://www.nerdwallet.com/blog/feed/
 
