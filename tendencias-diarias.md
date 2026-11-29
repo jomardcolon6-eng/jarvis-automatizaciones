@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-11-28
+# Tendencias diarias - 2026-11-29
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-11-28 (UTC)
+Actualizado: 2026-11-29 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-11-28 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>real betis - rayo vallecano</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX_hOjGS5pxDY5BhRFY8hhPCg5RoVbJCzN1DOU8_8UnglCkpmnFeRIPrRayWU</ht:picture>
-			<ht:picture_source>ABC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Betis - Rayo: De la alegría por la Champions a la carrera por volver a disputarla</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/betis-rayo-alegria-champions-carrera-volver-disputarla-20261128073248-nts.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX_hOjGS5pxDY5BhRFY8hhPCg5RoVbJCzN1DOU8_8UnglCkpmnFeRIPrRayWU</ht:news_item_picture>
-				<ht:news_item_source>ABC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Betis-Rayo: el Betis llega con cuatro bajas por lesión</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tufutbolero.com/novedades/betis-rayo-el-betis-llega-con-cuatro-bajas-por-lesion-fcf0d0</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2H9nmPoUYwwv988NCG0xAcJpiYnTkhOnVoi-jkGFDrPv8dpVAjb9jl-SlP4o</ht:news_item_picture>
-				<ht:news_item_source>Tu Futbolero</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Nos visita el Rayo Vallecano. – Historia bética</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.manquepierda.com/historiarealbetis/nos-visita-el-rayo-vallecano-12/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWhmmeyDaXz8QdhCUYKIdbqUXQWQFFHkxp9vwzVq7mn4O_BfxDuh5YLtwtuEA</ht:news_item_picture>
-				<ht:news_item_source>Manquepierda</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>betis vs rayo</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Real Betis vs Rayo Vallecano: Spanish La Liga stats &amp; head-to-head</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/live/c6reg91ewxqqt</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Betis-Rayo preview: Betis arrive with four injury absences</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tufutbolero.com/en/news/betis-rayo-preview-betis-arrive-with-four-injury-absences-fcf0d0</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzw3Zx2D-bE2Ryk82OvddJTSSBksrhtsJQnvcI4gd_KfqIc-gtc4xjv26_HWk</ht:news_item_picture>
-				<ht:news_item_source>Tu Futbolero</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>🚨 Pellegrini makes 6 changes: Betis XI against Rayo Vallecano</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/soccer/articles/pellegrini-makes-6-changes-betis-114200432.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzKCBhZqeFXEJA4JTGzzHf449IaGusl5FwMvlG-DKcMKJpqFcDiImQrJwQ4o4</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>ai encryption</title>
+			<title>valencia c. f. - osasuna</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo</ht:picture>
-			<ht:picture_source>The Guardian</ht:picture_source>
+			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA</ht:picture>
+			<ht:picture_source>ESPN Deportes</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn</ht:news_item_title>
+				<ht:news_item_title>Javier Aguirre: no he perdido el hambre de ganar en España</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://espndeportes.espn.com/futbol/espana/nota/_/id/17573340/javier-aguirre-valencia-vs-osasuna-sin-perder-hambre-ganar</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA</ht:news_item_picture>
+				<ht:news_item_source>ESPN Deportes</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Can AI crack encryption?</ht:news_item_title>
+				<ht:news_item_title>Sato, otra vez fuera de la lista del Valencia ante Osasuna</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6kYqLMa1PvSFY1DZAtmUhx0JDZpOnUSn6h2wi_4UBFt6Hsj94yghJIQXedjA</ht:news_item_picture>
-				<ht:news_item_source>Financial Times</ht:news_item_source>
+				<ht:news_item_url>https://www.tufutbolero.com/novedades/sato-otra-vez-fuera-de-la-lista-del-valencia-ante-osasuna-e6c4d4</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjkry6jUcyGPzOfMqYBhXPfjoicAPilxroDYUiwVrFBzC5EYQldTetW48pohs</ht:news_item_picture>
+				<ht:news_item_source>Tu Futbolero</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>AI on brink of making online security useless, mathematicians fear</ht:news_item_title>
+				<ht:news_item_title>El Valencia CF vota cambio en Mestalla, Osasuna continuidad: Alineaciones probables</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL67eyxBc8KOXpw7nk-APdkpVCDiSVs6Dr38c_EtXGCRGHtFdl98JJcy1sMpg</ht:news_item_picture>
-				<ht:news_item_source>The Times</ht:news_item_source>
+				<ht:news_item_url>https://www.eldesmarque.com/futbol/liga-1a-division/20261129/valencia-cf-mestalla-osasuna-continuidad_18_020842343.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJTGBvIzuk1Z2_cdeaZRbVZKcM-dYoL4qhZLqNv05tYsXp-eZ1o-y8buX5wSk</ht:news_item_picture>
+				<ht:news_item_source>El Desmarque</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>college football playoff</title>
-			<ht:approx_traffic>50000+</ht:approx_traffic>
+			<title>valencia vs osasuna</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfnnRp_QuLGGnIs-2F3kgdfXdyXQoqSntbJrimG4SCRAm6syAX2X5MeB1vKbU</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
+			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHnaC-tgBljK0sOhm2fVATLG8b1WlxPUV8LecfyoE1yltfEKPrh2CXqdsB3I</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>What rivalries have the biggest stakes? Connelly looks at the end of the season</ht:news_item_title>
+				<ht:news_item_title>How to watch Osasuna vs. Valencia in the U.S.: TV channel and streaming options for November 29</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/college-football/story/_/id/50595179/connelly-rivalry-week-stakes-preview</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfnnRp_QuLGGnIs-2F3kgdfXdyXQoqSntbJrimG4SCRAm6syAX2X5MeB1vKbU</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7820189/2026/11/29/osasuna-vs-valencia-stream-how-to-watch-la-liga-nov-29/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHnaC-tgBljK0sOhm2fVATLG8b1WlxPUV8LecfyoE1yltfEKPrh2CXqdsB3I</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Week 13 college football odds, storylines: Best bets for Michigan-Ohio State and the weekend&apos;s other big games</ht:news_item_title>
+				<ht:news_item_title>Coventry vs Ipswich Town: Team Corners</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/college-football/betting/article/week-13-college-football-odds-storylines-best-bets-for-michigan-ohio-state-and-the-weekends-other-big-games-151948923.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMykENKJii3KgG2R9YlQQoC-Z_DEomS8rmkTOx_819X6MywJUflqok7J-fZk</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.coinbase.com/en-sg/predictions/event/KXEPLTCORNERS-26DEC01COVIPS</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtlv4wEEHi8uXNCTHBBIdZ2rUZtVp8OMhJgUFnLMqb2UJJQ1_wRphySbCj_fc</ht:news_item_picture>
+				<ht:news_item_source>Coinbase</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>College football schedule 2026: What to watch in Week 13, TV channels, streaming, Saturday kickoff times</ht:news_item_title>
+				<ht:news_item_title>Aguirre: “We want to win at Mestalla and give the fans something to cheer about”</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbssports.com/college-football/news/college-football-schedule-2026-rivalry-week-13-tv-channels-streaming-saturday-kickoff-times/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsUlWv8ouRBpV9RoMHDLv2K7CbIFDaslTZkh2GjnONRZ6qEQ3gFsxPMx364H0</ht:news_item_picture>
-				<ht:news_item_source>CBS Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>jerry jones brian schottenheimer cowboys</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxP2DRj-nxvEn0zvz11GQXJqEQID0ueltf746pXBulm-gDv-eHyvl5TrVZmzg</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Jerry Jones backs Schottenheimer despite &apos;damning setbacks&apos; in loss</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50608969/cowboys-jerry-jones-backs-coach-damning-setbacks</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxP2DRj-nxvEn0zvz11GQXJqEQID0ueltf746pXBulm-gDv-eHyvl5TrVZmzg</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Cowboys news: Jerry Jones will ‘question everything’ after Eagles loss</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-everything-120000593.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ZVdcuWPTNefdlJJIfpHfPNuPbOmZHTLXasrvbjLXceMSaReaQ5vWs1wuUT4</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Jerry Jones hits out at Cowboys’ ‘damning setbacks’ after latest meltdown</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/sport/2026/nov/27/dallas-cowboys-jerry-jones-brian-schottenheimer</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ3pv2NXvLGH9vYz0Wdt6eth7bkG9q2vRqxbczXstwJ8-AcxRnuQXantcdfnY</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://www.valenciacf.com/press-conference-aguirre-osasuna-mestalla</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIVSJ4SnW1P7iNNGDmnooZ70NiZs-kFI4A5JZqtOe3hyruPbGN6rWaSvme154</ht:news_item_picture>
+				<ht:news_item_source>Valencia CF</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>usaid</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-2I0FyAIa4XLOym81BAkeLG8f8rwijbJS6pefLm4pefSLI3T7Is-mf2PPwlg</ht:picture>
-			<ht:picture_source>Devex</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>USAID files go public, igniting a firestorm over disinformation work</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.devex.com/news/usaid-files-go-public-igniting-a-firestorm-over-disinformation-work-113981</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-2I0FyAIa4XLOym81BAkeLG8f8rwijbJS6pefLm4pefSLI3T7Is-mf2PPwlg</ht:news_item_picture>
-				<ht:news_item_source>Devex</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Shaheen, Meeks Demand Answers on Administration’s Selective Release of USAID &quot;Files&quot;</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.foreign.senate.gov/press/dem/release/shaheen-meeksdemand-answers-on-administrations-selective-release-of-usaid-files</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRXhIlTB4o5j4VvvgXbjsaMLHjdDFD8gufi_RV2IuUn4THVCzcM_gwSEiWSY</ht:news_item_picture>
-				<ht:news_item_source>U.S. Senate Committee on Foreign Relations (.gov)</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>USAID&apos;s goal was to silence views it didn&apos;t like: Gregg Jarrett</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.foxnews.com/video/6408974519112</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4RPhibSPMvlYG65X5ZP-YcLVxTNy2xsS90aRE-Bzzyw0vMML1EvIsvi_WD90</ht:news_item_picture>
-				<ht:news_item_source>Fox News</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>delcy rodríguez</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqGmQxI3juphrBpPyrCc5mcWSoR_ZH25fe7dRu4wrFnQNV2Ubzxd60Cvq2xco</ht:picture>
-			<ht:picture_source>Instagram</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Jefa de Estado lidera actos por el Día de la Aviación Militar Bolivariana La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, lideró este viernes, desde el Palacio de Miraflores, actos con motivo de los 106 años del Día de la Aviación Mili</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.instagram.com/p/DgQ-2pci6af/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqGmQxI3juphrBpPyrCc5mcWSoR_ZH25fe7dRu4wrFnQNV2Ubzxd60Cvq2xco</ht:news_item_picture>
-				<ht:news_item_source>Instagram</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Delcy Rodríguez ordena a las Fuerzas Armadas de Venezuela crear un comando de drones y sistemas no tripulados</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.eltiempo.com/mundo/venezuela/delcy-rodriguez-ordena-a-las-fuerzas-armadas-de-venezuela-a-crear-un-comando-de-drones-y-sistemas-no-tripulado-3605038</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzU3a_VNTSQnZOWlD20qROdXrYA6GB_7p3Tz87CEGWp0Wg4D8mKV0Q6LSqfxU</ht:news_item_picture>
-				<ht:news_item_source>El Tiempo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Jefa de Estado crea el Comando de Sistemas No Tripulados de la FANB</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>http://ciudadccs.info/publicacion/54420</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoHWC5t9dkP81QA3mCU4bt4ItuOhz3n3BobRvOg5q0D7mmt5eRhNKEuTopuAI</ht:news_item_picture>
-				<ht:news_item_source>CiudadCCS</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>epicentro</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnzbC7-DYoWaT_6Xw2QJhtk3unVnENCQ6hyykKL94PNCU01KEt3LceBHuvkDg</ht:picture>
-			<ht:picture_source>El Comercio Perú</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Temblor en EE.UU. EN VIVO hoy, 26 de noviembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-25-y-26-de-noviembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnzbC7-DYoWaT_6Xw2QJhtk3unVnENCQ6hyykKL94PNCU01KEt3LceBHuvkDg</ht:news_item_picture>
-				<ht:news_item_source>El Comercio Perú</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Temblor en California EN VIVO hoy, 26 de noviembre 2026 - hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-25-y-26-de-noviembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5vl6rjuuOHVYjYZlh51v12QBQz5C_onsKFju2w-1-S1xF2wbJG2HynrNW7-I</ht:news_item_picture>
-				<ht:news_item_source>El Comercio Perú</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Temblor en EE.UU. EN VIVO hoy, 27 de noviembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-27-y-28-de-noviembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB0Rw38OsrOmb1KCdKonvLVFiI8bJJk2tD1V0bF6WaQCrpH9iKjDagJjoRAHw</ht:news_item_picture>
-				<ht:news_item_source>El Comercio Perú</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>lincoln city vs wolves</title>
+			<title>catherine, princess of wales</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
+			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-XCG44RoodLm_QECeltdqipj8PE8uQKn6CsXIBG7Ck7ENrwoOEPiB_CLXRRQ</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Lincoln City v Wolverhampton Wanderers: Championship stats &amp; head-to-head</ht:news_item_title>
+				<ht:news_item_title>Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/live/c3n0lgw017rlt</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
+				<ht:news_item_url>https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-XCG44RoodLm_QECeltdqipj8PE8uQKn6CsXIBG7Ck7ENrwoOEPiB_CLXRRQ</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Peixoto | &apos;We have to be ready to fight for the three points&apos; | Men&apos;s First-Team | Latest News</ht:news_item_title>
+				<ht:news_item_title>Princess Kate’s new film talks about cancer and mortality. Here’s what to know.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wolves.co.uk/news/mens-first-team/20261127-peixoto-we-have-to-be-ready-to-fight-for-the-three-points/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWIwv4U4Oi1D9eu9ixClDNZ9CnAGi0BZjHe2nNYNP8ouJuHBDkCIyyF5uTn3A</ht:news_item_picture>
-				<ht:news_item_source>Wolverhampton Wanderers FC</ht:news_item_source>
+				<ht:news_item_url>https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Fdk3nD7U63kXr430mPOQgFjvi1WXDNHYRnGKl4kTwkSSejPA2OaLTgsph7U</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Match guide | Imps v Wolves</ht:news_item_title>
+				<ht:news_item_title>Princess of Wales documentary Heal charts ‘pilgrimage’ after cancer treatment</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.weareimps.com/news/match-guide-imps-v-wolves</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg6sf-hVlCuxAmWi94WoR9UFL0ZW79vvm8aJVEUU2RXaq5tN0809xrxpUiC40</ht:news_item_picture>
-				<ht:news_item_source>Lincoln City Football Club</ht:news_item_source>
+				<ht:news_item_url>https://www.theguardian.com/uk-news/2026/nov/27/catherine-princess-of-wales-heal-documentary-cancer</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXT8PGgkCLlXVJwDrYfei9ifsd6sgKkbdGeOFWCfsLrCtGqBVG5iTc8SL-_Ys</ht:news_item_picture>
+				<ht:news_item_source>The Guardian</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>mega millions</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<title>anna faris</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 28 Nov 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-SrxFdQNuYzvqMbrV9gTQ9mY1pCPYfY3w3RgJ8QvEHxV8hOMdjtOzXKJF_6g</ht:picture>
-			<ht:picture_source>ABC10</ht:picture_source>
+			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50</ht:picture>
+			<ht:picture_source>People.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Did anyone win the Mega Millions $673M jackpot? Winning numbers for Friday, Nov. 27</ht:news_item_title>
+				<ht:news_item_title>Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.abc10.com/article/news/nation-world/mega-millions-645m-jackpot-winning-numbers-friday-nov-27/507-3b5db7a7-900d-4bc5-b846-c12844496a6c</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-SrxFdQNuYzvqMbrV9gTQ9mY1pCPYfY3w3RgJ8QvEHxV8hOMdjtOzXKJF_6g</ht:news_item_picture>
-				<ht:news_item_source>ABC10</ht:news_item_source>
+				<ht:news_item_url>https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Mega Millions Jackpot Rises To $673 Million—Here’s What The Winner Could Take Home</ht:news_item_title>
+				<ht:news_item_title>Today’s famous birthdays list for November 29, 2026 includes celebrities Anna Faris, Howie Mandel</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.forbes.com/sites/siladityaray/2026/11/25/mega-millions-jackpot-rises-to-673-million-heres-what-the-winner-could-take-home/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkvfhCRFSNx3kcPaCog6hFIFjur_whlefWm26SNlvwCu-SdQM0GFe-nyP77dE</ht:news_item_picture>
+				<ht:news_item_url>https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk1l2aQHleK2p6mNm7SpJtqEMSmxJa0dngp8h5jO9J9wpCUXTe-Z1JGW-NzGo</ht:news_item_picture>
+				<ht:news_item_source>Cleveland.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>A Day of Hollywood Greatness, Celebrating November 29 Birthdays</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/videos/day-hollywood-greatness-celebrating-november-105900241.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPJVd4RHPeNQIXitnD2RGMFVA2kmyajkETSpycd02kVu__jIeightLV2cgxHM</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jurickson profar</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhgKJWSvs1tk0abGMphqtuL62Wc1Kx-pZyvdPhBVfyAZ_rx8tMeQvczgAYUow</ht:picture>
+			<ht:picture_source>Forbes</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Braves Land 3-Year Outfielder After Jurickson Profar Update</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.forbes.com/sites/peterchawaga/2026/11/28/braves-land-3-year-outfielder-after-jurickson-profar-update/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhgKJWSvs1tk0abGMphqtuL62Wc1Kx-pZyvdPhBVfyAZ_rx8tMeQvczgAYUow</ht:news_item_picture>
 				<ht:news_item_source>Forbes</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>PA Lottery ticket worth $100,000 sold in Luzerne County</ht:news_item_title>
+				<ht:news_item_title>Braves&apos; Michael Helman: Goes to Atlanta on minors deal</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.2822news.com/news/pa-lottery-ticket-worth-100000-sold-in-luzerne-county/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlGUrXk3I_kmt30vKapYAgJgHWr-Gfb9TTYy66fhkYB5gOeadH4OtdDyIbRJ0</ht:news_item_picture>
-				<ht:news_item_source>28/22 News</ht:news_item_source>
+				<ht:news_item_url>https://www.cbssports.com/fantasy/baseball/news/braves-michael-helman-goes-to-atlanta-on-minors-deal/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iNUZe3vMUHksUzV48_yojb9Rv3zaGY5kvvV1Q2bCQJ11VazacsLKdePbiPc</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Atlanta Braves Suddenly Sign 30-Year-Old Utilityman Before MLB Lockout</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/mlb/articles/atlanta-braves-suddenly-sign-30-200101919.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaDJE7pX6jOt7dNRMSUeY4nNhIjayMes8_dFwb_4wvNgGG7UBhPpCCsRvtfaU</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>gasoline</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGv7xPtZdhm7F8wP8RDs8EiGmUkEEzxIxPSD7TMWLSBOHn-oAccBOV5eriN2I</ht:picture>
+			<ht:picture_source>The Jerusalem Post</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Israel&apos;s gasoline prices to drop by 24 agorot, remain above prewar levels</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.jpost.com/business-and-innovation/article-916459</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGv7xPtZdhm7F8wP8RDs8EiGmUkEEzxIxPSD7TMWLSBOHn-oAccBOV5eriN2I</ht:news_item_picture>
+				<ht:news_item_source>The Jerusalem Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Israeli Gas Prices to Drop by 3 Percent Starting Tuesday</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.haaretz.com/israel-news/business/economy-finance/2026-11-29/ty-article/.premium/israeli-gas-prices-to-drop-3-percent-starting-tuesday/000001a2-268a-d41a-abaf-36ffec710000</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-AZ_FrsrstuJ1aE8OQHUnIv6iwjRguRvaNYnvVeXcpxJ_OUOs2Fjm7OCinwM</ht:news_item_picture>
+				<ht:news_item_source>Haaretz</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>From midnight tomorrow: Gasoline price to fall by 24 agorot per liter</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.israelnationalnews.com/news/437352</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ9DZIbrQ5p34NejdUXZH_mY4WuP2QkZ2eLfwW5w_CXjfzLqMEWr7dk7lV04c</ht:news_item_picture>
+				<ht:news_item_source>Israel National News</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>heather dinich</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiIcpV9egvthwPuErkvGZ69WyWBkMDp_T7fwkbL4EASuCNqwxNAtsDrEHBeew</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Tennessee leapfrogs Alabama, and we can stop screaming at the committee (for a moment) - The Athletic</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7810655/2026/11/24/college-football-playoff-rankings-alabama-tennessee/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiIcpV9egvthwPuErkvGZ69WyWBkMDp_T7fwkbL4EASuCNqwxNAtsDrEHBeew</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Making sense of the CFP rankings, from Alabama&apos;s drop to Big Ten woes and Group of Six mysteries</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://apnews.com/article/cfp-rankings-alabama-4b0cc167af2b29fc34ec0683cc4f3b52</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hoMW5lNR1Y4CSNPBv4gUy5GTdJFvRwN3ItdwcPrCNyHnJE2QCTFVpLdWS5I</ht:news_item_picture>
+				<ht:news_item_source>AP News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>What they’re saying about Alabama’s College Football Playoff chances</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.al.com/alabamafootball/2026/11/what-theyre-saying-about-alabamas-college-football-playoff-chances.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSNkkLe6lF6kE92k3bU6B84BPbF018YoK8JKsLiqC-A_5x0PdAJetED_plb5s</ht:news_item_picture>
+				<ht:news_item_source>AL.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>bbc football</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIuNkF9frN-Zs6eXiUVCHDMH7ne7lFCd1iU1FVPNyRDQGeKS9HzAE87k9jqP0</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Leeds United: How Daniel Farke&apos;s side got fans dreaming of Europe</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bbc.com/sport/football/articles/c60rk07wp22vo</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIuNkF9frN-Zs6eXiUVCHDMH7ne7lFCd1iU1FVPNyRDQGeKS9HzAE87k9jqP0</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Daniel Farke addresses Elland Road Europe songs after dominant win over Coventry City</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.leedsunited.com/en/news/daniel-farke-addresses-elland-road-europe-songs-after-dominant-win-over-coventry-city</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwdEaa0ZwqYD_7VxGRTp8QQRnfp3qu-sZHXT3iTxcrY0KSoKEhF_t2HK3BmVo</ht:news_item_picture>
+				<ht:news_item_source>Leeds United | Official Website</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Paul Robinson got it badly wrong, Daniel Farke answers &apos;huge Leeds concern&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/articles/paul-robinson-got-badly-wrong-181133462.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTukIgJiHPwxqkJcQw1rfwl8XD6RyKFRn_78BgkswbeoXbZhzM6qxfVPRvTbAI</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>warren buffett bear market advice</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U</ht:picture>
+			<ht:picture_source>The Motley Fool</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U</ht:news_item_picture>
+				<ht:news_item_source>The Motley Fool</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>If the AI Stock Crash Is Just Beginning, Warren Buffett Says This Is the Warning Investors Should Remember</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://247wallst.com/investing/2026/11/26/if-the-ai-stock-crash-is-just-beginning-warren-buffett-says-this-is-the-warning-investors-should-remember/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP3azUHqlEuTLOKq1fv_aFX4-FKlVL7twWW8qTxCEiX9D_BmZZkY9bq-YR9ws</ht:news_item_picture>
+				<ht:news_item_source>24/7 Wall St.</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>S&amp;P 500 Doubled in 5 Years After the 2000-2002 Bear Market</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.heygotrade.com/en/news/sp-500-doubled-5-years-after-2000-2002-bear-market/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9eH0qUePWiXVG4FYcq78rG_wpF9HyDjIEjxyzQUq5QTnzDctEu0ve13dGK0</ht:news_item_picture>
+				<ht:news_item_source>Gotrade</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>motogp</title>
+			<ht:approx_traffic>10000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 29 Nov 2026 04:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Marc Marquez broke his arms, shoulders and feet becoming MotoGP’s GOAT. He kept coming back - The Athletic</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7816550/2026/11/27/marc-marquez-motogp-retirement/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>&apos;It is unbelievable what he has achieved&apos; – F1 drivers pay tribute to retiring MotoGP legend Marc Marquez</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGYAGXwba78q6ct9OBv9grHFK43U5vShCaW5cSGpXQUr9Znnr1geg6l0N6Ko</ht:news_item_picture>
+				<ht:news_item_source>Formula 1</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Marc Marquez announces retirement from MotoGP</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHmMM8FdIsJZgHQzZYcALYbDZRPrLK7Fdiu8M0DRuLhVGBMbyqk-IBiSlyVM4</ht:news_item_picture>
+				<ht:news_item_source>motogp.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
