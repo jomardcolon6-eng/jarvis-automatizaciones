@@ -1,4 +1,4 @@
-# Aprender cine - 2026-11-28 10:42 AST
+# Aprender cine - 2026-11-29 10:43 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
