@@ -1,9 +1,17 @@
 # Tecnología diaria
 
-Actualizado: 2026-11-28 14:19 UTC (9:30 AM AST)
+Actualizado: 2026-11-29 14:21 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+  - Publicado: Sat, 28 Nov 2026 22:28:01 +0000
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+  - Publicado: Sat, 28 Nov 2026 20:45:00 +0000
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+  - Publicado: Sat, 28 Nov 2026 17:46:47 +0000
+- [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+  - Publicado: Sat, 28 Nov 2026 16:43:39 +0000
 - [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
   - Publicado: Sat, 28 Nov 2026 14:00:00 +0000
 - [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
@@ -26,11 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Wed, 25 Nov 2026 19:54:57 +0000
 - [The canceled Tesla Cybertruck is the fastest-selling used truck in America](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/)
   - Publicado: Wed, 25 Nov 2026 19:54:32 +0000
-- [Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)
-  - Publicado: Wed, 25 Nov 2026 19:44:24 +0000
-- [1Password said hackers broke into its internal systems, but customer passwords are safe](https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/)
-  - Publicado: Wed, 25 Nov 2026 18:49:52 +0000
-- [Want to buy your kid an AI toy this Christmas? Not in New York](https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/)
-  - Publicado: Wed, 25 Nov 2026 18:11:46 +0000
-- [DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers](https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/)
-  - Publicado: Wed, 25 Nov 2026 17:36:51 +0000
