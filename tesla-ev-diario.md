@@ -1,9 +1,13 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-11-28 14:55 UTC (10:15 AM AST)
+Actualizado: 2026-11-29 14:55 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank](https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/)
+  - Publicado: Sun, 29 Nov 2026 07:00:16 +0000
+- [Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV](https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/)
+  - Publicado: Sat, 28 Nov 2026 15:41:29 +0000
 - [Not sold on Tesla Powerwall? There are great battery alternatives out there [update]](https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/)
   - Publicado: Sat, 28 Nov 2026 14:00:13 +0000
 - [Harbinger scores $340M in latest funding rounds [update]](https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/)
@@ -30,7 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Fri, 27 Nov 2026 17:23:17 +0000
 - [Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027](https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/)
   - Publicado: Fri, 27 Nov 2026 17:18:59 +0000
-- [Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K](https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/)
-  - Publicado: Fri, 27 Nov 2026 17:06:53 +0000
-- [EGO Power+ Nexus 1,400W portable inverter + generator hits new $579 low, Matter Outdoor Smart Plug new $22 low, more](https://electrek.co/2026/11/27/ego-power-nexus-1400w-portable-inverter-generator-matter-outdoor-smart-plug-more/)
-  - Publicado: Fri, 27 Nov 2026 16:16:03 +0000
