@@ -1,9 +1,19 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-11-28 16:59 UTC (12:15 PM AST)
+Actualizado: 2026-11-29 16:59 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [The best small towns for a cozy holiday getaway, and how to visit on points](https://thepointsguy.com/hotel/the-best-small-towns-for-a-cozy-holiday-getaway/)
+  - Publicado: 2026-11-29T16:00:51.000Z
+- [I tested The Reserve by Citi hotel collection to see if the benefits are worth it](https://thepointsguy.com/hotel/citi-the-reserve-hotel-test/)
+  - Publicado: 2026-11-29T14:00:26.000Z
+- [Fast-growing MSC Cruises welcomes another giant new ship](https://thepointsguy.com/cruise/msc-world-asia-ship-naming/)
+  - Publicado: 2026-11-28T23:08:23.000Z
+- [A gorgeous Malaysian boutique hotel you can book with points: Soori Penang](https://thepointsguy.com/hotel/reviews/soori-penang/)
+  - Publicado: 2026-11-28T19:00:05.000Z
+- [The best credit cards with airline fee credits](https://thepointsguy.com/credit-cards/top-cards-with-airline-fee-credits/)
+  - Publicado: 2026-11-28T17:30:58.000Z
 - [Turkish Airlines Miles&Smiles program: Complete guide to earning and redeeming miles](https://thepointsguy.com/loyalty-programs/all-about-turkish-miles-smiles/)
   - Publicado: 2026-11-28T16:00:29.000Z
 - [10 easy-to-earn credit card welcome bonuses](https://thepointsguy.com/credit-cards/10-easiest-credit-card-sign-up-bonuses-to-earn/)
@@ -24,13 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-11-27T15:55:38.000Z
 - [All the best Black Friday flight deals: 30% off Hawaii fares, JetBlue awards from 2,700 points and more](https://thepointsguy.com/deals/save-airfare-black-friday-deals/)
   - Publicado: 2026-11-27T15:35:36.000Z
-- [What’s in my bag: The Points Guy, Brian Kelly’s travel essentials](https://thepointsguy.com/travel-gear/whats-in-my-bag-brian-kelly/)
-  - Publicado: 2026-11-27T15:30:40.000Z
-- [More Thanksgiving week flight headaches? An easier return home awaits most flyers](https://thepointsguy.com/news/thanksgiving-flight-cancellations-delays-thanksgiving-2026/)
-  - Publicado: 2026-11-27T14:40:31.000Z
-- [Lowest price ever: Apple's newest AirTag is just $18 for Black Friday](https://thepointsguy.com/news/apple-airtags-sale/)
-  - Publicado: 2026-11-27T14:30:37.000Z
-- [Use them or lose them: Credit card statement credits expiring at the end of 2026](https://thepointsguy.com/credit-cards/biannual-credit-card-statement-credits/)
-  - Publicado: 2026-11-27T14:00:18.000Z
-- [The best Black Friday deals on luggage, tech and gear in 2026](https://thepointsguy.com/deals/black-friday-shopping-deals/)
-  - Publicado: 2026-11-27T13:00:07.000Z
