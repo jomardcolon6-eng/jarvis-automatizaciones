@@ -1,8 +1,12 @@
-# Cripto noticias - 2026-11-28
+# Cripto noticias - 2026-11-29
 
 Fuente: https://cointelegraph.com/rss
 
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 28 Nov 2026 14:08:39 +0000
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 29 Nov 2026 13:22:54 +0000
+- [Crypto ATM kiosks face potential January deadline in Massachusetts: Report](https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 29 Nov 2026 13:24:40 +0000
+- [AI agents can already move money — who is accountable when they get it wrong?](https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 10:46:04 +0000
+- [Pots Money IBS exploit drains $5.71M in USDT on BNB Chain](https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 29 Nov 2026 10:46:39 +0000
+- [Musk says Google is interested in renting more computing capacity from SpaceX](https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 29 Nov 2026 08:02:01 +0000
 - [Justin Sun calls for Trump family-linked WLFI token to be delisted](https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 28 Nov 2026 13:33:56 +0000
 - [ASEAN+3 agrees on initiative to explore crypto payments cooperation](https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 28 Nov 2026 10:37:01 +0000
 - [Binance plans Asia hub in Bhutan, receives preliminary approval](https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 28 Nov 2026 13:45:06 +0000
@@ -13,7 +17,3 @@ Fuente: https://cointelegraph.com/rss
 - [What was Coinbase worth while Nasdaq was closed?](https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 14:48:11 +0000
 - [Binance to launch tokenized IPO program after regulatory approval: Yi He](https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 13:50:23 +0000
 - [Brazil’s stock exchange pushes stablecoin launch back to 2027](https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 12:47:54 +0000
-- [Austria-supervised crypto firms report 20.4B euros in H1 trading volume](https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 12:25:14 +0000
-- [Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives](https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 11:25:55 +0000
-- [Bluefin to shut down perps, refocus on spot trading and tokenized RWAs](https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 10:32:03 +0000
-- [ESMA to overhaul EU’s MiCA crypto register in 2027](https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 27 Nov 2026 08:15:22 +0000
