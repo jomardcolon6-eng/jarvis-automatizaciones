@@ -1,9 +1,25 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-11-29 14:55 UTC (10:15 AM AST)
+Actualizado: 2026-11-30 15:14 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January](https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/)
+  - Publicado: Mon, 30 Nov 2026 14:42:41 +0000
+- [Cyber Monday 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more](https://electrek.co/2026/11/30/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/)
+  - Publicado: Mon, 30 Nov 2026 13:25:20 +0000
+- [802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on](https://electrek.co/2026/11/30/802-kwh-battery-447-mile-range-and-20-more-on-order-scania-r45-rolls-on/)
+  - Publicado: Mon, 30 Nov 2026 12:38:58 +0000
+- [Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only](https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/)
+  - Publicado: Mon, 30 Nov 2026 08:01:41 +0000
+- [Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?](https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/)
+  - Publicado: Sun, 29 Nov 2026 22:04:12 +0000
+- [Survey Sunday: the long-awaited blue wave is finally here – now what?](https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/)
+  - Publicado: Sun, 29 Nov 2026 18:25:14 +0000
+- [Moon mission: SANY the latest equipment brand to announce lunar ambitions](https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/)
+  - Publicado: Sun, 29 Nov 2026 16:57:03 +0000
+- [I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them](https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/)
+  - Publicado: Sun, 29 Nov 2026 15:28:49 +0000
 - [Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank](https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/)
   - Publicado: Sun, 29 Nov 2026 07:00:16 +0000
 - [Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV](https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/)
@@ -18,19 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Sat, 28 Nov 2026 00:20:41 +0000
 - [Podcast: Tesla FSD v15, Volvo XC60/90 PHEVs, Porsche Boxster EV, and more](https://electrek.co/2026/11/27/podcast-tesla-fsd-v15-volvo-xc60-90-phevs-porsche-boxster-ev-and-more/)
   - Publicado: Fri, 27 Nov 2026 20:58:02 +0000
-- [Volvo A40 Electric articulated haul trucks get to work in the UK](https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/)
-  - Publicado: Fri, 27 Nov 2026 20:51:59 +0000
-- [Volkswagen’s new ID. Buzz Beach electric camper goes on sale, starting at over $70,000](https://electrek.co/2026/11/27/vw-id-buzz-beach-ev-camper-goes-on-sale-starting-over-70000/)
-  - Publicado: Fri, 27 Nov 2026 20:28:58 +0000
-- [Zoomlion shows off SIXTY electrified, AI equipment assets at bauma 2026](https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/)
-  - Publicado: Fri, 27 Nov 2026 20:13:56 +0000
-- [World’s largest electric bulk cargo shop packs MASSIVE 23.5 MWh battery](https://electrek.co/2026/11/27/worlds-largest-electric-bulk-cargo-shop-packs-massive-23-5-mwh-battery/)
-  - Publicado: Fri, 27 Nov 2026 19:22:01 +0000
-- [Velotric e-bikes hit new Black Friday lows $760 off, EGO 8-inch cordless auger $449, Greenworks cordless snow blowers, more](https://electrek.co/2026/11/27/velotric-final-black-friday-phase-e-bike-lows-ego-8-inch-cordless-auger-greenworks-snow-blowers-more/)
-  - Publicado: Fri, 27 Nov 2026 19:00:00 +0000
-- [BYD’s flagship electric minivan debuts with a new style and 559 miles of range](https://electrek.co/2026/11/27/byd-whale-flagship-electric-minivan-debuts-559-miles-range/)
-  - Publicado: Fri, 27 Nov 2026 18:40:39 +0000
-- [Prevost unveils Electric coach bus: 600 hp, 540 kWh, 250-mile range](https://electrek.co/2026/11/27/prevost-h3-45-electric-coach-540-kwh-mcs/)
-  - Publicado: Fri, 27 Nov 2026 17:23:17 +0000
-- [Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027](https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/)
-  - Publicado: Fri, 27 Nov 2026 17:18:59 +0000
