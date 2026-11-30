@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-11-29 16:00 UTC (11:15 AM AST)
+Actualizado: 2026-11-30 16:22 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [This One Property Pays Us $100K+/Year in Rent (with One Big Catch)](https://www.biggerpockets.com/blog/rookie-803)
+  - Publicado: Mon, 30 Nov 2026 12:00:28 +0000
+- [She Quit Her Job (and Started a Family) with Just 5 Small Multifamily Rentals](https://www.biggerpockets.com/blog/real-estate-1363)
+  - Publicado: Mon, 30 Nov 2026 12:00:13 +0000
 - [Buffett’s Berkshire Hathaway Bets $600M on Housing](https://www.biggerpockets.com/blog/real-estate-1362)
   - Publicado: Fri, 27 Nov 2026 12:00:51 +0000
 - [How to Buy 4 Rental Properties by 40 Years Old](https://www.biggerpockets.com/blog/rookie-802)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Thu, 19 Nov 2026 14:38:13 +0000
 - [If the Stock Market Crashes, What Happens to Real Estate?](https://www.biggerpockets.com/blog/on-the-market-479)
   - Publicado: Thu, 19 Nov 2026 12:00:29 +0000
-- [6 Side Hustles Rookies Use to Buy Their First Rental Property](https://www.biggerpockets.com/blog/rookie-798)
-  - Publicado: Wed, 18 Nov 2026 12:00:41 +0000
-- [(Please) Don’t Bet on a Refinance](https://www.biggerpockets.com/blog/real-estate-1358)
-  - Publicado: Wed, 18 Nov 2026 12:00:07 +0000
