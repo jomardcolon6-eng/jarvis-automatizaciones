@@ -1,14 +1,14 @@
-# Cine diario - 2026-11-29 09:56 AST
+# Cine diario - 2026-11-30 10:19 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [John Stamos Pays Tribute to Mike Love: “A Privilege to Have Loved Someone Enough to Hurt This Much”](https://www.hollywoodreporter.com/music/music-news/john-stamos-mike-love-dead-tribute-1236764503/)
-- [Mike Love, Beach Boys Co-Founder, Dies at 85](https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/)
-- [David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His Last Movie](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/)
-- [Danny Trejo Says He Tried to Depart Daily Wire’s Pro-ICE Movie, But “They Said No, They’d Sue the Hell Out of Me”](https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/)
-- [40 True-Crime Series to Binge Right Now](https://www.hollywoodreporter.com/lists/best-true-crime-shows-stream/)
-- [Macy’s Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights](https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/)
-- [Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale of the Year for Black Friday](https://www.hollywoodreporter.com/lifestyle/shopping/hexclad-black-friday-sale-2026-discount-gordon-ramsay-pans-1236764385/)
-- [Anime Legend Masaaki Yuasa Talks Time-Bending Take on Banana Yoshimoto Novel in ‘Daisy’s Life’ (Exclusive)](https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/)
-- [‘Hunger Games: Sunrise on the Reaping’ Carts Away $22.5M at Black Friday Box Office as ‘Hexed’ Fizzles](https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/)
-- [The Ultimate Hollywood Holiday Gift Guide](https://www.hollywoodreporter.com/lifestyle/shopping/ultimate-hollywood-holiday-gift-guide-1236763187/)
+- [‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date](https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/)
+- [UTA Names Robin Clarke EMEA Brand Advisory Business Lead](https://www.hollywoodreporter.com/business/business-news/uta-appoints-robin-clarke-emea-brand-advisory-business-lead-1236764771/)
+- [Spain’s Right-Wing Election Victory Puts Culture in the Crosshairs](https://www.hollywoodreporter.com/news/politics-news/culture-in-crosshairs-after-spain-right-wing-victory-1236764755/)
+- [Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group](https://www.hollywoodreporter.com/business/business-news/sky-entertainment-head-of-youtube-music-exec-dan-borrelli-1236764719/)
+- [‘Champions of Nowhere,’ Doc About Soccer League in One of the World’s Largest Refugee Camps, Scores First Teaser (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/champions-of-nowhere-refugee-camp-soccer-league-doc-teaser-1236761888/)
+- [U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup](https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/)
+- [Carnie Wilson Pays Tribute to Beach Boys’ Mike Love, Her Cousin, Following His Death](https://www.hollywoodreporter.com/music/music-news/carnie-wilson-beach-boys-mike-love-tribute-death-1236764642/)
+- [‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life](https://www.hollywoodreporter.com/tv/tv-news/the-rookie-eric-winter-slams-fans-blur-the-lines-real-life-1236764601/)
+- [Rob Lowe Claims ‘Hotel New Hampshire’ Director Encouraged Cast to “Have Sex With Each Other”](https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/)
+- [Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible”](https://www.hollywoodreporter.com/news/local-news/celebs-react-los-angeles-5-magnitude-earthquake-1236764541/)
