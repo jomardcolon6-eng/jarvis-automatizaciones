@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-11-29 13:15 AST
+# Tendencias en Puerto Rico - 2026-11-30 13:29 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [premio](https://trends.google.com/trending/rss?geo=PR)
-- [deportivo - barcelona](https://trends.google.com/trending/rss?geo=PR)
-- [mike love](https://trends.google.com/trending/rss?geo=PR)
-- [powerball](https://trends.google.com/trending/rss?geo=PR)
-- [cruise ship](https://trends.google.com/trending/rss?geo=PR)
-- [fuego](https://trends.google.com/trending/rss?geo=PR)
-- [donald trump](https://trends.google.com/trending/rss?geo=PR)
-- [miss universe puerto rico](https://trends.google.com/trending/rss?geo=PR)
-- [policía](https://trends.google.com/trending/rss?geo=PR)
-- [avión](https://trends.google.com/trending/rss?geo=PR)
+- [periné](https://trends.google.com/trending/rss?geo=PR)
+- [medicaid](https://trends.google.com/trending/rss?geo=PR)
+- [perine](https://trends.google.com/trending/rss?geo=PR)
+- [irán](https://trends.google.com/trending/rss?geo=PR)
+- [energía](https://trends.google.com/trending/rss?geo=PR)
+- [delta air lines](https://trends.google.com/trending/rss?geo=PR)
+- [noticia](https://trends.google.com/trending/rss?geo=PR)
+- [amazon](https://trends.google.com/trending/rss?geo=PR)
+- [nuevo méxico](https://trends.google.com/trending/rss?geo=PR)
+- [clippers - warriors](https://trends.google.com/trending/rss?geo=PR)
