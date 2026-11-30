@@ -1,4 +1,4 @@
-# Aprender cine - 2026-11-29 10:43 AST
+# Aprender cine - 2026-11-30 10:58 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
@@ -6,7 +6,7 @@ Fuente: https://nofilmschool.com/rss.xml
 - [10 Christmas Movies That Shaped America's National Identity](https://nofilmschool.com/american-christmas-movies)
 - [All The Holiday Characters and Ideas in the Public Domain](https://nofilmschool.com/holiday-characters-the-public-domain)
 - [5 Family-Gathering Horror Movies to Watch After Dinner](https://nofilmschool.com/family-gathering-horror-movies)
-- [No Film School's Best Black Friday Deals for Filmmakers in 2026](https://nofilmschool.com/best-black-friday-deals-for-filmmakers-in-2026)
+- [No Film School's Best Cyber Monday Deals for Filmmakers in 2026](https://nofilmschool.com/best-black-friday-deals-for-filmmakers-in-2026)
 - [Here’s Yet Another Film Emulation Plugin to Spice Up Your Grades in Your Favorite Editors](https://nofilmschool.com/cinemalab-film-emulation-plugin)
 - [100 Thanksgiving Movie Ideas Across All Genres](https://nofilmschool.com/thanksgiving-movie-ideas)
 - [The Best Thanksgiving Scenes in Movies](https://nofilmschool.com/best-thanksgiving-scenes-in-movies)
