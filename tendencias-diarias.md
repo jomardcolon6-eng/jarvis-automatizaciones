@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-11-29
+# Tendencias diarias - 2026-11-30
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-11-29 (UTC)
+Actualizado: 2026-11-30 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-11-29 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>valencia c. f. - osasuna</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>mike love net worth</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA</ht:picture>
-			<ht:picture_source>ESPN Deportes</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Javier Aguirre: no he perdido el hambre de ganar en España</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://espndeportes.espn.com/futbol/espana/nota/_/id/17573340/javier-aguirre-valencia-vs-osasuna-sin-perder-hambre-ganar</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDJS0fwERajz6EiznXbtEyIZKcD84XTG315qyN9a1NsgLpKBKvohVX7239SA</ht:news_item_picture>
-				<ht:news_item_source>ESPN Deportes</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Sato, otra vez fuera de la lista del Valencia ante Osasuna</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tufutbolero.com/novedades/sato-otra-vez-fuera-de-la-lista-del-valencia-ante-osasuna-e6c4d4</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjkry6jUcyGPzOfMqYBhXPfjoicAPilxroDYUiwVrFBzC5EYQldTetW48pohs</ht:news_item_picture>
-				<ht:news_item_source>Tu Futbolero</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>El Valencia CF vota cambio en Mestalla, Osasuna continuidad: Alineaciones probables</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.eldesmarque.com/futbol/liga-1a-division/20261129/valencia-cf-mestalla-osasuna-continuidad_18_020842343.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJTGBvIzuk1Z2_cdeaZRbVZKcM-dYoL4qhZLqNv05tYsXp-eZ1o-y8buX5wSk</ht:news_item_picture>
-				<ht:news_item_source>El Desmarque</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>valencia vs osasuna</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHnaC-tgBljK0sOhm2fVATLG8b1WlxPUV8LecfyoE1yltfEKPrh2CXqdsB3I</ht:picture>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuE_aOJj_VktqV4t5RkLAgHBuBGl-OMNDo_JNwwKBcSSBWGmYL6MTxDG7Gtgo</ht:picture>
 			<ht:picture_source>The New York Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>How to watch Osasuna vs. Valencia in the U.S.: TV channel and streaming options for November 29</ht:news_item_title>
+				<ht:news_item_title>Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/athletic/7820189/2026/11/29/osasuna-vs-valencia-stream-how-to-watch-la-liga-nov-29/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHnaC-tgBljK0sOhm2fVATLG8b1WlxPUV8LecfyoE1yltfEKPrh2CXqdsB3I</ht:news_item_picture>
+				<ht:news_item_url>https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuE_aOJj_VktqV4t5RkLAgHBuBGl-OMNDo_JNwwKBcSSBWGmYL6MTxDG7Gtgo</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Coventry vs Ipswich Town: Team Corners</ht:news_item_title>
+				<ht:news_item_title>Opinion | Mike Love Got Around</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.coinbase.com/en-sg/predictions/event/KXEPLTCORNERS-26DEC01COVIPS</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtlv4wEEHi8uXNCTHBBIdZ2rUZtVp8OMhJgUFnLMqb2UJJQ1_wRphySbCj_fc</ht:news_item_picture>
-				<ht:news_item_source>Coinbase</ht:news_item_source>
+				<ht:news_item_url>https://www.wsj.com/opinion/free-expression/mike-love-got-around-f1a085a0</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNpSQFd_TClx1XmGQqOAo47LPKlYseXXJLXcjzpfG8-Agl-zgx2i6Hl32LWG0</ht:news_item_picture>
+				<ht:news_item_source>WSJ</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Aguirre: “We want to win at Mestalla and give the fans something to cheer about”</ht:news_item_title>
+				<ht:news_item_title>Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.valenciacf.com/press-conference-aguirre-osasuna-mestalla</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIVSJ4SnW1P7iNNGDmnooZ70NiZs-kFI4A5JZqtOe3hyruPbGN6rWaSvme154</ht:news_item_picture>
-				<ht:news_item_source>Valencia CF</ht:news_item_source>
+				<ht:news_item_url>https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-cardiac-arrest-death-85</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREioMzO2w_Csw7qvE4e79KER1VEzNxKV7XPVtMj5TLYNBSjhnC7kHwRaf-DtM</ht:news_item_picture>
+				<ht:news_item_source>Fox News</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>catherine, princess of wales</title>
+			<title>ezra frech prosthetic leg falls off</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMaLxYfjujSQurBjH6SkOzSEu9uJu5H7uhbpvVaQGqddqqQAuQJfQqXWN7sLk</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Ezra Frech Wins a Contentious Season of ‘Dancing With the Stars’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/2026/11/24/arts/television/ezra-frech-wins-dancing-with-stars.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMaLxYfjujSQurBjH6SkOzSEu9uJu5H7uhbpvVaQGqddqqQAuQJfQqXWN7sLk</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>‘DWTS’ Winner Ezra Frech Addresses Moment His Prosthetic Fell off Mid-Dance During Finale</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.today.com/popculture/dwts-winner-ezra-frech-moment-prosthetic-fell-off-freestyle-rcna611801</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjejqW3DDXzbALD8w2rmqVIljz34zs_SvnaOE9jAEdCCzlqrH2SLmaBW_Jm0M</ht:news_item_picture>
+				<ht:news_item_source>TODAY.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Dancing With the Stars’ Alan Bersten Speaks Out After Helping Ezra Frech When His Leg Fell Off</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.eonline.com/news/1438423/dancing-with-the-stars-alan-bersten-recounts-helping-ezra-frech-with-leg</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP2TfGVHTgI3_ChRHk4iVAfDmOImX2utzHOw-0ADwXuxr3UVJ-LF7o55-vs1Y</ht:news_item_picture>
+				<ht:news_item_source>E! News</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>roger goodell jon gruden case</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-XCG44RoodLm_QECeltdqipj8PE8uQKn6CsXIBG7Ck7ENrwoOEPiB_CLXRRQ</ht:picture>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh6m-EvJW10Km7ufDIO8SUXa8y48Wsqvg9LwyErfXXl5ZrA1p3aFW934GENDw</ht:picture>
+			<ht:picture_source>NBC Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Judge in Jon Gruden’s case against NFL believes he’s being “gaslit” by Gruden</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh6m-EvJW10Km7ufDIO8SUXa8y48Wsqvg9LwyErfXXl5ZrA1p3aFW934GENDw</ht:news_item_picture>
+				<ht:news_item_source>NBC Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Jon Gruden Suffers Several Setbacks in Lawsuit Against NFL</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://frontofficesports.com/article/jon-gruden-nfl-lawsuit-setbacks/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgaaUprXx9qbJsk3hf0QQYq7CLxQ3VfRgNC2i7hZtAyqeLuXILEPzVh-KXajk</ht:news_item_picture>
+				<ht:news_item_source>Front Office Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Judge Questions Jon Gruden Over NFL Discovery Dispute</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://peradaban.id/en/judge-questions-gruden-discovery-dispute</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrfHD0_UTnc8_py2ptisn2R5lETTi5s3_FMkCGQ_U2yJGNNMTkU_Bf5Xvgfk0</ht:news_item_picture>
+				<ht:news_item_source>Peradaban.id</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>mstr stock</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZa4Ykgobex03uTMohNNwIF9cTBloaXBHoiQtJj4jtt1DI54wKoYMlTwezsdE</ht:picture>
+			<ht:picture_source>Benzinga</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Michael Saylor Shares Cryptic Post as Strategy Faces MSCI Index Removal, With Risk of Billions in Potenti</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.benzinga.com/crypto/cryptocurrency/26/11/63692550/michael-saylor-shares-cryptic-post-as-strategy-faces-msci-index-removal-with-risk-of-billions-in-potential-stock-outflows</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZa4Ykgobex03uTMohNNwIF9cTBloaXBHoiQtJj4jtt1DI54wKoYMlTwezsdE</ht:news_item_picture>
+				<ht:news_item_source>Benzinga</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>JPMorgan says bitcoin &apos;capitulation&apos; signaled by Strategy&apos;s record-low NAV multiple</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNwLi78NiNRzyGavL6wAjQjfIF8Toty94Pq8onTi1GA6Z_B68h-xFjsN6-YUU</ht:news_item_picture>
+				<ht:news_item_source>The Block</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>MSCI to Drop Strategy From Key Indexes at Monday’s Close</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_TmjHaEew4eIq8smG8ql2okZ_MDS7mDWIUlhoJZDlpfe7eTPfs5wuOaYAHyU</ht:news_item_picture>
+				<ht:news_item_source>The Defiant</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>rodrigo duterte</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkMtJqBAhE4E76mv0Msqo0PRzmmUMt8FvfcdvEQJuSzkBiqH-npwO0WAQ_D84</ht:picture>
 			<ht:picture_source>The New York Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways</ht:news_item_title>
+				<ht:news_item_title>Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-XCG44RoodLm_QECeltdqipj8PE8uQKn6CsXIBG7Ck7ENrwoOEPiB_CLXRRQ</ht:news_item_picture>
+				<ht:news_item_url>https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkMtJqBAhE4E76mv0Msqo0PRzmmUMt8FvfcdvEQJuSzkBiqH-npwO0WAQ_D84</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Princess Kate’s new film talks about cancer and mortality. Here’s what to know.</ht:news_item_title>
+				<ht:news_item_title>Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Fdk3nD7U63kXr430mPOQgFjvi1WXDNHYRnGKl4kTwkSSejPA2OaLTgsph7U</ht:news_item_picture>
-				<ht:news_item_source>The Washington Post</ht:news_item_source>
+				<ht:news_item_url>https://www.pbs.org/newshour/world/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4TXm28PBLFPPCk-5xccOO8iRapBkzjOVGib713IlOkgEKazX3PriaUgxbAa0</ht:news_item_picture>
+				<ht:news_item_source>PBS</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Princess of Wales documentary Heal charts ‘pilgrimage’ after cancer treatment</ht:news_item_title>
+				<ht:news_item_title>Can Duterte&apos;s &apos;drug war&apos; trial restore faith in international justice?</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/uk-news/2026/nov/27/catherine-princess-of-wales-heal-documentary-cancer</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXT8PGgkCLlXVJwDrYfei9ifsd6sgKkbdGeOFWCfsLrCtGqBVG5iTc8SL-_Ys</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROvkRYvxXWjqK40t7iH39ruuzNTrpEjsWHvL-Zqb7DfY1YZxpvbGpGWL4rtgc</ht:news_item_picture>
+				<ht:news_item_source>NPR</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>anna faris</title>
+			<title>micron</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50</ht:picture>
-			<ht:picture_source>People.com</ht:picture_source>
+			<pubDate>Mon, 30 Nov 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtu3PxQy4jsvz3fVCGyB92pxTlbnRCVt4HGbFKc9UWho9ypS-HNZ_aBDYTXKY</ht:picture>
+			<ht:picture_source>Yahoo Finance</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt</ht:news_item_title>
+				<ht:news_item_title>Jim Cramer&apos;s says another chip stock down 56% is &quot;comically cheap&quot;</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
+				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/jim-cramers-says-another-chip-033300118.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtu3PxQy4jsvz3fVCGyB92pxTlbnRCVt4HGbFKc9UWho9ypS-HNZ_aBDYTXKY</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Today’s famous birthdays list for November 29, 2026 includes celebrities Anna Faris, Howie Mandel</ht:news_item_title>
+				<ht:news_item_title>Micron Stock Is Rebounding but a Rival Is Coming for the U.S. Memory Market</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk1l2aQHleK2p6mNm7SpJtqEMSmxJa0dngp8h5jO9J9wpCUXTe-Z1JGW-NzGo</ht:news_item_picture>
-				<ht:news_item_source>Cleveland.com</ht:news_item_source>
+				<ht:news_item_url>https://www.barrons.com/articles/micron-stock-price-memory-df2cdb65</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvSrXE4NdPE49qx5HNzGI7-CFBUJZWmZbDwk_a1OEuAFTv7DXM7ivHyhfwb7A</ht:news_item_picture>
+				<ht:news_item_source>Barron&apos;s</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>A Day of Hollywood Greatness, Celebrating November 29 Birthdays</ht:news_item_title>
+				<ht:news_item_title>Micron: Wall Street Is Calling The Peak Too Early</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/videos/day-hollywood-greatness-celebrating-november-105900241.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPJVd4RHPeNQIXitnD2RGMFVA2kmyajkETSpycd02kVu__jIeightLV2cgxHM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
+				<ht:news_item_url>https://seekingalpha.com/article/4972764-micron-wall-street-calling-peak-too-early</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEeJQuA5txGY8ixF1T0A60lSN7kkL_C-ydyW9L8-7x71PKIG1OMcLs1t1hiXQ</ht:news_item_picture>
+				<ht:news_item_source>Seeking Alpha</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>jurickson profar</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
+			<title>fort hood</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhgKJWSvs1tk0abGMphqtuL62Wc1Kx-pZyvdPhBVfyAZ_rx8tMeQvczgAYUow</ht:picture>
-			<ht:picture_source>Forbes</ht:picture_source>
+			<pubDate>Mon, 30 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQBDjB6mE6__odrw7EykbbI2hEij4j3OW-NrCD-3ZBLEZlHBS4-uXNikaEDYo</ht:picture>
+			<ht:picture_source>CNN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Braves Land 3-Year Outfielder After Jurickson Profar Update</ht:news_item_title>
+				<ht:news_item_title>Fort Hood mass shooter to appear in federal court, days before his scheduled execution</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.forbes.com/sites/peterchawaga/2026/11/28/braves-land-3-year-outfielder-after-jurickson-profar-update/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhgKJWSvs1tk0abGMphqtuL62Wc1Kx-pZyvdPhBVfyAZ_rx8tMeQvczgAYUow</ht:news_item_picture>
-				<ht:news_item_source>Forbes</ht:news_item_source>
+				<ht:news_item_url>https://www.cnn.com/2026/11/30/us/nidal-hasan-court-execution</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQBDjB6mE6__odrw7EykbbI2hEij4j3OW-NrCD-3ZBLEZlHBS4-uXNikaEDYo</ht:news_item_picture>
+				<ht:news_item_source>CNN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Braves&apos; Michael Helman: Goes to Atlanta on minors deal</ht:news_item_title>
+				<ht:news_item_title>Fort Hood gunman goes to court in a last-minute bid to stop U.S. military’s first execution in decades</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbssports.com/fantasy/baseball/news/braves-michael-helman-goes-to-atlanta-on-minors-deal/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iNUZe3vMUHksUzV48_yojb9Rv3zaGY5kvvV1Q2bCQJ11VazacsLKdePbiPc</ht:news_item_picture>
-				<ht:news_item_source>CBS Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDaObKqsjN2A25S_LEnHuVhb3DNKtVLWG7Qt-1wN5KKhmkuvA88iuzKT8XW7s</ht:news_item_picture>
+				<ht:news_item_source>NBC News</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Atlanta Braves Suddenly Sign 30-Year-Old Utilityman Before MLB Lockout</ht:news_item_title>
+				<ht:news_item_title>As Fort Hood shooter looks to delay execution, families shift focus back to loved ones lost</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/mlb/articles/atlanta-braves-suddenly-sign-30-200101919.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaDJE7pX6jOt7dNRMSUeY4nNhIjayMes8_dFwb_4wvNgGG7UBhPpCCsRvtfaU</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.tpr.org/military-veterans-issues/2026-11-25/as-fort-hood-shooter-looks-to-delay-execution-families-shift-focus-back-onto-the-loved-ones-lost</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3N_1OySyzgSzwWndbA8oRM4jOweBXct6GzLAeOmUdOUXXD6vwUC8urH3wgVY</ht:news_item_picture>
+				<ht:news_item_source>Texas Public Radio | TPR</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>gasoline</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
+			<title>december 2026 calendar</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGv7xPtZdhm7F8wP8RDs8EiGmUkEEzxIxPSD7TMWLSBOHn-oAccBOV5eriN2I</ht:picture>
-			<ht:picture_source>The Jerusalem Post</ht:picture_source>
+			<pubDate>Mon, 30 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0JtzNv2xIOEloEEjjdjd2bAZlgz8_LTaEWI2KY-n_IEHyLRnWnw2_-gBNz0c</ht:picture>
+			<ht:picture_source>Santa Clarita Magazine</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Israel&apos;s gasoline prices to drop by 24 agorot, remain above prewar levels</ht:news_item_title>
+				<ht:news_item_title>Circle of Hope Cancer Support Center December 2026 Calendar</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.jpost.com/business-and-innovation/article-916459</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGv7xPtZdhm7F8wP8RDs8EiGmUkEEzxIxPSD7TMWLSBOHn-oAccBOV5eriN2I</ht:news_item_picture>
-				<ht:news_item_source>The Jerusalem Post</ht:news_item_source>
+				<ht:news_item_url>https://santaclaritamagazine.com/2026/11/circle-of-hope-cancer-support-center-december-2026-calendar/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0JtzNv2xIOEloEEjjdjd2bAZlgz8_LTaEWI2KY-n_IEHyLRnWnw2_-gBNz0c</ht:news_item_picture>
+				<ht:news_item_source>Santa Clarita Magazine</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Israeli Gas Prices to Drop by 3 Percent Starting Tuesday</ht:news_item_title>
+				<ht:news_item_title>Everything New on Netflix in December 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.haaretz.com/israel-news/business/economy-finance/2026-11-29/ty-article/.premium/israeli-gas-prices-to-drop-3-percent-starting-tuesday/000001a2-268a-d41a-abaf-36ffec710000</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-AZ_FrsrstuJ1aE8OQHUnIv6iwjRguRvaNYnvVeXcpxJ_OUOs2Fjm7OCinwM</ht:news_item_picture>
-				<ht:news_item_source>Haaretz</ht:news_item_source>
+				<ht:news_item_url>https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTksoVlFZqG9NGFTkyR6s5R2NsCiBw_LOPUIuRdqXTNJU7nXICGziE141oJWCI</ht:news_item_picture>
+				<ht:news_item_source>TheWrap</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>From midnight tomorrow: Gasoline price to fall by 24 agorot per liter</ht:news_item_title>
+				<ht:news_item_title>What To Watch In December: A Printable TV Calendar Highlighting Every Major Premiere And Finale</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.israelnationalnews.com/news/437352</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ9DZIbrQ5p34NejdUXZH_mY4WuP2QkZ2eLfwW5w_CXjfzLqMEWr7dk7lV04c</ht:news_item_picture>
-				<ht:news_item_source>Israel National News</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>heather dinich</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiIcpV9egvthwPuErkvGZ69WyWBkMDp_T7fwkbL4EASuCNqwxNAtsDrEHBeew</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Tennessee leapfrogs Alabama, and we can stop screaming at the committee (for a moment) - The Athletic</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/athletic/7810655/2026/11/24/college-football-playoff-rankings-alabama-tennessee/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiIcpV9egvthwPuErkvGZ69WyWBkMDp_T7fwkbL4EASuCNqwxNAtsDrEHBeew</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Making sense of the CFP rankings, from Alabama&apos;s drop to Big Ten woes and Group of Six mysteries</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://apnews.com/article/cfp-rankings-alabama-4b0cc167af2b29fc34ec0683cc4f3b52</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hoMW5lNR1Y4CSNPBv4gUy5GTdJFvRwN3ItdwcPrCNyHnJE2QCTFVpLdWS5I</ht:news_item_picture>
-				<ht:news_item_source>AP News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>What they’re saying about Alabama’s College Football Playoff chances</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.al.com/alabamafootball/2026/11/what-theyre-saying-about-alabamas-college-football-playoff-chances.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSNkkLe6lF6kE92k3bU6B84BPbF018YoK8JKsLiqC-A_5x0PdAJetED_plb5s</ht:news_item_picture>
-				<ht:news_item_source>AL.com</ht:news_item_source>
+				<ht:news_item_url>https://www.tvline.com/2325123/december-2026-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9L6nJSUXtSgPn7F0mWs2GBP22qt3CQXfaznloVcbyAX3Om9s0Q49jVMwH-M</ht:news_item_picture>
+				<ht:news_item_source>TVLine</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>bbc football</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIuNkF9frN-Zs6eXiUVCHDMH7ne7lFCd1iU1FVPNyRDQGeKS9HzAE87k9jqP0</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Leeds United: How Daniel Farke&apos;s side got fans dreaming of Europe</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/articles/c60rk07wp22vo</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIuNkF9frN-Zs6eXiUVCHDMH7ne7lFCd1iU1FVPNyRDQGeKS9HzAE87k9jqP0</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Daniel Farke addresses Elland Road Europe songs after dominant win over Coventry City</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.leedsunited.com/en/news/daniel-farke-addresses-elland-road-europe-songs-after-dominant-win-over-coventry-city</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwdEaa0ZwqYD_7VxGRTp8QQRnfp3qu-sZHXT3iTxcrY0KSoKEhF_t2HK3BmVo</ht:news_item_picture>
-				<ht:news_item_source>Leeds United | Official Website</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Paul Robinson got it badly wrong, Daniel Farke answers &apos;huge Leeds concern&apos;</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/articles/paul-robinson-got-badly-wrong-181133462.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTukIgJiHPwxqkJcQw1rfwl8XD6RyKFRn_78BgkswbeoXbZhzM6qxfVPRvTbAI</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>warren buffett bear market advice</title>
+			<title>kate flannery</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U</ht:picture>
-			<ht:picture_source>The Motley Fool</ht:picture_source>
+			<pubDate>Mon, 30 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqUe6tvZooXANmpXHPqJOU7eggi9QgULcNfH0XWILYaJEKCJWKoWnOClHygyI</ht:picture>
+			<ht:picture_source>People.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.</ht:news_item_title>
+				<ht:news_item_title>‘The Office’ Star Kate Flannery Reveals She Had a Secret Fling with This 1960s Teen Idol: ‘He Made Me Giddy’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U</ht:news_item_picture>
-				<ht:news_item_source>The Motley Fool</ht:news_item_source>
+				<ht:news_item_url>https://people.com/the-office-star-kate-flannery-reveals-secret-fling-with-the-monkees-davy-jones-12287248</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqUe6tvZooXANmpXHPqJOU7eggi9QgULcNfH0XWILYaJEKCJWKoWnOClHygyI</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>If the AI Stock Crash Is Just Beginning, Warren Buffett Says This Is the Warning Investors Should Remember</ht:news_item_title>
+				<ht:news_item_title>‘The Office’ Star Kate Flannery Reveals Secret Fling With ’60s Music Legend</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://247wallst.com/investing/2026/11/26/if-the-ai-stock-crash-is-just-beginning-warren-buffett-says-this-is-the-warning-investors-should-remember/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP3azUHqlEuTLOKq1fv_aFX4-FKlVL7twWW8qTxCEiX9D_BmZZkY9bq-YR9ws</ht:news_item_picture>
-				<ht:news_item_source>24/7 Wall St.</ht:news_item_source>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/interviews/articles/office-star-kate-flannery-reveals-113053853.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3SdZTta337WK6J8tu44bWGLuFqlOfT-D-g6YbqUO7WCFUgl_6uIF4M7aJxzM</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>S&amp;P 500 Doubled in 5 Years After the 2000-2002 Bear Market</ht:news_item_title>
+				<ht:news_item_title>‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.heygotrade.com/en/news/sp-500-doubled-5-years-after-2000-2002-bear-market/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9eH0qUePWiXVG4FYcq78rG_wpF9HyDjIEjxyzQUq5QTnzDctEu0ve13dGK0</ht:news_item_picture>
-				<ht:news_item_source>Gotrade</ht:news_item_source>
+				<ht:news_item_url>https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc</ht:news_item_picture>
+				<ht:news_item_source>Page Six</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>motogp</title>
-			<ht:approx_traffic>10000+</ht:approx_traffic>
+			<title>josh allen unnecessary roughness penalty</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sun, 29 Nov 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
+			<pubDate>Mon, 30 Nov 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0L4Sz2_hSNsY6wRca3C4neeWbeq281BvEa1PZ2Xl43phYYSx--NpVn1QUpsk</ht:picture>
+			<ht:picture_source>Bills Wire</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Marc Marquez broke his arms, shoulders and feet becoming MotoGP’s GOAT. He kept coming back - The Athletic</ht:news_item_title>
+				<ht:news_item_title>Bills QB Josh Allen receives fine from NFL, here&apos;s why</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/athletic/7816550/2026/11/27/marc-marquez-motogp-retirement/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
+				<ht:news_item_url>https://billswire.usatoday.com/story/sports/nfl/bills/2026/11/29/buffalo-bills-josh-allen-fine-nfl-dolphins-nfl/93011042007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0L4Sz2_hSNsY6wRca3C4neeWbeq281BvEa1PZ2Xl43phYYSx--NpVn1QUpsk</ht:news_item_picture>
+				<ht:news_item_source>Bills Wire</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>&apos;It is unbelievable what he has achieved&apos; – F1 drivers pay tribute to retiring MotoGP legend Marc Marquez</ht:news_item_title>
+				<ht:news_item_title>NFL fines Josh Allen for facemask violation in win over Dolphins</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGYAGXwba78q6ct9OBv9grHFK43U5vShCaW5cSGpXQUr9Znnr1geg6l0N6Ko</ht:news_item_picture>
-				<ht:news_item_source>Formula 1</ht:news_item_source>
+				<ht:news_item_url>https://www.wgrz.com/article/sports/nfl/bills/nfl-fines-josh-allen-for-facemask-penalty-in-win-over-dolphins/71-d3840763-cdfa-4b6b-be0f-c11555f5e251</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCIMc7pVHewb8aallPiDfK0ZF770msHIAjmPGOeaKBie-xVQlMOLgNlr8B9GY</ht:news_item_picture>
+				<ht:news_item_source>WGRZ</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Marc Marquez announces retirement from MotoGP</ht:news_item_title>
+				<ht:news_item_title>Josh Allen fined by NFL for what he did after throwing interception</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHmMM8FdIsJZgHQzZYcALYbDZRPrLK7Fdiu8M0DRuLhVGBMbyqk-IBiSlyVM4</ht:news_item_picture>
-				<ht:news_item_source>motogp.com</ht:news_item_source>
+				<ht:news_item_url>https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/11/30/josh-allen-nfl-fine-facemask-bills-dolphins/93015142007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF8blze4bap0vwyMLaNlRjk2W0f61vqGPfpZMsSBqOhh-Pgyag7_xfxi-7e7k</ht:news_item_picture>
+				<ht:news_item_source>Democrat and Chronicle</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
