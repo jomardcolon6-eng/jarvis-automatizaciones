@@ -1,7 +1,8 @@
-# Cursos diario - 2026-11-29
+# Cursos diario - 2026-11-30
 
 Fuente: https://www.classcentral.com/report/feed/ (Class Central)
 
+- [2U Quietly Cuts Staff Again, Its Eighth Round Since Buying edX](https://www.classcentral.com/report/2u-layoffs-eighth-round/) - Mon, 30 Nov 2026 12:30:36 +0000
 - [450+ Free Google Courses with Certificates & Badges [2026]](https://www.classcentral.com/report/free-google-certifications/) - Mon, 23 Nov 2026 14:30:36 +0000
 - [The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera](https://www.classcentral.com/report/coursera-pale-fire-poison-pill/) - Tue, 17 Nov 2026 12:14:21 +0000
 - [Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.](https://www.classcentral.com/report/coursera-q3-2026/) - Mon, 16 Nov 2026 16:54:30 +0000
@@ -11,4 +12,3 @@ Fuente: https://www.classcentral.com/report/feed/ (Class Central)
 - [IDP and the Business of Study Abroad: Fewer Visas, Fewer Students](https://www.classcentral.com/report/idp-study-abroad/) - Tue, 20 Oct 2026 12:48:12 +0000
 - [10 Best Python Courses for 2026: For AI and Data](https://www.classcentral.com/report/best-python-courses/) - Fri, 02 Oct 2026 15:30:14 +0000
 - [11 Best Product Management Courses for 2026: Certificates and AI Skills](https://www.classcentral.com/report/best-product-management-courses/) - Fri, 02 Oct 2026 14:00:55 +0000
-- [14 Best AI Courses for 2026: For Beginners & Coders](https://www.classcentral.com/report/best-ai-courses/) - Thu, 01 Oct 2026 14:00:34 +0000
