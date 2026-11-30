@@ -1,7 +1,8 @@
-# Marketing y afiliados - 2026-11-29 11:38 AST
+# Marketing y afiliados - 2026-11-30 11:55 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [AEO content strategy: How we brief writers differently](https://blog.hubspot.com/marketing/aeo-content-strategy)
 - [CRM for political campaigns: Key terms and FAQs answered](https://blog.hubspot.com/marketing/crm-for-political-campaigns)
 - [AI search volatility: What it means for your traffic](https://blog.hubspot.com/marketing/ai-search-volatility)
 - [Claude Cowork skills: How they work and what to build](https://blog.hubspot.com/marketing/claude-cowork-skills)
@@ -16,4 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [What is RAG in AI? A plain-English guide for marketers](https://blog.hubspot.com/marketing/rag-in-ai)
 - [How to find and fix your AEO keywords gap](https://blog.hubspot.com/marketing/aeo-keyword-gap-analysis)
 - [How do I benchmark my AI search performance against my industry?](https://blog.hubspot.com/marketing/ai-search-industry-benchmarks)
-- [Claude integrations worth adding to your GTM stack](https://blog.hubspot.com/marketing/claude-integrations)
