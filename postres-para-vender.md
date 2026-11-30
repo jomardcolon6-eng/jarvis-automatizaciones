@@ -1,9 +1,11 @@
 # Postres para vender diario
 
-Actualizado: 2026-11-29 12:36 UTC (7:45 AM AST)
+Actualizado: 2026-11-30 12:40 UTC (7:45 AM AST)
 
 Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
 
+- [Pistachio Cardamom Cut-Out Cookies](https://sallysbakingaddiction.com/pistachio-cardamom-cut-out-cookies/)
+  - Publicado: Mon, 30 Nov 2026 11:00:00 +0000
 - [2026 Holiday Gift Guide for the Baker](https://sallysbakingaddiction.com/holiday-baking-gift-guide/)
   - Publicado: Wed, 25 Nov 2026 11:25:29 +0000
 - [30+ Make-Ahead Thanksgiving Breakfast Ideas](https://sallysbakingaddiction.com/thanksgiving-breakfast-ideas/)
@@ -18,5 +20,3 @@ Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
   - Publicado: Fri, 06 Nov 2026 11:00:35 +0000
 - [Broccoli Cheddar Chicken Pot Pie](https://sallysbakingaddiction.com/broccoli-cheddar-chicken-pot-pie/)
   - Publicado: Thu, 05 Nov 2026 11:00:00 +0000
-- [Apple Slab Pie with Maple Icing](https://sallysbakingaddiction.com/apple-slab-pie-maple-icing/)
-  - Publicado: Wed, 04 Nov 2026 11:00:00 +0000
