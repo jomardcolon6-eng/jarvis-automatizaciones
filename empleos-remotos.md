@@ -1,7 +1,9 @@
-# Empleos remotos - 2026-11-29 09:57 AST
+# Empleos remotos - 2026-11-30 10:22 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
+- [ProArch: Data Platform Architect](https://weworkremotely.com/remote-jobs/proarch-data-platform-architect)
+- [ProArch: Business System Analyst](https://weworkremotely.com/remote-jobs/proarch-business-system-analyst)
 - [Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer)
 - [Toptal: CAD scripting Expert](https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert)
 - [Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation](https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation)
@@ -15,5 +17,3 @@ Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 - [Toptal: Cryptography Specialist for AI lab](https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab)
 - [DRFIRST COM INC: Senior Software Engineer](https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer)
 - [Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience](https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience)
-- [Toptal: ML Inference Engineer – Terminal-Bench Task Designer](https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer)
-- [Crazy Maple Studio: Screenwriter - ReelShort (Contractor)](https://weworkremotely.com/remote-jobs/crazy-maple-studio-screenwriter-reelshort-contractor)
