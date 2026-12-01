@@ -1,7 +1,7 @@
-# Mercados diarios - 2026-11-30 08:51 AST
+# Mercados diarios - 2026-12-01 09:46 AST
 
 Fuente: CoinGecko (sin clave, datos públicos)
 
-- Bitcoin (BTC): $59,409.00 (+1.00% en 24h)
-- Ethereum (ETH): $1,656.51 (+1.47% en 24h)
-- Solana (SOL): $71.22 (+1.16% en 24h)
+- Bitcoin (BTC): $60,606.00 (+2.33% en 24h)
+- Ethereum (ETH): $1,701.87 (+3.31% en 24h)
+- Solana (SOL): $73.26 (+3.37% en 24h)
