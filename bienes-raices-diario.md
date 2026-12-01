@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-11-30 16:22 UTC (11:15 AM AST)
+Actualizado: 2026-12-01 17:05 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Zillow: The Housing Market Enters “Peak Despair” (Will 2027 Get Better?)](https://www.biggerpockets.com/blog/on-the-market-482)
+  - Publicado: Tue, 01 Dec 2026 12:00:00 +0000
 - [This One Property Pays Us $100K+/Year in Rent (with One Big Catch)](https://www.biggerpockets.com/blog/rookie-803)
   - Publicado: Mon, 30 Nov 2026 12:00:28 +0000
 - [She Quit Her Job (and Started a Family) with Just 5 Small Multifamily Rentals](https://www.biggerpockets.com/blog/real-estate-1363)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 20 Nov 2026 12:00:10 +0000
 - [I Was Underpricing My Houston Rentals by $2,460/Year—A $20 Report Caught It](https://www.biggerpockets.com/blog/i-was-underpricing-my-houston-rentals-by-2460-year-a-20-report-caught-it)
   - Publicado: Thu, 19 Nov 2026 14:38:13 +0000
-- [If the Stock Market Crashes, What Happens to Real Estate?](https://www.biggerpockets.com/blog/on-the-market-479)
-  - Publicado: Thu, 19 Nov 2026 12:00:29 +0000
