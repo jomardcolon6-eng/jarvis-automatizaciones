@@ -1,14 +1,14 @@
-# Cine diario - 2026-11-30 10:19 AST
+# Cine diario - 2026-12-01 10:57 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date](https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/)
-- [UTA Names Robin Clarke EMEA Brand Advisory Business Lead](https://www.hollywoodreporter.com/business/business-news/uta-appoints-robin-clarke-emea-brand-advisory-business-lead-1236764771/)
-- [Spain’s Right-Wing Election Victory Puts Culture in the Crosshairs](https://www.hollywoodreporter.com/news/politics-news/culture-in-crosshairs-after-spain-right-wing-victory-1236764755/)
-- [Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group](https://www.hollywoodreporter.com/business/business-news/sky-entertainment-head-of-youtube-music-exec-dan-borrelli-1236764719/)
-- [‘Champions of Nowhere,’ Doc About Soccer League in One of the World’s Largest Refugee Camps, Scores First Teaser (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/champions-of-nowhere-refugee-camp-soccer-league-doc-teaser-1236761888/)
-- [U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup](https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/)
-- [Carnie Wilson Pays Tribute to Beach Boys’ Mike Love, Her Cousin, Following His Death](https://www.hollywoodreporter.com/music/music-news/carnie-wilson-beach-boys-mike-love-tribute-death-1236764642/)
-- [‘The Rookie’ Star Eric Winter Calls Out “Disrespectful” Fans Who “Blur the Lines” Between Show and Real Life](https://www.hollywoodreporter.com/tv/tv-news/the-rookie-eric-winter-slams-fans-blur-the-lines-real-life-1236764601/)
-- [Rob Lowe Claims ‘Hotel New Hampshire’ Director Encouraged Cast to “Have Sex With Each Other”](https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/)
-- [Celebs React to 5.0-Magnitude Earthquake in L.A.: “Frightening and Horrible”](https://www.hollywoodreporter.com/news/local-news/celebs-react-los-angeles-5-magnitude-earthquake-1236764541/)
+- [Italian Court Fines Netflix Over Michelangelo Penis Joke in Michael Bay Movie](https://www.hollywoodreporter.com/movies/movie-news/italian-court-fines-netflix-reynolds-michelangelo-penis-joke-1236765663/)
+- [HBO’s ‘Harry Potter’ to Debut With Two Episodes, Exact Premiere Timing Revealed](https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-time-hbo-1236765648/)
+- [Nancy Dubuc’s Next Chapter: Building Communities Around Women’s Sports](https://www.hollywoodreporter.com/business/business-news/togethxr-boss-womens-sports-jason-sudeikis-1236764740/)
+- [A Huw Edwards Documentary Creates Major Problems for Channel 4](https://www.hollywoodreporter.com/tv/tv-news/huw-edwards-guilty-documentary-channel-4-resigns-tv-nandy-1236765664/)
+- [‘The Studio’ Heads to Venice, Reveals Premiere Date in Season 2 Teaser](https://www.hollywoodreporter.com/tv/tv-news/the-studio-season-2-premiere-date-teaser-1236765366/)
+- [Animators Can Be “Benevolent Gods With Lower Back Pain”: The THR Animation Roundtable](https://www.hollywoodreporter.com/movies/movie-features/thr-animation-roundtable-bill-hader-wildwood-hexed-in-waves-1236761853/)
+- [“I Thought It Wasn’t Going to Happen for Me”: Alex Hassell on Attaining Late-Career Sex Symbol Status With ‘Rivals’](https://www.hollywoodreporter.com/tv/tv-features/alex-hassell-rivals-season-2-3-interview-disney-hulu-tv-1236764708/)
+- [Jenna Coleman, Michael Sheen Team for Tudor Drama ‘Majesty,’ Set in King Henry VIII’s Court](https://www.hollywoodreporter.com/tv/tv-news/jenna-coleman-michael-sheen-majesty-itv-henry-viii-series-1236765645/)
+- [AI Agents Take Aim at Hollywood’s Streaming Cash](https://www.hollywoodreporter.com/business/business-news/ai-agents-muse-streaming-cash-1236765622/)
+- [Netflix’s New Releases Coming in December 2026](https://www.hollywoodreporter.com/tv/tv-news/netflix-december-2026-new-releases-movies-tv-1236765563/)
