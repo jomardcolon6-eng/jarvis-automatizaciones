@@ -1,7 +1,10 @@
-# Empleos remotos - 2026-11-30 10:22 AST
+# Empleos remotos - 2026-12-01 10:57 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
+- [Sezzle: Senior Data Engineer, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting)
+- [University of the People: Adjunct Instructor - Multiple Disciplines](https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines)
+- [Changing Lives Productions LLC: Assistant Editor](https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor)
 - [ProArch: Data Platform Architect](https://weworkremotely.com/remote-jobs/proarch-data-platform-architect)
 - [ProArch: Business System Analyst](https://weworkremotely.com/remote-jobs/proarch-business-system-analyst)
 - [Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer)
@@ -14,6 +17,3 @@ Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 - [Golden 1 Credit Union: Web Applications Programmer II (Sitecore Development Required)](https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required)
 - [EPAM Systems: Senior Web Application Security Engineer](https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer)
 - [Vertican: Senior Applied AI Engineer, Document Intelligence](https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence)
-- [Toptal: Cryptography Specialist for AI lab](https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab)
-- [DRFIRST COM INC: Senior Software Engineer](https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer)
-- [Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience](https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience)
