@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-11-30 13:29 AST
+# Tendencias en Puerto Rico - 2026-12-01 14:22 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [periné](https://trends.google.com/trending/rss?geo=PR)
-- [medicaid](https://trends.google.com/trending/rss?geo=PR)
-- [perine](https://trends.google.com/trending/rss?geo=PR)
-- [irán](https://trends.google.com/trending/rss?geo=PR)
-- [energía](https://trends.google.com/trending/rss?geo=PR)
-- [delta air lines](https://trends.google.com/trending/rss?geo=PR)
-- [noticia](https://trends.google.com/trending/rss?geo=PR)
-- [amazon](https://trends.google.com/trending/rss?geo=PR)
-- [nuevo méxico](https://trends.google.com/trending/rss?geo=PR)
-- [clippers - warriors](https://trends.google.com/trending/rss?geo=PR)
+- [michael caine](https://trends.google.com/trending/rss?geo=PR)
+- [haloti ngata](https://trends.google.com/trending/rss?geo=PR)
+- [lakers vs rockets](https://trends.google.com/trending/rss?geo=PR)
+- [spurs - bucks](https://trends.google.com/trending/rss?geo=PR)
+- [secretario](https://trends.google.com/trending/rss?geo=PR)
+- [lakers - rockets](https://trends.google.com/trending/rss?geo=PR)
+- [seguro](https://trends.google.com/trending/rss?geo=PR)
+- [salud](https://trends.google.com/trending/rss?geo=PR)
+- [frente frío](https://trends.google.com/trending/rss?geo=PR)
+- [juan amador](https://trends.google.com/trending/rss?geo=PR)
