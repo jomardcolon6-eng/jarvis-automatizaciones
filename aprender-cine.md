@@ -1,7 +1,17 @@
-# Aprender cine - 2026-11-30 10:58 AST
+# Aprender cine - 2026-12-01 12:03 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Pick a Genre and Beat It Up, Taylor Sheridan Says](https://nofilmschool.com/taylor-sheridan-screenwriting-advice)
+- [Clint Eastwood’s 'Million Dollar Baby' Had a Lesson That Went Far Beyond Boxing](https://nofilmschool.com/million-dollar-baby)
+- ['The Further Misadventures of Cliff Booth' Ending Explained](https://nofilmschool.com/the-further-misadventures-of-cliff-booth-ending-explained)
+- [Keep Your Batteries Charged With These New SmallRig Rechargeable Lithium Battery Kits](https://nofilmschool.com/smallrig-rechargeable-lithium-battery-kits)
+- [Save $500 in Holiday Discounts on This Shallow and Smooth ZEISS Otus ML Lens](https://nofilmschool.com/zeiss-otus-ml-35mm-f-1-4-lens-sale)
+- [How a Star Saved a First-Time Director's Job](https://nofilmschool.com/princess-monique-filmz-casting)
+- [The Gear This DP Thinks Is Actually Worth It in 2026](https://nofilmschool.com/keaton-nye-favorite-gear-2026)
+- [Sigma’s New Medium-Telephoto Prime Art Lens is Now Available for Your Hybrid Needs](https://nofilmschool.com/sigma-85mm-f-1-2-dg-art-lens-release)
+- [How The Testaments Reimagined Gilead Through the Eyes of Its Privileged Youth](https://nofilmschool.com/how-the-testaments-reimagined-gilead-through-the-eyes-of-its-privileged-youth)
+- [Adobe’s Cyber Monday Deal is Live, Offering 57% Off Creative Cloud Pro Subscriptions](https://nofilmschool.com/adobe-cyber-monday-2026)
 - [Sekonic’s New Light Meter Aims to Bring Incredibly Precise Measurements of Ambient and Artificial Light](https://nofilmschool.com/sekonic-l-878du-light-meter)
 - [10 Christmas Movies That Shaped America's National Identity](https://nofilmschool.com/american-christmas-movies)
 - [All The Holiday Characters and Ideas in the Public Domain](https://nofilmschool.com/holiday-characters-the-public-domain)
@@ -12,13 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [The Best Thanksgiving Scenes in Movies](https://nofilmschool.com/best-thanksgiving-scenes-in-movies)
 - [How 5 Famous Movie Parade Scenes Were Shot](https://nofilmschool.com/famous-movie-parade-scenes)
 - [New to After Effects? These Workflow Tips Can Help Editors Work Faster](https://nofilmschool.com/new-to-after-effects-these-workflow-tips-can-help-editors-work-faster)
-- [What Was David Fincher's 'Star Wars' Pitch?](https://nofilmschool.com/david-fincher-star-wars-2678528463)
-- [The State of Indie Producing and Financing Plus AFM '26 Takeaways](https://nofilmschool.com/state-of-indie-producing-financing)
-- [One of Sigma’s Best Zoom Lenses Gets a Nice Holiday Savings Deal With a $200 Discount](https://nofilmschool.com/sigma-lens-holiday-savings)
-- [Canon Gearing Up for Massive Start to 2027 With Big Announcement Rumors Swirling](https://nofilmschool.com/canon-rumors-2027)
-- [Your Boring Scene Has One Problem](https://nofilmschool.com/why-scenes-feel-flat)
-- [DJI is Set to Officially End Support for These 11 Products on December 1st, 2026](https://nofilmschool.com/dji-products-ending-service-terms)
-- ["Don't Make It a Funeral": How Editor Christopher Cavanagh, ACE, Found the Humanity in 'Death Boom'](https://nofilmschool.com/death-boom-editor-christopher-cavanagh)
-- [This Free UK Documentary Fellowship Offers Seed Grants, Mentorship, and a £20,000 Grand Prize](https://nofilmschool.com/free-uk-documentary-contest)
-- [The Most Heartbreaking John Candy Line in 'Planes, Trains and Automobiles' Is Also Its Most Human](https://nofilmschool.com/planes-trains-automobiles-like-me)
-- [In 1983, Shirley MacLaine Delivered a Line About Love That Still Hits Hard Today](https://nofilmschool.com/terms-of-endearment-quote)
