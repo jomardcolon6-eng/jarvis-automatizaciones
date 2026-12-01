@@ -1,14 +1,14 @@
-# Música nueva - 2026-11-28
+# Música nueva - 2026-12-01
 
 Fuente: https://www.billboard.com/feed/
 
-- [Where to Watch the 100th Macy’s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton Tribute](https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/) - Sat, 28 Nov 2026 09:30:00 +0000
-- [The Killers’ Dave Keuning Says He Survived a Major Stroke: ‘By Some Miracle I Am Fine’](https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/) - Sat, 28 Nov 2026 06:32:29 +0000
-- [Olivia Rodrigo Shares Second Holiday Song ‘Miss This Christmas’ on Amazon Music](https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/) - Sat, 28 Nov 2026 00:41:10 +0000
-- [Brandy Returns in ‘Christmas Everyday: Married and Bright’ — Stream Lifetime Holiday Movie Online Free Here](https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/) - Fri, 27 Nov 2026 23:48:51 +0000
-- [Fuerza Regida Announces ‘Pisteando Con La Regida Vol. 4’ After Partial Legal Victory Against Rancho Humilde](https://www.billboard.com/music/latin/fuerza-regida-pisteando-con-la-regida-vol-4-rancho-humilde-1236390434/) - Fri, 27 Nov 2026 23:39:37 +0000
-- [Black Friday Deal: Amazon Marks Down AMC+ Subscription to Just $1.99/Month, A 75% Savings](https://www.billboard.com/culture/product-recommendations/amc-plus-2026-streaming-deals-black-friday-online-1236390413/) - Fri, 27 Nov 2026 22:38:16 +0000
-- [Soul Train Awards 2026: Here’s Where to Watch the Awards Ceremony Online Free](https://www.billboard.com/culture/product-recommendations/soul-train-awards-2026-nov-how-to-watch-live-online-free-1236388588/) - Fri, 27 Nov 2026 22:33:12 +0000
-- [FOX One Black Friday Deal: Here’s How to Save 75% Off a Streaming Subscription](https://www.billboard.com/culture/product-recommendations/fox-one-2026-streaming-deals-black-friday-online-1236390396/) - Fri, 27 Nov 2026 21:01:26 +0000
-- [Best Black Friday Audio Deals 2026: Save Up to 60% Off Bose, Apple & Beats, Sonos, Sony & More Online](https://www.billboard.com/culture/product-recommendations/best-black-friday-2026-nov-audio-headphones-deals-online-1236390314/) - Fri, 27 Nov 2026 20:09:20 +0000
-- [Goo Goo Dolls Fans Slam NBC Over Thanksgiving Halftime Show Snub: ‘Badly Handled’](https://www.billboard.com/music/music-news/goo-goo-dolls-fans-slam-thanksgiving-halftime-show-snub-1236390401/) - Fri, 27 Nov 2026 19:59:09 +0000
+- [Deezer CEO Says 1/3 of Service’s Streaming Payouts Are Now on the User-Centric Model: Interview](https://www.billboard.com/pro/deezer-ceo-user-centric-streaming-payout-model-interview/) - Tue, 01 Dec 2026 14:30:00 +0000
+- [Charlie Puth, Hilary Duff, Megan Moroney, RAYE, Riley Green, Stella Lefty to Perform on ‘Dick Clark’s New Year’s Rockin’ Eve’ 2027](https://www.billboard.com/music/concerts/dick-clarks-new-years-rockin-eve-2027-lineup-puth-lefty-duff-1236391711/) - Tue, 01 Dec 2026 14:18:26 +0000
+- [Samara Cyn on Her XXL Freshman Moment, Industry Support & What Comes Next | Billboard Up & Coming](https://www.billboard.com/video/samara-cyn-xxl-freshman-moment-industry-support-up-coming/) - Tue, 01 Dec 2026 14:00:00 +0000
+- [Timothée Chalamet Confirms He Couldn’t Handle the ‘Secondhand Smoke’ in Snoop Dogg’s Dressing Room: ‘Snoop Got Me’](https://www.billboard.com/culture/tv-film/timothee-chalamet-couldnt-handle-smoke-snoop-dressing-kimmel-1236391705/) - Tue, 01 Dec 2026 13:42:19 +0000
+- [Al Jardine Pays Tribute to Late Beach Boys Bandmate Mike Love: ‘So Long, Dear Brother’](https://www.billboard.com/music/pop/al-jardine-tribute-beach-boys-mike-love-so-long-dear-brother-1236391692/) - Tue, 01 Dec 2026 12:42:08 +0000
+- [‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness](https://www.billboard.com/music/rock/jon-landau-remembers-ex-u2-manager-paul-mcguinness-1236391688/) - Tue, 01 Dec 2026 11:06:36 +0000
+- [Snoop Dogg Says He Smoked His First Joint at Age 7 or 8](https://www.billboard.com/music/rb-hip-hop/snoopy-dogg-smoked-first-joint-at-age-7-or-8-1236391681/) - Tue, 01 Dec 2026 09:48:32 +0000
+- [The Strokes Announce Pair of Massive U.K. Headline Shows for Summer 2027](https://www.billboard.com/music/rock/strokes-uk-shows-bst-hyde-park-roundhay-festival-tickets-1236390889/) - Tue, 01 Dec 2026 09:00:00 +0000
+- [New Degree Provides Launchpad for Australia’s Next Gen of Music Professionals](https://www.billboard.com/pro/new-degree-launchpad-australia-next-generation-music-pros/) - Tue, 01 Dec 2026 08:52:36 +0000
+- [Jamie Miller Overcomes Dodgy Mic Moment For Slick ‘Babydoll’ Performance on ‘The Voice’: Watch](https://www.billboard.com/culture/tv-film/jamie-miller-babydoll-performance-the-voice-watch-1236391600/) - Tue, 01 Dec 2026 07:21:45 +0000
