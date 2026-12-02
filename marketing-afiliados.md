@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-01 12:49 AST
+# Marketing y afiliados - 2026-12-02 12:56 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [Conversational ads: What they are and how they work](https://blog.hubspot.com/marketing/conversational-ads)
+- [How to plan a marketing campaign with AI: Step by step](https://blog.hubspot.com/marketing/ai-campaign-planning)
 - [The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking](https://blog.hubspot.com/marketing/ai-fact-checking-for-writers)
 - [AEO content strategy: How we brief writers differently](https://blog.hubspot.com/marketing/aeo-content-strategy)
 - [CRM for political campaigns: Key terms and FAQs answered](https://blog.hubspot.com/marketing/crm-for-political-campaigns)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Branded vs. unbranded queries in AI search — and how to track them](https://blog.hubspot.com/marketing/branded-vs-unbranded-prompt-tracking)
 - [Obstacles in marketing automation and how to fix them [2026]](https://blog.hubspot.com/marketing/marketing-automation-challenges)
 - [Scrunch vs. Ahrefs: AI visibility tracking comparison](https://blog.hubspot.com/marketing/scrunch-vs-ahrefs)
-- [What is RAG in AI? A plain-English guide for marketers](https://blog.hubspot.com/marketing/rag-in-ai)
-- [How to find and fix your AEO keywords gap](https://blog.hubspot.com/marketing/aeo-keyword-gap-analysis)
