@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-01
+# Música nueva - 2026-12-02
 
 Fuente: https://www.billboard.com/feed/
 
-- [Deezer CEO Says 1/3 of Service’s Streaming Payouts Are Now on the User-Centric Model: Interview](https://www.billboard.com/pro/deezer-ceo-user-centric-streaming-payout-model-interview/) - Tue, 01 Dec 2026 14:30:00 +0000
-- [Charlie Puth, Hilary Duff, Megan Moroney, RAYE, Riley Green, Stella Lefty to Perform on ‘Dick Clark’s New Year’s Rockin’ Eve’ 2027](https://www.billboard.com/music/concerts/dick-clarks-new-years-rockin-eve-2027-lineup-puth-lefty-duff-1236391711/) - Tue, 01 Dec 2026 14:18:26 +0000
-- [Samara Cyn on Her XXL Freshman Moment, Industry Support & What Comes Next | Billboard Up & Coming](https://www.billboard.com/video/samara-cyn-xxl-freshman-moment-industry-support-up-coming/) - Tue, 01 Dec 2026 14:00:00 +0000
-- [Timothée Chalamet Confirms He Couldn’t Handle the ‘Secondhand Smoke’ in Snoop Dogg’s Dressing Room: ‘Snoop Got Me’](https://www.billboard.com/culture/tv-film/timothee-chalamet-couldnt-handle-smoke-snoop-dressing-kimmel-1236391705/) - Tue, 01 Dec 2026 13:42:19 +0000
-- [Al Jardine Pays Tribute to Late Beach Boys Bandmate Mike Love: ‘So Long, Dear Brother’](https://www.billboard.com/music/pop/al-jardine-tribute-beach-boys-mike-love-so-long-dear-brother-1236391692/) - Tue, 01 Dec 2026 12:42:08 +0000
-- [‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness](https://www.billboard.com/music/rock/jon-landau-remembers-ex-u2-manager-paul-mcguinness-1236391688/) - Tue, 01 Dec 2026 11:06:36 +0000
-- [Snoop Dogg Says He Smoked His First Joint at Age 7 or 8](https://www.billboard.com/music/rb-hip-hop/snoopy-dogg-smoked-first-joint-at-age-7-or-8-1236391681/) - Tue, 01 Dec 2026 09:48:32 +0000
-- [The Strokes Announce Pair of Massive U.K. Headline Shows for Summer 2027](https://www.billboard.com/music/rock/strokes-uk-shows-bst-hyde-park-roundhay-festival-tickets-1236390889/) - Tue, 01 Dec 2026 09:00:00 +0000
-- [New Degree Provides Launchpad for Australia’s Next Gen of Music Professionals](https://www.billboard.com/pro/new-degree-launchpad-australia-next-generation-music-pros/) - Tue, 01 Dec 2026 08:52:36 +0000
-- [Jamie Miller Overcomes Dodgy Mic Moment For Slick ‘Babydoll’ Performance on ‘The Voice’: Watch](https://www.billboard.com/culture/tv-film/jamie-miller-babydoll-performance-the-voice-watch-1236391600/) - Tue, 01 Dec 2026 07:21:45 +0000
+- [LCD Soundsystem’s All-Star 100th N.Y. Residency Show Raised $500K For World Central Kitchen](https://www.billboard.com/music/rock/lcd-soundsystem-100th-ny-residency-show-500k-charity-grohl-1236392867/) - Wed, 02 Dec 2026 14:30:28 +0000
+- [SiriusXM Celebrates the Year’s Biggest Hits With the ‘Billboard 2026 #1s Channel’](https://www.billboard.com/music/chart-beat/siriusxm-billboard-2026-1s-channel-1236392481/) - Wed, 02 Dec 2026 14:00:00 +0000
+- [Hans Zimmer Breaks Down How He Builds New Sounds for ‘Dune 3’ | On The Record](https://www.billboard.com/video/hans-zimmer-breaks-down-how-he-builds-new-sounds-for-dune-3/) - Wed, 02 Dec 2026 14:00:00 +0000
+- [Woody Guthrie Died in 1967, So Why Is He Up for Song of the Year at the 2027 International Folk Music Awards? (Full Nominations List)](https://www.billboard.com/music/awards/international-folk-music-awards-2027-full-nominations-list-1236392000/) - Wed, 02 Dec 2026 14:00:00 +0000
+- [Songwriters With Five or More Grammy Nominations for Song of the Year: Full List](https://www.billboard.com/lists/songwriters-five-grammy-nominations-song-of-year/) - Wed, 02 Dec 2026 14:00:00 +0000
+- [2026 Spotify Wrapped: KATSEYE Make History as Spotify’s First Global Breakthrough Artist, Bad Bunny Repeats as Global Top Artist](https://www.billboard.com/music/music-news/2026-spotify-wrapped-bad-bunny-katseye-djo-list-1236392859/) - Wed, 02 Dec 2026 13:51:35 +0000
+- [Ne-Yo, Akon & Ashanti to Headline New AllOut R&B Festival in Milton Keynes](https://www.billboard.com/music/music-news/allout-festival-milton-keynes-lineup-neyo-akon-ashanti-1236392832/) - Wed, 02 Dec 2026 12:51:34 +0000
+- [All-Star Tribute to Late Screaming Trees Singer Mark Lanegan to Feature Dave Gahan, Greg Dulli, Josh Homme, J Mascis & More](https://www.billboard.com/music/rock/mark-lanegan-tribute-lineup-gahan-dulli-homme-mascis-tickets-1236392848/) - Wed, 02 Dec 2026 12:49:46 +0000
+- [Ann Wilson Shares Update After Leg Surgery](https://www.billboard.com/music/rock/ann-wilson-update-leg-surgery-1236392794/) - Wed, 02 Dec 2026 08:45:13 +0000
+- [Bon Jovi Expands 2027 Stadium Tour of Australia](https://www.billboard.com/music/concerts/bon-jovi-expands-2027-stadium-tour-australia-1236392602/) - Wed, 02 Dec 2026 06:03:32 +0000
