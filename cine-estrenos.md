@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-01 15:27 UTC (9:15 AM AST)
+Actualizado: 2026-12-02 15:25 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [Steve Carell Was Known For Comedy, But This 2014 Thriller Earned Him An Oscar Nomination](https://www.slashfilm.com/2329195/steve-carell-comedy-2014-thriller-oscar-nomination-foxcatcher/)
-  - Publicado: Tue, 01 Dec 2026 15:00:00 +0000
-- [Harry Potter Season 1 Release Schedule: When Do New Episodes Come Out On HBO?](https://www.slashfilm.com/2332059/harry-potter-season-1-release-schedule-hbo/)
-  - Publicado: Tue, 01 Dec 2026 14:55:17 +0000
-- [Voltron Trailer: Henry Cavill Brings The Beloved '80s Cartoon To Live-Action On Prime Video](https://www.slashfilm.com/2331992/henry-cavill-voltron-prime-video-movie-trailer/)
-  - Publicado: Tue, 01 Dec 2026 14:05:21 +0000
-- [Hexed's Box Office Failure Proves One Thing About Disney Animated Movies](https://www.slashfilm.com/2331662/hexed-box-office-failure-proof-disney-animated-movies-expensive/)
-  - Publicado: Tue, 01 Dec 2026 12:45:00 +0000
-- [37 Years Later, Clark Griswold's Christmas Vacation Line Is Still The Funniest Holiday Quote Ever](https://www.slashfilm.com/2328023/clark-griswold-christmas-vacation-line-funniest-holiday-quote/)
-  - Publicado: Tue, 01 Dec 2026 09:10:00 +0000
-- [What Focker In-Law's Box Office Means For The Future Of The Franchise](https://www.slashfilm.com/2331528/focker-in-law-box-office-franchise-future-meaning/)
-  - Publicado: Tue, 01 Dec 2026 01:45:00 +0000
-- [Why James Gunn's Superman-Inspired Horror Movie Brightburn Never Got A Sequel](https://www.slashfilm.com/2329643/james-gunn-superman-horror-movie-sequel-brightburn/)
-  - Publicado: Tue, 01 Dec 2026 00:00:00 +0000
-- [Rings Of Power Season 4 Can Give A Throwaway Lord Of The Rings Line A Sad Origin](https://www.slashfilm.com/2329512/rings-of-power-season-4-lord-of-the-rings-line-sad-origin/)
-  - Publicado: Mon, 30 Nov 2026 23:00:00 +0000
-- [Netflix's Latest Move Could Forever Change The Streamer's Position In Hollywood](https://www.slashfilm.com/2331714/netflix-mike-de-luca-pam-abdy-label-change-streamer-position-hollywood/)
-  - Publicado: Mon, 30 Nov 2026 22:52:51 +0000
-- [Starfighter Doesn't Look Like Star Wars, But That's Exactly What The Franchise Needs](https://www.slashfilm.com/2331606/starfighter-not-look-like-star-wars-what-franchise-needs/)
-  - Publicado: Mon, 30 Nov 2026 21:44:41 +0000
-- [Willem Dafoe And Christoph Waltz's Forgotten 2022 Western Thriller Deserves More Attention](https://www.slashfilm.com/2325674/willem-dafoe-christoph-waltz-2022-western-thriller-dead-for-a-dollar/)
-  - Publicado: Mon, 30 Nov 2026 21:00:00 +0000
-- [Quentin Tarantino's Infamous 10-Movie Rule May Be Coming To An End](https://www.slashfilm.com/2331517/quentin-tarantino-10-movie-rule-end/)
-  - Publicado: Mon, 30 Nov 2026 20:58:22 +0000
-- [Kayce Dutton Introduces Pete Calvin To Yellowstone's Darkest Tradition In Marshals Season 2](https://www.slashfilm.com/2331500/marshals-season-2-kayce-dutton-pete-calvin-yellowstone-train-station/)
-  - Publicado: Mon, 30 Nov 2026 20:50:10 +0000
-- [Harry Potter TV Spot Offers The Best Look Yet At HBO's Redesigned Hogwarts Castle](https://www.slashfilm.com/2331452/harry-potter-tv-spot-hbo-hogwarts-castle-redesign/)
-  - Publicado: Mon, 30 Nov 2026 20:25:36 +0000
-- [Marshals Gives Kayce Dutton A New Love Interest Courtesy Of Taylor Sheridan's Travis Wheatley](https://www.slashfilm.com/2331449/marshals-kayce-dutton-love-interest-shelby-gaines-explained/)
-  - Publicado: Mon, 30 Nov 2026 20:23:53 +0000
+- [The One Movie Michael Caine Regretted Was A Horror Box Office Bomb](https://www.slashfilm.com/2333323/michael-caine-movie-regret-horror-box-office-bomb-the-swarm/)
+  - Publicado: Wed, 02 Dec 2026 15:00:00 +0000
+- [All 29 Seasons Of South Park Have A New Streaming Home](https://www.slashfilm.com/2333388/south-park-29-seasons-streaming-hbo-max/)
+  - Publicado: Wed, 02 Dec 2026 14:32:18 +0000
+- [How To Watch Klara And The Sun At Home](https://www.slashfilm.com/2333363/how-watch-klara-and-the-sun-home/)
+  - Publicado: Wed, 02 Dec 2026 14:06:00 +0000
+- [Michael Caine Received Two Unusual Pieces Of Acting Advice From John Wayne](https://www.slashfilm.com/2332961/michael-caine-john-wayne-acting-advice/)
+  - Publicado: Wed, 02 Dec 2026 14:00:00 +0000
+- [Michael Caine Had A Supporting Role In The Best Sci-Fi Movie Of The 2000s](https://www.slashfilm.com/2332914/michael-caine-supporting-role-best-sci-fi-movie-2000s-children-of-men/)
+  - Publicado: Wed, 02 Dec 2026 13:00:00 +0000
+- [All Of A Sudden Review: Radical Compassion And Anti-Capitalism Make One Of The Best Films Of The Year](https://www.slashfilm.com/2333293/all-of-a-sudden-movie-review/)
+  - Publicado: Wed, 02 Dec 2026 12:25:03 +0000
+- [79 Years Later, Miracle On 34th Street's Line On Faith Remains The Greatest Christmas Quote](https://www.slashfilm.com/2331981/miracle-on-34th-street-line-faith-greatest-christmas-quote/)
+  - Publicado: Wed, 02 Dec 2026 09:10:00 +0000
+- [Michael Caine's Overlooked Spy Movies Are The Perfect Answer To James Bond](https://www.slashfilm.com/2333198/michael-caine-spy-movies-perfect-answer-james-bond-harry-palmer/)
+  - Publicado: Wed, 02 Dec 2026 05:57:49 +0000
+- [A Hollywood Legend Talked Michael Caine Out Of Retiring In The '90s](https://www.slashfilm.com/2333180/jack-nicholson-michael-caine-acting-retirement-90s/)
+  - Publicado: Wed, 02 Dec 2026 03:48:01 +0000
+- [Big Changes Are Coming To Star Trek In 2027](https://www.slashfilm.com/2329183/star-trek-2027-changes-explained/)
+  - Publicado: Wed, 02 Dec 2026 01:45:00 +0000
+- [5 Best Iron Man Adaptations (Not Counting Robert Downey Jr.), Ranked](https://www.slashfilm.com/2330358/iron-man-best-adaptations-not-rdj-ranked/)
+  - Publicado: Wed, 02 Dec 2026 00:00:00 +0000
+- [Michael Caine's Performance In This Parody Movie Is Its Only Saving Grace](https://www.slashfilm.com/2333067/michael-caine-performance-parody-movie-only-saving-grace-goldmember/)
+  - Publicado: Tue, 01 Dec 2026 22:55:40 +0000
+- [Michael Caine Delivered One Of His Best Performances In A Ridiculous Rom-Com](https://www.slashfilm.com/2333053/michael-caine-best-performance-rom-com-miss-congeniality/)
+  - Publicado: Tue, 01 Dec 2026 22:34:09 +0000
+- [Michael Caine's Greatest Performance Was In The Best Muppet Movie](https://www.slashfilm.com/2333033/michael-caine-greatest-performance-the-muppet-christmas-carol/)
+  - Publicado: Tue, 01 Dec 2026 22:21:28 +0000
+- [Latveria: Doctor Doom's Home Country In Marvel Comics, Explained](https://www.slashfilm.com/2330091/latveria-doctor-doom-home-country-marvel-comics-explained/)
+  - Publicado: Tue, 01 Dec 2026 22:00:00 +0000
