@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-01 10:57 AST
+# Cine diario - 2026-12-02 11:08 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Italian Court Fines Netflix Over Michelangelo Penis Joke in Michael Bay Movie](https://www.hollywoodreporter.com/movies/movie-news/italian-court-fines-netflix-reynolds-michelangelo-penis-joke-1236765663/)
-- [HBO’s ‘Harry Potter’ to Debut With Two Episodes, Exact Premiere Timing Revealed](https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-time-hbo-1236765648/)
-- [Nancy Dubuc’s Next Chapter: Building Communities Around Women’s Sports](https://www.hollywoodreporter.com/business/business-news/togethxr-boss-womens-sports-jason-sudeikis-1236764740/)
-- [A Huw Edwards Documentary Creates Major Problems for Channel 4](https://www.hollywoodreporter.com/tv/tv-news/huw-edwards-guilty-documentary-channel-4-resigns-tv-nandy-1236765664/)
-- [‘The Studio’ Heads to Venice, Reveals Premiere Date in Season 2 Teaser](https://www.hollywoodreporter.com/tv/tv-news/the-studio-season-2-premiere-date-teaser-1236765366/)
-- [Animators Can Be “Benevolent Gods With Lower Back Pain”: The THR Animation Roundtable](https://www.hollywoodreporter.com/movies/movie-features/thr-animation-roundtable-bill-hader-wildwood-hexed-in-waves-1236761853/)
-- [“I Thought It Wasn’t Going to Happen for Me”: Alex Hassell on Attaining Late-Career Sex Symbol Status With ‘Rivals’](https://www.hollywoodreporter.com/tv/tv-features/alex-hassell-rivals-season-2-3-interview-disney-hulu-tv-1236764708/)
-- [Jenna Coleman, Michael Sheen Team for Tudor Drama ‘Majesty,’ Set in King Henry VIII’s Court](https://www.hollywoodreporter.com/tv/tv-news/jenna-coleman-michael-sheen-majesty-itv-henry-viii-series-1236765645/)
-- [AI Agents Take Aim at Hollywood’s Streaming Cash](https://www.hollywoodreporter.com/business/business-news/ai-agents-muse-streaming-cash-1236765622/)
-- [Netflix’s New Releases Coming in December 2026](https://www.hollywoodreporter.com/tv/tv-news/netflix-december-2026-new-releases-movies-tv-1236765563/)
+- [Miriam Shor Is a Suburban Mom Pursuing Her Filmmaking Dreams in the Trailer for Festival Hit ‘Magic Hour’ (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/miriam-shor-magic-hour-trailer-release-date-1236767107/)
+- [Britney Spears Inspires New Zine Project Featuring Unreleased Archival Images, A-List Contributions](https://www.hollywoodreporter.com/music/music-news/britney-spears-photos-zine-merch-collection-humberto-leon-1236766592/)
+- [Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control”](https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/)
+- [‘Backrooms’ Producer Chris Ferguson, Jason Priestley to Receive Awards at British Columbia Directors Conference (Exclusive)](https://www.hollywoodreporter.com/business/business-news/backrooms-chris-ferguson-jason-priestley-spotlight-awards-1236765751/)
+- [The Hollywood Reporter’s 100 Most Powerful Women in Entertainment](https://www.hollywoodreporter.com/lists/hollywood-reporter-women-in-entertainment-list-2026/)
+- [France Is the Test Ground for Netflix and Amazon Deals With Broadcasters. It’s Been a Mixed Bag](https://www.hollywoodreporter.com/business/business-news/netflix-amazon-france-broadcaster-deals-pros-cons-data-1236764787/)
+- [Jason Flemyng Boards ‘G.S.W.,’ Short Starring Genevieve O’Reilly, as Exec Producer (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/jason-flemyng-g-s-w-short-film-with-genevieve-oreilly-ep-1236767275/)
+- [Joe Rogan Tops Spotify’s Podcast List for Seventh Year In a Row](https://www.hollywoodreporter.com/business/business-news/joe-rogan-tops-spotify-podcast-list-1236766799/)
+- [Spotify Wrapped 2026: Bad Bunny Dominates Once Again in a Throwback-Heavy Year](https://www.hollywoodreporter.com/music/music-news/spotify-wrapped-2026-bad-bunny-top-global-artist-album-1236766835/)
+- [‘Baywatch’ Reboot Sells to 155 Territories Worldwide](https://www.hollywoodreporter.com/tv/tv-news/baywatch-sells-to-155-territories-worldwide-1236767327/)
