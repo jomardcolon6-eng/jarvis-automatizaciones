@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-01 17:05 UTC (11:15 AM AST)
+Actualizado: 2026-12-02 17:16 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Rental Renovations with the Highest Returns (100%+ ROIs)](https://www.biggerpockets.com/blog/real-estate-1364)
+  - Publicado: Wed, 02 Dec 2026 12:00:26 +0000
+- [New Airbnb House Rules (What Changes for Hosts NOW)](https://www.biggerpockets.com/blog/rookie-804)
+  - Publicado: Wed, 02 Dec 2026 12:00:15 +0000
 - [Zillow: The Housing Market Enters “Peak Despair” (Will 2027 Get Better?)](https://www.biggerpockets.com/blog/on-the-market-482)
   - Publicado: Tue, 01 Dec 2026 12:00:00 +0000
 - [This One Property Pays Us $100K+/Year in Rent (with One Big Catch)](https://www.biggerpockets.com/blog/rookie-803)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 23 Nov 2026 12:00:31 +0000
 - [No W-2? Why These Banks Still Say Yes! (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-799)
   - Publicado: Fri, 20 Nov 2026 12:00:21 +0000
-- [Home Prices Just Ended a 13-Year Streak | Nov. 2026 Housing Market Update](https://www.biggerpockets.com/blog/real-estate-1359)
-  - Publicado: Fri, 20 Nov 2026 12:00:10 +0000
-- [I Was Underpricing My Houston Rentals by $2,460/Year—A $20 Report Caught It](https://www.biggerpockets.com/blog/i-was-underpricing-my-houston-rentals-by-2460-year-a-20-report-caught-it)
-  - Publicado: Thu, 19 Nov 2026 14:38:13 +0000
