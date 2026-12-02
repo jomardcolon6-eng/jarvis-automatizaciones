@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-01 14:22 AST
+# Tendencias en Puerto Rico - 2026-12-02 14:23 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [michael caine](https://trends.google.com/trending/rss?geo=PR)
-- [haloti ngata](https://trends.google.com/trending/rss?geo=PR)
-- [lakers vs rockets](https://trends.google.com/trending/rss?geo=PR)
-- [spurs - bucks](https://trends.google.com/trending/rss?geo=PR)
-- [secretario](https://trends.google.com/trending/rss?geo=PR)
-- [lakers - rockets](https://trends.google.com/trending/rss?geo=PR)
-- [seguro](https://trends.google.com/trending/rss?geo=PR)
-- [salud](https://trends.google.com/trending/rss?geo=PR)
-- [frente frío](https://trends.google.com/trending/rss?geo=PR)
-- [juan amador](https://trends.google.com/trending/rss?geo=PR)
+- [real sociedad - real madrid](https://trends.google.com/trending/rss?geo=PR)
+- [viejo san juan](https://trends.google.com/trending/rss?geo=PR)
+- [pensión](https://trends.google.com/trending/rss?geo=PR)
+- [tren](https://trends.google.com/trending/rss?geo=PR)
+- [amazon](https://trends.google.com/trending/rss?geo=PR)
+- [gemini](https://trends.google.com/trending/rss?geo=PR)
+- [cámara baja](https://trends.google.com/trending/rss?geo=PR)
+- [spotify wrapped 2026](https://trends.google.com/trending/rss?geo=PR)
+- [jazz - warriors](https://trends.google.com/trending/rss?geo=PR)
+- [knicks vs bulls](https://trends.google.com/trending/rss?geo=PR)
