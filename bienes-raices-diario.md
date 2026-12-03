@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-02 17:16 UTC (11:15 AM AST)
+Actualizado: 2026-12-03 17:20 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Jeff Bezos Thinks He Can Fix the Housing Market](https://www.biggerpockets.com/blog/on-the-market-483)
+  - Publicado: Thu, 03 Dec 2026 12:00:13 +0000
+- [Should a Multifamily Property Be Your First Deal?](https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal)
+  - Publicado: Thu, 03 Dec 2026 02:17:00 +0000
 - [Rental Renovations with the Highest Returns (100%+ ROIs)](https://www.biggerpockets.com/blog/real-estate-1364)
   - Publicado: Wed, 02 Dec 2026 12:00:26 +0000
 - [New Airbnb House Rules (What Changes for Hosts NOW)](https://www.biggerpockets.com/blog/rookie-804)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 23 Nov 2026 17:26:44 +0000
 - [8 Rental Units Were All She Needed to Quit Corporate America (in 2 Years)](https://www.biggerpockets.com/blog/real-estate-1360)
   - Publicado: Mon, 23 Nov 2026 12:00:49 +0000
-- [1 Paid-Off Rental vs. 3 Rentals with Mortgages: Which One Wins?(Rookie Reply)](https://www.biggerpockets.com/blog/rookie-800)
-  - Publicado: Mon, 23 Nov 2026 12:00:31 +0000
-- [No W-2? Why These Banks Still Say Yes! (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-799)
-  - Publicado: Fri, 20 Nov 2026 12:00:21 +0000
