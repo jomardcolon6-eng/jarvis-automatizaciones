@@ -1,9 +1,31 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-02 18:02 UTC (12:15 PM AST)
+Actualizado: 2026-12-03 18:10 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Deal alert: Save up to 20% on Europe cruises with this amazing offer](https://thepointsguy.com/cruise/deals/ponant-holiday-cruise-offer/)
+  - Publicado: 2026-12-03T18:00:07.000Z
+- [Why I keep the Amex Platinum card despite its high $895 annual fee](https://thepointsguy.com/credit-cards/why-i-keep-the-amex-platinum-card/)
+  - Publicado: 2026-12-03T17:00:29.000Z
+- [Atmos Rewards December Members Day: Fly to London and Rio de Janeiro from 20,000 points](https://thepointsguy.com/deals/alaska-airlines-global-getaways-promotion/)
+  - Publicado: 2026-12-03T16:30:23.000Z
+- [Last chance: 6 ways to redeem Capital One’s 75,000-mile welcome offer for maximum value](https://thepointsguy.com/news/maximize-capital-one-bonus/)
+  - Publicado: 2026-12-03T16:00:43.000Z
+- [12 surprising winter vacation ideas for a warm-weather getaway](https://thepointsguy.com/travel/warm-winter-vacation-ideas/)
+  - Publicado: 2026-12-03T15:00:16.000Z
+- [How I’m stacking $800 in Hilton credits toward 1 Croatia stay](https://thepointsguy.com/credit-cards/hilton-aspire-resort-credit-deposit-strategy/)
+  - Publicado: 2026-12-03T14:00:49.000Z
+- [United Airlines flyers land major time-saver at West Coast hub](https://thepointsguy.com/news/united-airlines-one-stop-security-sydney-san-francisco/)
+  - Publicado: 2026-12-03T13:00:22.000Z
+- [It's official: Delta to add Seattle-Singapore flights in 2027, ending months of speculation](https://thepointsguy.com/news/delta-air-lines-new-route-seattle-singapore-2027/)
+  - Publicado: 2026-12-03T01:00:41.000Z
+- [The 10 best places to travel in January 2027](https://thepointsguy.com/travel/the-best-places-to-travel-in-january/)
+  - Publicado: 2026-12-02T23:30:39.000Z
+- [Amex Platinum Card review: Luxury benefits and premium perks for frequent travelers](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
+  - Publicado: 2026-12-02T22:30:04.000Z
+- [EU261 airline delay compensation: How to get paid when things go wrong](https://thepointsguy.com/guide/eu261-airline-delay-compensation/)
+  - Publicado: 2026-12-02T21:00:41.000Z
 - [Monthly checklist: Credit card perks and benefits you should be using in December](https://thepointsguy.com/credit-cards/credit-cards-monthly-checklist/)
   - Publicado: 2026-12-02T18:00:15.000Z
 - [How to earn and redeem IHG food-and-beverage rewards](https://thepointsguy.com/loyalty-programs/ihg-food-beverage-rewards/)
@@ -12,25 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-02T16:47:35.000Z
 - [Mexico updates travel requirements for children: What documents should you bring?](https://thepointsguy.com/travel/mexico-updates-travel-requirements-children/)
   - Publicado: 2026-12-02T15:30:13.000Z
-- [Capital One miles: How to get maximum value when redeeming miles](https://thepointsguy.com/loyalty-programs/redeeming-capital-one-miles-maximum-value/)
-  - Publicado: 2026-12-02T15:00:13.000Z
-- [Your Amex Platinum can even unlock benefits on cruises and yachts](https://thepointsguy.com/credit-cards/amex-platinum-cruise-yacht-collection-benefits/)
-  - Publicado: 2026-12-02T14:20:34.000Z
-- [Europe's entry and exit system still causing 'unacceptable' airport backups: Will something change?](https://thepointsguy.com/news/european-ees-airport-frustration-travelers/)
-  - Publicado: 2026-12-02T12:30:39.000Z
-- [Last chance to activate Chase Freedom Q4 categories: Up to 7% back on dining, grocery stores and American Red Cross donations](https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/)
-  - Publicado: 2026-12-02T12:00:59.000Z
-- [Allegiant becomes 3rd US airline to pick Amazon Leo for inflight Wi-Fi](https://thepointsguy.com/news/allegiant-air-inflight-wifi-amazon-leo/)
-  - Publicado: 2026-12-02T06:01:10.000Z
-- [10 underrated winter travel destinations for those seeking sun, snow — and even storms](https://thepointsguy.com/travel/underrated-winter-travel-destinations/)
-  - Publicado: 2026-12-01T22:30:34.000Z
-- [The best credit card welcome bonuses of December 2026](https://thepointsguy.com/credit-cards/limited-time-card-offers/)
-  - Publicado: 2026-12-01T22:02:21.000Z
-- [8 incredible ways to redeem 300,000 Amex Membership Rewards points](https://thepointsguy.com/credit-cards/redeem-300000-amex-membership-rewards-points/)
-  - Publicado: 2026-12-01T20:00:33.000Z
-- [Amazing Capital One Shopping offers: Up to 100% back in rewards with popular retailers](https://thepointsguy.com/deals/capital-one-shopping-deals/)
-  - Publicado: 2026-12-01T18:30:16.000Z
-- [40 years of marriage, a dozen airport hotels and plenty of points: Our unlikely anniversary tradition](https://thepointsguy.com/guide/milestone-anniversary-airports/)
-  - Publicado: 2026-12-01T17:00:31.000Z
-- [How to turn Chase Ultimate Rewards points into cash for investing](https://thepointsguy.com/credit-cards/chase-ultimate-rewards-invest-your-points/)
-  - Publicado: 2026-12-01T16:30:40.000Z
