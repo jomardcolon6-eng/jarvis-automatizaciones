@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-02 11:08 AST
+# Cine diario - 2026-12-03 11:13 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Miriam Shor Is a Suburban Mom Pursuing Her Filmmaking Dreams in the Trailer for Festival Hit ‘Magic Hour’ (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/miriam-shor-magic-hour-trailer-release-date-1236767107/)
-- [Britney Spears Inspires New Zine Project Featuring Unreleased Archival Images, A-List Contributions](https://www.hollywoodreporter.com/music/music-news/britney-spears-photos-zine-merch-collection-humberto-leon-1236766592/)
-- [Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control”](https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/)
-- [‘Backrooms’ Producer Chris Ferguson, Jason Priestley to Receive Awards at British Columbia Directors Conference (Exclusive)](https://www.hollywoodreporter.com/business/business-news/backrooms-chris-ferguson-jason-priestley-spotlight-awards-1236765751/)
-- [The Hollywood Reporter’s 100 Most Powerful Women in Entertainment](https://www.hollywoodreporter.com/lists/hollywood-reporter-women-in-entertainment-list-2026/)
-- [France Is the Test Ground for Netflix and Amazon Deals With Broadcasters. It’s Been a Mixed Bag](https://www.hollywoodreporter.com/business/business-news/netflix-amazon-france-broadcaster-deals-pros-cons-data-1236764787/)
-- [Jason Flemyng Boards ‘G.S.W.,’ Short Starring Genevieve O’Reilly, as Exec Producer (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/jason-flemyng-g-s-w-short-film-with-genevieve-oreilly-ep-1236767275/)
-- [Joe Rogan Tops Spotify’s Podcast List for Seventh Year In a Row](https://www.hollywoodreporter.com/business/business-news/joe-rogan-tops-spotify-podcast-list-1236766799/)
-- [Spotify Wrapped 2026: Bad Bunny Dominates Once Again in a Throwback-Heavy Year](https://www.hollywoodreporter.com/music/music-news/spotify-wrapped-2026-bad-bunny-top-global-artist-album-1236766835/)
-- [‘Baywatch’ Reboot Sells to 155 Territories Worldwide](https://www.hollywoodreporter.com/tv/tv-news/baywatch-sells-to-155-territories-worldwide-1236767327/)
+- [TikTok Brings Back the TikTok Awards for a Second Year](https://www.hollywoodreporter.com/business/digital/tiktok-awards-return-ariana-madix-host-1236768598/)
+- [Paramount’s New Powerhouse Finally Breaks Her Silence](https://www.hollywoodreporter.com/movies/movie-features/dana-goldberg-paramount-warner-bros-skydance-1236766008/)
+- [Look What You Made Them Do: The Psychology of Swifties](https://www.hollywoodreporter.com/music/music-features/swifties-power-taylor-swift-devoted-fans-1236766002/)
+- [Charli XCX, Phoebe Bridgers, David Byrne on the Inherently Embarrassing Art of Songwriting](https://www.hollywoodreporter.com/music/music-features/charli-xcx-phoebe-bridgers-songwriter-roundtable-1236766003/)
+- [Rotterdam Film Fest to Honor ‘The Beast’ Cinematographer Josée Deshaies, Sets Jury Including ‘Roma’ Producer](https://www.hollywoodreporter.com/movies/movie-news/robbie-muller-award-the-beast-dp-josee-deshaies-jury-1236768561/)
+- [Tribeca Launching Live Late Night Celebrity Talk Show at Portugal Film Festival](https://www.hollywoodreporter.com/movies/movie-news/tribeca-late-night-talk-show-portugal-film-festival-1236767731/)
+- [Netflix Is Recreating Willy Wonka’s Chocolate Factory for Its Latest Experiential Push](https://www.hollywoodreporter.com/business/business-news/netflix-recreating-willy-wonka-chocolate-factory-vegas-1236768273/)
+- [Tribeca Studios, Lin-Manuel Miranda Family Fellowship, Hispanic Federation Set Second Colectivo Filmmaking Cohort (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/tribeca-lin-manuel-miranda-colectivo-2026-short-film-teams-1236768366/)
+- [‘November 1963’ Review: John Travolta in a JFK Assassination Thriller That’s Both Sensationalistic and Soporific](https://www.hollywoodreporter.com/movies/movie-reviews/november-1963-review-john-travolta-jfk-assassination-1236767609/)
+- [Film Shoots On New York City Streets Are Soaring. That’s By Design](https://www.hollywoodreporter.com/business/business-news/film-shoots-new-york-city-streets-1236767433/)
