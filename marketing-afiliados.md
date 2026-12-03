@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-02 12:56 AST
+# Marketing y afiliados - 2026-12-03 12:56 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [How to improve brand visibility in AI search: 8 data-backed content changes to try](https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search)
+- [How to install and use Claude Skills right away [2026]](https://blog.hubspot.com/marketing/use-claude-skills)
 - [Conversational ads: What they are and how they work](https://blog.hubspot.com/marketing/conversational-ads)
 - [How to plan a marketing campaign with AI: Step by step](https://blog.hubspot.com/marketing/ai-campaign-planning)
 - [The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking](https://blog.hubspot.com/marketing/ai-fact-checking-for-writers)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [AEO benchmarking: What market data reveals about AI search](https://blog.hubspot.com/marketing/aeo-benchmarking)
 - [How to use AI to write a blog post (that isn’t slop)](https://blog.hubspot.com/marketing/how-to-use-ai-to-write-a-blog-post)
 - [Branded vs. unbranded queries in AI search — and how to track them](https://blog.hubspot.com/marketing/branded-vs-unbranded-prompt-tracking)
-- [Obstacles in marketing automation and how to fix them [2026]](https://blog.hubspot.com/marketing/marketing-automation-challenges)
-- [Scrunch vs. Ahrefs: AI visibility tracking comparison](https://blog.hubspot.com/marketing/scrunch-vs-ahrefs)
