@@ -1,7 +1,10 @@
-# Empleos remotos - 2026-12-02 11:10 AST
+# Empleos remotos - 2026-12-03 11:16 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
+- [Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)](https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract)
+- [V4C.ai: Databricks QA Engineer](https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer)
+- [Boulevard: Staff Software Engineer, Ecosystem](https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem)
 - [Sezzle: Data Engineer II, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting)
 - [Sezzle: Senior Data Engineer, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting)
 - [University of the People: Adjunct Instructor - Multiple Disciplines](https://weworkremotely.com/remote-jobs/university-of-the-people-adjunct-instructor-multiple-disciplines)
@@ -14,6 +17,3 @@ Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 - [OneImaging: Cloud Systems Administrator](https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator)
 - [OpenTrain AI: Full-Stack Engineer](https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer)
 - [Karat: Software Engineer Interviewer](https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer)
-- [Golden 1 Credit Union: Web Applications Programmer II (Sitecore Development Required)](https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required)
-- [EPAM Systems: Senior Web Application Security Engineer](https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer)
-- [Vertican: Senior Applied AI Engineer, Document Intelligence](https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence)
