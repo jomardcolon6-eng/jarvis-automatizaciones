@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-02
+# Música diaria - 2026-12-03
 
 Fuente: https://www.billboard.com/feed/
 
-- [‘The Tupac Tapes’ Shows the More Complicated Human Behind the Deified Rap Icon](https://www.billboard.com/music/rb-hip-hop/the-tupac-tapes-reaction-essay-1236392317/) - Wed, 02 Dec 2026 16:50:35 +0000
-- [Halle Bailey & DDG Settle Custody Battle After He Agrees To Pay $11K Per Month Child Support](https://www.billboard.com/music/rb-hip-hop/halle-bailey-ddg-settle-custody-battle-child-support-1236392970/) - Wed, 02 Dec 2026 16:33:44 +0000
-- [What Was the First Movie Soundtrack to Top the Billboard 200? The First Charity Album? 10 Types of Various Artists Compilations & Their First No. 1](https://www.billboard.com/lists/various-artists-compilations-number-one-billboard-200-first/) - Wed, 02 Dec 2026 16:20:58 +0000
-- [Matt Rife, Leanne Morgan & More on Monthly Comedy Boxscore Recap: By the Numbers](https://www.billboard.com/lists/matt-rife-october-comedy-boxscore-recap/) - Wed, 02 Dec 2026 15:56:53 +0000
-- [Spotify Wrapped 2026 Has Arrived: Here’s How to Find Yours](https://www.billboard.com/music/music-news/spotify-wrapped-2026-how-to-find-it-1236392922/) - Wed, 02 Dec 2026 15:50:38 +0000
-- [BTS Hits Best-Yet Attendance on Monthly Boxscore Report](https://www.billboard.com/pro/bts-october-monthly-boxscore-report/) - Wed, 02 Dec 2026 15:30:13 +0000
-- [‘Tis the Season: 25 Best Christian Songs by Country Artists (Critic’s Choice)](https://www.billboard.com/lists/best-christian-songs-country-singers/) - Wed, 02 Dec 2026 15:30:09 +0000
-- [Sienna Spiro on Grammy Glory, Ignoring Haters & Her Rapid Rise: ‘I’m So Grateful & Shocked’](https://www.billboard.com/music/features/sienna-spiro-billboard-uk-cover-story-interview-1236391608/) - Wed, 02 Dec 2026 15:00:00 +0000
-- [Armenta Signs With Double P, Peso Pluma Calls Him ‘An Incredible Talent for Storytelling’](https://www.billboard.com/pro/armenta-signs-peso-pluma-george-prajin-double-p-management/) - Wed, 02 Dec 2026 15:00:00 +0000
-- [Happy Birthday! Britney Spears Celebrates Her 45th With ‘Forever’ Zine, Merch](https://www.billboard.com/music/pop/britney-spears-45th-birthday-forever-zine-merch-drop-1236392670/) - Wed, 02 Dec 2026 15:00:00 +0000
+- [Taylor Swift Gives An Update on Her Feature Film Writing/Directing Debut, But It’s Not the News Swifties Wanted](https://www.billboard.com/music/pop/taylor-swift-update-feature-film-writing-directing-debut-1236393792/) - Thu, 03 Dec 2026 16:44:03 +0000
+- [What Will Taylor Swift Do For an Encore to the Biggest Tour of All Time? That’s a Great Question](https://www.billboard.com/music/pop/taylor-swift-talks-plans-follow-up-eras-tour-1236393849/) - Thu, 03 Dec 2026 16:23:39 +0000
+- [Livestream Concert Deals: Here’s How to Get 35% Off Nugs Streaming Service](https://www.billboard.com/culture/product-recommendations/best-nugs-deals-livestream-music-concerts-online-1235997929/) - Thu, 03 Dec 2026 16:00:28 +0000
+- [Before ‘Bob’s Burgers’ Holiday Short, Dive Into the Snowy New Song ‘Louise’s Christmas Wish’](https://www.billboard.com/culture/tv-film/bobs-burgers-holiday-special-song-louises-christmas-wish-1236393550/) - Thu, 03 Dec 2026 16:00:00 +0000
+- [2027 NAACP Image Awards to Introduce 10 New African Categories](https://www.billboard.com/music/awards/2027-naacp-image-awards-new-african-categories-1236393527/) - Thu, 03 Dec 2026 16:00:00 +0000
+- [Tunji Balogun Named President of Urban Music at Warner Records](https://www.billboard.com/pro/tunji-balogun-warner-records-head-urban-music/) - Thu, 03 Dec 2026 15:05:47 +0000
+- [‘He Would Have Loved To See It Continue’: Barry Manilow, Brandi Carlile and More On Best Clive Davis Pre-Grammy Gala Memories](https://www.billboard.com/lists/clive-davis-pre-grammy-gala-stories/) - Thu, 03 Dec 2026 15:05:00 +0000
+- [CD Baby Relaunches Distribution Platform Under Virgin Music](https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/) - Thu, 03 Dec 2026 14:30:04 +0000
+- [A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’](https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/) - Thu, 03 Dec 2026 14:24:07 +0000
+- [Adéla, Slayyyter, Sienna Spiro & More Nominated for 2027 TikTok Awards US: Full Nominations List](https://www.billboard.com/lists/2027-tiktok-awards-us-nominees-list-adela-slayyyter/) - Thu, 03 Dec 2026 14:00:00 +0000
