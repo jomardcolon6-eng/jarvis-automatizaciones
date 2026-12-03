@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-02 15:39 UTC (9:30 AM AST)
+Actualizado: 2026-12-03 15:56 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [Uber rival Bolt to acquire Bird and Spin assets in North American expansion](https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/)
-  - Publicado: Wed, 02 Dec 2026 14:50:26 +0000
-- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
-  - Publicado: Wed, 02 Dec 2026 14:35:00 +0000
-- [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
-  - Publicado: Wed, 02 Dec 2026 14:00:00 +0000
-- [Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/)
-  - Publicado: Wed, 02 Dec 2026 13:01:50 +0000
-- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)
-  - Publicado: Wed, 02 Dec 2026 13:00:00 +0000
-- [Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/)
-  - Publicado: Wed, 02 Dec 2026 13:00:00 +0000
-- [Motional goes driverless in Las Vegas](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/)
-  - Publicado: Wed, 02 Dec 2026 13:00:00 +0000
-- [Europe’s Planet A looks beyond climate tech with new $215M fund](https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/)
-  - Publicado: Wed, 02 Dec 2026 07:00:00 +0000
-- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
-  - Publicado: Tue, 01 Dec 2026 23:45:58 +0000
-- [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
-  - Publicado: Tue, 01 Dec 2026 23:25:16 +0000
-- [Tariffs and taxes push battery prices up, but maybe not for long](https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/)
-  - Publicado: Tue, 01 Dec 2026 23:00:00 +0000
-- [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
-  - Publicado: Tue, 01 Dec 2026 21:31:12 +0000
-- [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
-  - Publicado: Tue, 01 Dec 2026 21:21:29 +0000
-- [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
-  - Publicado: Tue, 01 Dec 2026 20:50:04 +0000
-- [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
-  - Publicado: Tue, 01 Dec 2026 20:16:23 +0000
+- [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/)
+  - Publicado: Thu, 03 Dec 2026 15:48:02 +0000
+- [Apple’s iPhone App of the Year is a playful camera app that shuns AI](https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/)
+  - Publicado: Thu, 03 Dec 2026 15:44:54 +0000
+- [Dew’s new web browser is an Arc alternative with AI agents](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/)
+  - Publicado: Thu, 03 Dec 2026 15:17:42 +0000
+- [Amid reorganization, Automattic buys an AI design tool for WordPress](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/)
+  - Publicado: Thu, 03 Dec 2026 14:20:33 +0000
+- [Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck](https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/)
+  - Publicado: Thu, 03 Dec 2026 14:09:00 +0000
+- [Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health](https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/)
+  - Publicado: Thu, 03 Dec 2026 14:00:00 +0000
+- [Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.](https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/)
+  - Publicado: Thu, 03 Dec 2026 13:00:00 +0000
+- [This geothermal startup is betting lasers can slash drilling costs 95%](https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/)
+  - Publicado: Thu, 03 Dec 2026 11:00:00 +0000
+- [Tiger Global in talks to back India’s BharatPe at a steep valuation cut](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/)
+  - Publicado: Thu, 03 Dec 2026 05:00:00 +0000
+- [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
+  - Publicado: Thu, 03 Dec 2026 02:10:36 +0000
+- [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/)
+  - Publicado: Thu, 03 Dec 2026 01:44:59 +0000
+- [Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores](https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/)
+  - Publicado: Wed, 02 Dec 2026 22:44:41 +0000
+- [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
+  - Publicado: Wed, 02 Dec 2026 21:42:03 +0000
+- [Waymo is opening its robotaxi services to teens in 6 more cities](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/)
+  - Publicado: Wed, 02 Dec 2026 21:41:32 +0000
+- [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
+  - Publicado: Wed, 02 Dec 2026 20:53:33 +0000
