@@ -1,9 +1,17 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-03 15:44 UTC (9:15 AM AST)
+Actualizado: 2026-12-04 14:30 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [Why Ray Gunn Actress Scarlett Johansson Keeps Coming Back To The Film Noir Genre [Exclusive]](https://www.slashfilm.com/2314316/why-ray-gunn-actress-scarlett-johansson-keeps-returning-film-noir-genre/)
+  - Publicado: Fri, 04 Dec 2026 13:00:00 +0000
+- [46 Years Later, Airplane!'s Best Line Is Still The Greatest Comedy Quote In Movie History](https://www.slashfilm.com/2334170/airplane-best-line-greatest-comedy-quote-movie-history/)
+  - Publicado: Fri, 04 Dec 2026 09:10:00 +0000
+- [Teen Titans' Creator Officially Debunked A Long-Running DC Fan Theory](https://www.slashfilm.com/2335211/teen-titans-creator-the-batman-shared-universe-theory-debunked/)
+  - Publicado: Thu, 03 Dec 2026 18:47:23 +0000
+- [First Official Dune: Part Three Reactions Have Most Critics United](https://www.slashfilm.com/2334904/dune-part-three-first-reactions/)
+  - Publicado: Thu, 03 Dec 2026 16:09:04 +0000
 - [Avengers: Doomsday's Final Runtime Officially Confirmed](https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/)
   - Publicado: Thu, 03 Dec 2026 15:17:34 +0000
 - [Violent Night 2 Review: David Harbour Makes A Perfect Santa For This Offbeat Christmas Movie](https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/)
@@ -26,11 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Wed, 02 Dec 2026 15:00:00 +0000
 - [All 29 Seasons Of South Park Have A New Streaming Home](https://www.slashfilm.com/2333388/south-park-29-seasons-streaming-hbo-max/)
   - Publicado: Wed, 02 Dec 2026 14:32:18 +0000
-- [How To Watch Klara And The Sun At Home](https://www.slashfilm.com/2333363/how-watch-klara-and-the-sun-home/)
-  - Publicado: Wed, 02 Dec 2026 14:06:00 +0000
-- [Michael Caine Received Two Unusual Pieces Of Acting Advice From John Wayne](https://www.slashfilm.com/2332961/michael-caine-john-wayne-acting-advice/)
-  - Publicado: Wed, 02 Dec 2026 14:00:00 +0000
-- [Michael Caine Had A Supporting Role In The Best Sci-Fi Movie Of The 2000s](https://www.slashfilm.com/2332914/michael-caine-supporting-role-best-sci-fi-movie-2000s-children-of-men/)
-  - Publicado: Wed, 02 Dec 2026 13:00:00 +0000
-- [All Of A Sudden Review: Radical Compassion And Anti-Capitalism Make One Of The Best Films Of The Year](https://www.slashfilm.com/2333293/all-of-a-sudden-movie-review/)
-  - Publicado: Wed, 02 Dec 2026 12:25:03 +0000
