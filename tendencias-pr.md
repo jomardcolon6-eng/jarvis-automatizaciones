@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-03 14:28 AST
+# Tendencias en Puerto Rico - 2026-12-04 13:27 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [covid-19](https://trends.google.com/trending/rss?geo=PR)
-- [abogado](https://trends.google.com/trending/rss?geo=PR)
-- [centro de estudios avanzados de puerto rico y el caribe](https://trends.google.com/trending/rss?geo=PR)
-- [jamar cain](https://trends.google.com/trending/rss?geo=PR)
-- [lakers - pelicans](https://trends.google.com/trending/rss?geo=PR)
-- [nuggets vs 76ers](https://trends.google.com/trending/rss?geo=PR)
-- [chi mcbride](https://trends.google.com/trending/rss?geo=PR)
-- [nuggets - 76ers](https://trends.google.com/trending/rss?geo=PR)
-- [venezuela](https://trends.google.com/trending/rss?geo=PR)
-- [miss universo chile](https://trends.google.com/trending/rss?geo=PR)
+- [rusia](https://trends.google.com/trending/rss?geo=PR)
+- [roche](https://trends.google.com/trending/rss?geo=PR)
+- [central nuclear](https://trends.google.com/trending/rss?geo=PR)
+- [miss venezuela 2026](https://trends.google.com/trending/rss?geo=PR)
+- [nasa](https://trends.google.com/trending/rss?geo=PR)
+- [gripe aviaria](https://trends.google.com/trending/rss?geo=PR)
+- [weather](https://trends.google.com/trending/rss?geo=PR)
+- [chiefs vs rams](https://trends.google.com/trending/rss?geo=PR)
+- [el niño](https://trends.google.com/trending/rss?geo=PR)
+- [precio](https://trends.google.com/trending/rss?geo=PR)
