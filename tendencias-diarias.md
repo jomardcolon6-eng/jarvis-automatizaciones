@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-03
+# Tendencias diarias - 2026-12-04
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-03 (UTC)
+Actualizado: 2026-12-04 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-03 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>caitlin clark</title>
+			<title>copa del rey</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0bnjdEf6FcisNUOUXwdEaPJ9MMt1hmCHt1f_db6KQP_7PJLyvHmVruXj7-fA</ht:picture>
+			<ht:picture_source>MARCA</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Sorteo Copa del Rey en directo hoy | Última hora de cruces, partidos y emparejamientos de tercera ronda en vivo</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0bnjdEf6FcisNUOUXwdEaPJ9MMt1hmCHt1f_db6KQP_7PJLyvHmVruXj7-fA</ht:news_item_picture>
+				<ht:news_item_source>MARCA</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Sorteo de Copa del Rey 2026-27, dieciseisavos de final: equipos, normas, formato, condicionantes y cómo funcio</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-dieciseisavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfyDxIfhB4oaSG4sQfw4xgf8J2SzTA7vgGVNDgllegaXJgshmlo0OpD0EosNE</ht:news_item_picture>
+				<ht:news_item_source>Diario AS</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Sorteo de Copa del Rey hoy, en directo: cruces y fechas de los emparejamientos de tercera ronda</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sport.es/es/noticias/futbol/copa-rey/sorteo-copa-rey-directo-hoy-137176927</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSejewAhElYM7bQXcsTsbMiiX04GB7x-eeMYJ7GLwhTcwCZp7xZqw9fQbA079E</ht:news_item_picture>
+				<ht:news_item_source>SPORT</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>ice</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4</ht:picture>
+			<ht:picture_source>The Washington Post</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Princeton student ordered released from ICE custody</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.washingtonpost.com/dc-md-va/2026/12/03/princeton-student-released-ice-custody/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Judge orders immediate release of Princeton student detained by ICE at Reagan Airport</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSob_UwOzOltUElzbU0Qs3UF8bFv6CpT-dTP3aOs9xE0tCiGST-OkSxxz-KTPM</ht:news_item_picture>
+				<ht:news_item_source>CBS News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Eva Xie, Arrested by ICE, Ordered Freed by Federal Judge</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.tapinto.net/towns/princeton/sections/inside-the-orange-bubble/articles/eva-xie-arrested-by-ice-ordered-freed-by-federal-judge</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgk5ghqukfNDHFvLPXRM6ZwBSgdfCFyqAZXUDlhtdwelByRWa37G1Py4gd_U0</ht:news_item_picture>
+				<ht:news_item_source>TAPinto</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kimberly powell nvidia</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE</ht:picture>
+			<ht:picture_source>WSJ</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Nvidia Executive Who Had Affair With Huang Is On Leave</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE</ht:news_item_picture>
+				<ht:news_item_source>WSJ</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Nvidia Executive Kimberly Powell Is on Leave Following Reports of Alleged Affair with CEO Jensen Huang</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sg.news.yahoo.com/nvidia-executive-kimberly-powell-leave-041728253.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn0Y6tfy9eHe3ylFjOg-jHS-SE6H3Wt2zbuhbGZiHRnh1boU_mw95qCnZ6b40</ht:news_item_picture>
+				<ht:news_item_source>Yahoo News Singapore</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Nvidia executive who allegedly had affair with Jensen Huang is on leave</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojkN4dZ61uNeHzJRWtIqJrFQOyAXm07Mp60YFoxI9T8fKKcPZa56oGwF0cBg</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>tulsa king episode 8</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk</ht:picture>
+			<ht:picture_source>IMDb</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>‘Tulsa King’ Season 4 Episode 7 Recap &amp; Ending Explained: Dwight’s Italian Vodka Deal Comes With a Dangerous Price</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.imdb.com/news/ni66130211/?ref_=nmnw_art_perm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk</ht:news_item_picture>
+				<ht:news_item_source>IMDb</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Inside Tulsa King Season 4 Episode 8: Bodhi cracks the plane crash mystery as Dwight finds an unlikely ally</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.aol.com/articles/inside-tulsa-king-season-4-083253000.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_TLrtdo1kLx3Qyt7q0KzmGHpLLcN5kSWVkLSZTwcHQlE2rh3qzmK7mo1RhiI</ht:news_item_picture>
+				<ht:news_item_source>AOL.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Tulsa King Season 4 Episode 8 Recap: Dwight Finally Uncovers the Truth Behind Margaret’s Plane Crash</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://fandomwire.com/tulsa-king-season-4-episode-8-recap-margaret-plane-crash-bill-betrayal/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMuFlDgRUgGv5iYFi7hpq3feMWIn_m77PnR6cVM53fHR-byEcdzImWoL0uDM</ht:news_item_picture>
+				<ht:news_item_source>FandomWire</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>30th anniversary pokemon</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCfonbv89OcVURcxBXWOzsKA6mJIUIw2M2IX_c8lHHfRiBuMdTj2ftMAgMRGY</ht:picture>
+			<ht:picture_source>Pokemon.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Check Out Every Pokémon TCG Product Release for December 2026</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCfonbv89OcVURcxBXWOzsKA6mJIUIw2M2IX_c8lHHfRiBuMdTj2ftMAgMRGY</ht:news_item_picture>
+				<ht:news_item_source>Pokemon.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Pokémon Emerald and Crystal Collection Officially Releasing for Series&apos; 30th Anniversary</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6NvepoSZ45wImoOq2Bq3IWxFXViMg2JRZ2acWpMUl8Uq0xULws1CZ4EUYW5I</ht:news_item_picture>
+				<ht:news_item_source>Polygon.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Pokemon Center Sending Out Invitations to Purchase &quot;30th Celebration&quot; Ultra-Premium Collections!</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.pokebeach.com/2026/12/pokemon-center-sending-out-invitations-to-purchase-30th-celebration-ultra-premium-collections</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLE754xQrgc88wyPgyZVZg3Av6IxmWKyECOGMQPpLj2xaD-7rkV4rsR0dQOXk</ht:news_item_picture>
+				<ht:news_item_source>PokeBeach</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>crocodile attack mexico</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT97os3Ye6yUNxG4-qKL4aTZRHtDlq1M6vEQoMRJP2IQYiqcpKF519Xv1lfzlk</ht:picture>
-			<ht:picture_source>IndyStar</ht:picture_source>
+			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThO-1LIdYVCS6eRS-8-J3JFArHKJWbE2oFde3aJxhsNxizzSQxOdLgDH5iF7c</ht:picture>
+			<ht:picture_source>ABC News - Breaking News, Latest News and Videos</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Lexie Hull calls Caitlin Clark a &apos;ride-or-die Fever girl,&apos; her best friend on Fever</ht:news_item_title>
+				<ht:news_item_title>Canadian tourist injured in crocodile attack on Mexico beach</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/02/lexie-hull-talks-caitlin-clark-indiana-fever-forta-cosmetics-forbes-30-under-30/93056952007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT97os3Ye6yUNxG4-qKL4aTZRHtDlq1M6vEQoMRJP2IQYiqcpKF519Xv1lfzlk</ht:news_item_picture>
-				<ht:news_item_source>IndyStar</ht:news_item_source>
+				<ht:news_item_url>https://abcnews.com/International/tourist-injured-crocodile-attack-mexico-beach/story?id=138640136</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThO-1LIdYVCS6eRS-8-J3JFArHKJWbE2oFde3aJxhsNxizzSQxOdLgDH5iF7c</ht:news_item_picture>
+				<ht:news_item_source>ABC News - Breaking News, Latest News and Videos</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Caitlin Clark Has Most &apos;Team Spirit&apos; According to Lexie Hull</ht:news_item_title>
+				<ht:news_item_title>Swimmer mauled by crocodile at Mexican tourist resort</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/wnba/articles/caitlin-clark-most-team-spirit-002928981.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZexRqEHZuqNMvmJUMdcJzst5FisBItS_F6m8Xr4eP-QcvTxeo7Zsk4RdVsOo</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.telegraph.co.uk/world-news/2026/12/03/swimmer-mauled-by-crocodile-at-mexican-tourist-resort/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdm83xLd7leXUgKT5V_qwsPU0NDW96a8cxlV3L8dp2mXYEz7YR7gOBNk8r_nM</ht:news_item_picture>
+				<ht:news_item_source>The Telegraph</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Caitlin Clark &amp; Lexie Hull’s FUNNIEST Moment! 😂🏀 Indiana Fever #shortsvideo</ht:news_item_title>
+				<ht:news_item_title>Canadian Tourist Attacked by Crocodile During Vacation Swim in Mexico: Reports</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsbreak.com/sky-tv-364082122/5040740703929-caitlin-clark-lexie-hull-s-funniest-moment-indiana-fever-shortsvideo</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT49yLW9ICbbYYN3c7RLvy7znuFiLWoI6CKvvoXn0s3J1MJxKdneu2Ib-HZCcY</ht:news_item_picture>
-				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>sony ps5 firmware update 14.40</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk</ht:picture>
-			<ht:picture_source>IGN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Yet Another PS5 System Software Update Goes Live as Sony&apos;s War on Jailbreaks Continues</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk</ht:news_item_picture>
-				<ht:news_item_source>IGN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Sony has released the December firmware update for the PlayStation 5 and PS5 Pro.</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHdbzRV-UVKE18GobewcpJ5msdnddvr-1PwKgoaIREQiOdfWiHdkXG9KmLfX8</ht:news_item_picture>
-				<ht:news_item_source>GameGPU</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>New PS5 Firmware Update Live Now with Even More Security Fixes</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRbGpi5TGRzEFz84QF91kB4KbcFuKLxoGOggPkA3JbuHfU2bSb7rHW9B7HSgs</ht:news_item_picture>
-				<ht:news_item_source>Push Square</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>putin</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o</ht:picture>
-			<ht:picture_source>CBS News</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Russian diesel tankers blocked from New Jersey port as governor calls Trump&apos;s deal with Putin illegal</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdvhmRmQhkiUMwbufD7uKlXVAcIFsFkpR14jRTC4gJem09OwROINkj9hHyVxE</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>President Trump’s Fuel Gift to Vladimir Putin Ends in Inevitable Humiliating Mess</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/news/politics/articles/president-trump-fuel-gift-vladimir-122740015.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXl-hg-Cd8X-wJVuPsrd6-TEKaOjeeMSA0NsJ25m39Jk9LIt_epuZxWPeQGuA</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>nrlw</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5w2jt-P-v_Rbzguo3Wzb1xb_wY1uYYuHzs-sMU1rmwaBPGRjzFho6e48Uffc</ht:picture>
-			<ht:picture_source>Parramatta Eels</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Parramatta Eels extends partnership with ActronAir</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.parraeels.com.au/news/2026/12/03/parramatta-eels-extends-partnership-with-actronair/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5w2jt-P-v_Rbzguo3Wzb1xb_wY1uYYuHzs-sMU1rmwaBPGRjzFho6e48Uffc</ht:news_item_picture>
-				<ht:news_item_source>Parramatta Eels</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>NRLW star investigated over grooming claims</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.weeklytimesnow.com.au/affiliates/kayo/rising-nrlw-star-elise-simpson-under-investigation-over-grooming-allegations/news-story/d5b81cb7e2163edf5f1277eaab5c9936</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlwlsF4N9pvzP5EuRmvpX6KPHrP8YlYn1wD1oll_GX8L7LhiQJj5FTA1Ev9JQ</ht:news_item_picture>
-				<ht:news_item_source>The Weekly Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Canberra Raiders player accused of grooming high school student</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.canberratimes.com.au/story/9398399/raiders-nrlw-winger-elise-simpson-faces-grooming-allegations/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDTJe4Zi-UmNnZvRmd9wsMWFSTiVcBXIzTka68-yP3N_fPEKxmrivVAADluSQ</ht:news_item_picture>
-				<ht:news_item_source>The Canberra Times</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>mattie parker</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMNbWJ2oOWfwpHNv5cqY8u3FMbH3uaq5fBvE_wnZ1Uxqs9bb5U_F9tfnZ_4OY</ht:picture>
-			<ht:picture_source>FOX 4 News Dallas-Fort Worth</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Fort Worth Mayor Mattie Parker will not seek fourth term in 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fox4news.com/news/fort-worth-mayor-mattie-parker-will-not-seek-fourth-term-2027</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMNbWJ2oOWfwpHNv5cqY8u3FMbH3uaq5fBvE_wnZ1Uxqs9bb5U_F9tfnZ_4OY</ht:news_item_picture>
-				<ht:news_item_source>FOX 4 News Dallas-Fort Worth</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Fort Worth Mayor Mattie Parker will not seek fourth term</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/texas/news/fort-worth-mayor-mattie-parker-will-not-seek-reelection-fourth-term/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSeAO1zn_KE5aSJRPhEHqk-mD_f3r1F6tTaFFyvKGskHa6G5TLkqqqUEnUgk</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Fort Worth Mayor Mattie Parker won&apos;t run for reelection</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcdfw.com/news/local/fort-worth-mayor-mattie-parker-wont-run-for-reelection/4113662/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOA-hQ1k4P5TOJVNvxc3ePQ_FucTVgHemlZGDPxt22OrLkXhN5kJPtL-vv-j4</ht:news_item_picture>
-				<ht:news_item_source>NBC 5 Dallas-Fort Worth</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>glacier</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkH1WoFiTlQnO9cmndb0XRgxgc4uORcPeMyrDwnlfVwh6XsIhZJRmTQzTY2ZQ</ht:picture>
-			<ht:picture_source>CBS News</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Mummified body wearing gold ring found trapped in glacier for 70 years in Switzerland</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkH1WoFiTlQnO9cmndb0XRgxgc4uORcPeMyrDwnlfVwh6XsIhZJRmTQzTY2ZQ</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Mystery of mummified body found trapped in glacier for 70 years in Swiss Alps</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.the-sun.com/news/17393572/mummified-body-gold-ring-inscription/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-vsEEa4yMQi742tlCN5Fqmp63U-r_GoUUyXKtj0jbuaUi3w4nRV8mSBbGnw</ht:news_item_picture>
-				<ht:news_item_source>The Sun</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Pudu Robotics&apos; PUDU D5 Joins Scientific Expedition to a Glacier in China</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bignewsnetwork.com/news/279481542/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL9EJzU4Gg1dQ7OuoXsUKILdvPPEIHEouiTnoSuM8meR_3Gi8iMIUnqKth87Y</ht:news_item_picture>
-				<ht:news_item_source>Big News Network.com</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>mariska hargitay</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxctc7QeMwIYLqYqnTnIhpFuvMOeyuHud2XScej_bh7gj9UX41wsdfw6JUGA</ht:picture>
-			<ht:picture_source>AARP</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Mariska Hargitay Is Finally Unleashed</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.aarp.org/entertainment/celebrities/mariska-hargitay-profile/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxctc7QeMwIYLqYqnTnIhpFuvMOeyuHud2XScej_bh7gj9UX41wsdfw6JUGA</ht:news_item_picture>
-				<ht:news_item_source>AARP</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Mariska Hargitay says she had PTSD into early 50s after mom Jayne Mansfield’s car crash</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/interviews/articles/mariska-hargitay-says-she-had-170537742.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEU2OzKyoKAvQGE9u7DK1d65W_E-Ylyi9YJUuGaKxy3n7k0M0c9TrbObMp5U</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Mariska Hargitay Had PTSD into Her 50s After Surviving Crash That Killed Mom Jayne Mansfield</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/mariska-hargitay-ptsd-whole-childhood-car-crash-mom-jayne-mansfield-12289835</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtw5EiOSK8eTLdblkg5Jo_XmKPSpJEygVSe6g5-m84ULyIGpKvR-SHkvRM9ys</ht:news_item_picture>
+				<ht:news_item_url>https://people.com/canadian-tourist-attacked-crocodile-during-vacation-swim-mexico-12335732</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjkqpW_PwB0dzQ7rwk0deDJEpi1GUzjj9x03CWoxOpEpSaIi6J2ZyPnFA1TTE</ht:news_item_picture>
 				<ht:news_item_source>People.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>jeff bezos</title>
+			<title>sophie flay</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpTJ2skhipNXaSTX2zHVVF5iNUOdiN84aVzxrsqQ324O6nyVNuv3Uq4B8eH40</ht:picture>
-			<ht:picture_source>About Amazon</ht:picture_source>
+			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrWLEqQiSRKd9A3q4FcrLgx3JE_xTK8eOt5Ymw4a7DbNDWu5iEB9YuQyP0lg</ht:picture>
+			<ht:picture_source>People.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Introducing Amazon Ergo: A fast, cost-effective open-weights model</ht:news_item_title>
+				<ht:news_item_title>Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.aboutamazon.com/amazon-ergo</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpTJ2skhipNXaSTX2zHVVF5iNUOdiN84aVzxrsqQ324O6nyVNuv3Uq4B8eH40</ht:news_item_picture>
-				<ht:news_item_source>About Amazon</ht:news_item_source>
+				<ht:news_item_url>https://people.com/bobby-flay-shares-the-foundational-advice-his-father-taught-him-that-he-passes-down-to-daughter-sophie-all-the-time-now-12325105</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrWLEqQiSRKd9A3q4FcrLgx3JE_xTK8eOt5Ymw4a7DbNDWu5iEB9YuQyP0lg</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Amazon releases open-weight AI model as potential China crackdown looms</ht:news_item_title>
+				<ht:news_item_title>Bobby Flay Praises Daughter Sophie’s ‘Smooth Work’ During Her First Time Co-Anchoring Good Morning America</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT61VbeOFMy3HazpJizjmoO00jil_YptVV80D18EwTyT6tiU7KBuWu5_olZV9o</ht:news_item_picture>
+				<ht:news_item_url>https://people.com/bobby-flay-praises-daughter-sophies-first-time-co-anchoring-good-morning-america-12289163</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-jqguOnfUsmf5YpueCrJMwHmVm58cAKdyWhN6ebDuFxwF4jhKsjql4DY5lN4</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Bobby Flay’s Daughter Sophie, 30, Celebrates Major ‘Good Morning America’ Career Milestone—and Her Famous Dad Reacts</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/articles/bobby-flay-daughter-sophie-30-223837140.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOGhBrrEkLgiRsde7vyoK6AHddToNmYZqNb-NFPr3a6gmltg3NP_QcsmxPcto</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jodie foster</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpl9LuQ5WARlEGCg1gnJnH2Qzv_mKq6FoYxvyCMRPjkb6ZDgG8edMVJI6Tivk</ht:picture>
+			<ht:picture_source>Yahoo</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/interviews/articles/jodie-foster-found-sleeping-park-150522413.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpl9LuQ5WARlEGCg1gnJnH2Qzv_mKq6FoYxvyCMRPjkb6ZDgG8edMVJI6Tivk</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Jodie Foster Reveals Aftermath of Wild Night Out in Hollywood</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsbreak.com/reality-tea-1552139/5046264461090-jodie-foster-reveals-aftermath-of-wild-night-out-in-hollywood</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrzaeTxj2a7K2dJs3ySXO2jepInh4FIpHSS2xFIx11avLjpzwlhmTjF7_IRuQ</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Jodie Foster says ageing gracefully has never been a problem for her</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mid-day.com/entertainment/hollywood-news/article/jodie-foster-says-she-doesnt-worry-about-ageing-its-never-been-a-problem-23662596</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd6theyI8De5FproDsHpuEbpefIEnSMFyLyjbktFjXjlwCzaOCt2wdzSmTeXk</ht:news_item_picture>
+				<ht:news_item_source>Mid-Day</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>bitcoin crypto</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 4 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7HX9YWvMRNJS16omyxr4VBsMIFdzavRPCnajqPohKUPdnQHKVbQY0-BF5ck</ht:picture>
+			<ht:picture_source>CNBC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Bitcoin drops 12% as quantum security worries grow</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7HX9YWvMRNJS16omyxr4VBsMIFdzavRPCnajqPohKUPdnQHKVbQY0-BF5ck</ht:news_item_picture>
 				<ht:news_item_source>CNBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Amazon to Deploy Faster AI Chip That Competes With Cerebras</ht:news_item_title>
+				<ht:news_item_title>Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqHP1doWVfVL2VxK5qtse0EtM3K-bEc4U6qz-FL8vRckv8kRFmIzAgryU96l4</ht:news_item_picture>
+				<ht:news_item_url>https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR7XQSnP0jXrzKm38JYKkNmuWlJ8WMaL2kvRFIX7LznInqssefuVr749C2F0M</ht:news_item_picture>
+				<ht:news_item_source>CoinDesk</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Why Even Bitcoin Diehards Are Bailing on Crypto</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLqTr0vJ-ofqMuPegjpeTYBLMgok_RzKyl6PMiqpN731CEdZ8wFYcLKnrPuy8</ht:news_item_picture>
 				<ht:news_item_source>Bloomberg.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>premio nobel de la paz</title>
+			<title>lng</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
+			<pubDate>Fri, 4 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM4HjW2eaXM1IOKezfNLto1Ef5kCedO8IsKpB_JlPUSbrKpb4TUULAolChXUY</ht:picture>
+			<ht:picture_source>Marine News Magazine</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz</ht:news_item_title>
+				<ht:news_item_title>MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/mundo/articles/cq074x9x357po</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
+				<ht:news_item_url>https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM4HjW2eaXM1IOKezfNLto1Ef5kCedO8IsKpB_JlPUSbrKpb4TUULAolChXUY</ht:news_item_picture>
+				<ht:news_item_source>Marine News Magazine</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo</ht:news_item_title>
+				<ht:news_item_title>Naming ceremony held for first Wind Challenger-equipped LNG carrier serving a Japanese Energy Company</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmiMCSd28fUM4GynuaqYFuL_fBFi82_nfKV_v0HnI27rz0W5OcJgfJ-iyWLw</ht:news_item_picture>
-				<ht:news_item_source>EL PAÍS</ht:news_item_source>
+				<ht:news_item_url>https://www.ajot.com/news/naming-ceremony-held-for-first-wind-challenger-equipped-lng-carrier-serving-a-japanese-energy-company</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT83hEDKvZ5BjoPxFBtFgM07pHdQqB2AyUUygJTr6_l-w0DacNGIPVg4Te2coc</ht:news_item_picture>
+				<ht:news_item_source>American Journal of Transportation</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Una lucha de poder en Noruega sacude al Premio Nobel de la Paz antes de una fecha clave</ht:news_item_title>
+				<ht:news_item_title>Sails Make a Comeback to Cut Fuel Costs and Greenhouse Gases</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.lanacion.com.ar/el-mundo/una-lucha-de-poder-en-noruega-sacude-al-premio-nobel-de-la-paz-antes-de-una-fecha-clave-nid02122026/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKdQyZeu75Gyu6g0crJAblDt8IshV-dMOFIrs1GvUrBJPF_vU2kYj-vSD2Qw4</ht:news_item_picture>
-				<ht:news_item_source>La Nación</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>michael saylor</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 3 Dec 2026 05:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9gUz3h0N3UE52YAbmJXI7OonhL4eGThNaWv8teoqi62EbmLFFiwJCltDO6M</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Michael Saylor&apos;s Strategy buys $71.5M in bitcoin this week</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9gUz3h0N3UE52YAbmJXI7OonhL4eGThNaWv8teoqi62EbmLFFiwJCltDO6M</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnv6uwPxdQHBd3l2aAyiu1huQXB63sasdpX-2KmKqVSquDNgHtC-Wh-ML6zc0</ht:news_item_picture>
-				<ht:news_item_source>CoinDesk</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Saylor Says Demand for Digital Credit Could Fund Purchases of More Than 880,000 Bitcoin</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://en.bloomingbit.io/feed/news/125650</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRu49oW-k78E4M5TYWVw5pTE3ovVTfQFcwtuG9BcHshBgfM2r5pZ5T-Efmf0</ht:news_item_picture>
-				<ht:news_item_source>bloomingbit</ht:news_item_source>
+				<ht:news_item_url>https://www.chosun.com/english/industry-en/2026/12/01/VMSWB7ILUJB5PLCRCXWXNGDSYQ/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_5QXJmYNJKCvVGnWm1S5dlACOo7d4H4085mDz7VkWerZ1I8gnNdwA8zJpwU</ht:news_item_picture>
+				<ht:news_item_source>조선일보</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
