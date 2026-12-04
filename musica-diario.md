@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-03
+# Música diaria - 2026-12-04
 
 Fuente: https://www.billboard.com/feed/
 
-- [Taylor Swift Gives An Update on Her Feature Film Writing/Directing Debut, But It’s Not the News Swifties Wanted](https://www.billboard.com/music/pop/taylor-swift-update-feature-film-writing-directing-debut-1236393792/) - Thu, 03 Dec 2026 16:44:03 +0000
-- [What Will Taylor Swift Do For an Encore to the Biggest Tour of All Time? That’s a Great Question](https://www.billboard.com/music/pop/taylor-swift-talks-plans-follow-up-eras-tour-1236393849/) - Thu, 03 Dec 2026 16:23:39 +0000
-- [Livestream Concert Deals: Here’s How to Get 35% Off Nugs Streaming Service](https://www.billboard.com/culture/product-recommendations/best-nugs-deals-livestream-music-concerts-online-1235997929/) - Thu, 03 Dec 2026 16:00:28 +0000
-- [Before ‘Bob’s Burgers’ Holiday Short, Dive Into the Snowy New Song ‘Louise’s Christmas Wish’](https://www.billboard.com/culture/tv-film/bobs-burgers-holiday-special-song-louises-christmas-wish-1236393550/) - Thu, 03 Dec 2026 16:00:00 +0000
-- [2027 NAACP Image Awards to Introduce 10 New African Categories](https://www.billboard.com/music/awards/2027-naacp-image-awards-new-african-categories-1236393527/) - Thu, 03 Dec 2026 16:00:00 +0000
-- [Tunji Balogun Named President of Urban Music at Warner Records](https://www.billboard.com/pro/tunji-balogun-warner-records-head-urban-music/) - Thu, 03 Dec 2026 15:05:47 +0000
-- [‘He Would Have Loved To See It Continue’: Barry Manilow, Brandi Carlile and More On Best Clive Davis Pre-Grammy Gala Memories](https://www.billboard.com/lists/clive-davis-pre-grammy-gala-stories/) - Thu, 03 Dec 2026 15:05:00 +0000
-- [CD Baby Relaunches Distribution Platform Under Virgin Music](https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/) - Thu, 03 Dec 2026 14:30:04 +0000
-- [A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’](https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/) - Thu, 03 Dec 2026 14:24:07 +0000
-- [Adéla, Slayyyter, Sienna Spiro & More Nominated for 2027 TikTok Awards US: Full Nominations List](https://www.billboard.com/lists/2027-tiktok-awards-us-nominees-list-adela-slayyyter/) - Thu, 03 Dec 2026 14:00:00 +0000
+- [Fall Out Boy 2027: Here’s Where to Shop Affordable Twilight of the Punks Tour Tickets Online](https://www.billboard.com/culture/product-recommendations/fall-out-boy-2027-tour-shop-buy-tickets-online-1236395333/) - Fri, 04 Dec 2026 15:41:55 +0000
+- [Travis Malloy Partners With gamma. as Label’s First Inspirational Artist](https://www.billboard.com/pro/travis-malloy-partners-gamma-first-inspirational-artist/) - Fri, 04 Dec 2026 15:00:00 +0000
+- [GALE Joins Billboard No. 1s Spain, Part of Starlite Occident Madrid Programming](https://www.billboard.com/music/latin/gale-joins-billboard-no-1s-spain-starlite-occident-madrid-1236395370/) - Fri, 04 Dec 2026 15:00:00 +0000
+- [Kelly Osbourne Pens Emotional Letter to Dad Ozzy Osbourne on What Would Have Been His 78th Birthday: ‘I Love You More Than Love’](https://www.billboard.com/music/rock/kelly-osbourne-emotional-letter-ozzy-osbourne-78th-birthday-1236395313/) - Fri, 04 Dec 2026 14:35:21 +0000
+- [Don Toliver’s ‘NITROUS’: All 16 Tracks Ranked](https://www.billboard.com/lists/don-toliver-nitrous-tracks-ranked/) - Fri, 04 Dec 2026 14:16:59 +0000
+- [Britney Spears Overjoyed to Spend Holidays With Sons, Says Watching Them Grow into Strong, Smart Men Is ‘A Dream Come True For a Mom’](https://www.billboard.com/music/pop/britney-spears-talks-spending-thanksgiving-louisiana-sons-1236395272/) - Fri, 04 Dec 2026 13:50:49 +0000
+- [Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson](https://www.billboard.com/music/pop/taylor-swift-chiefs-away-game-mgk-dakota-johnson-1236395259/) - Fri, 04 Dec 2026 13:18:58 +0000
+- [Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park](https://www.billboard.com/music/pop/celine-dion-bst-hyde-park-uk-tickets-2027-1236395209/) - Fri, 04 Dec 2026 12:23:19 +0000
+- [Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert](https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744/) - Fri, 04 Dec 2026 06:27:55 +0000
+- [Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now](https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508/) - Fri, 04 Dec 2026 06:11:35 +0000
