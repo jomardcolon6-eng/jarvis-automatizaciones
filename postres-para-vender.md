@@ -1,9 +1,11 @@
 # Postres para vender diario
 
-Actualizado: 2026-12-03 13:40 UTC (7:45 AM AST)
+Actualizado: 2026-12-04 12:50 UTC (7:45 AM AST)
 
 Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
 
+- [Speculoos Cookies](https://sallysbakingaddiction.com/speculoos-cookies/)
+  - Publicado: Fri, 04 Dec 2026 11:00:00 +0000
 - [Peppermint Brownie Bark](https://sallysbakingaddiction.com/peppermint-brownie-bark/)
   - Publicado: Thu, 03 Dec 2026 11:00:00 +0000
 - [Cream Cheese Sprinkle Crinkles](https://sallysbakingaddiction.com/cream-cheese-sprinkle-crinkles/)
@@ -18,5 +20,3 @@ Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
   - Publicado: Fri, 20 Nov 2026 11:00:00 +0000
 - [12 Thanksgiving Desserts That Aren’t Pie](https://sallysbakingaddiction.com/thanksgiving-desserts-that-arent-pie/)
   - Publicado: Wed, 18 Nov 2026 11:01:00 +0000
-- [Cornbread Cookies With Salted Honey Buttercream](https://sallysbakingaddiction.com/cornbread-cookies/)
-  - Publicado: Wed, 18 Nov 2026 11:00:00 +0000
