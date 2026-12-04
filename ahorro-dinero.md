@@ -1,14 +1,14 @@
-# Ahorro dinero - 2026-12-03
+# Ahorro dinero - 2026-12-04
 
 Fuente: https://www.nerdwallet.com/blog/feed/
 
+- [Mortgage Rates Today, Friday, December 4: Slightly Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-4-2026) - Fri, 04 Dec 2026 15:03:46 +0000
+- [I Flew One of the First ‘New’ Delta One Flights. Here’s What Actually Changed](https://www.nerdwallet.com/travel/news/new-delta-one-review) - Thu, 03 Dec 2026 18:22:03 +0000
+- [Wells Fargo Savings Interest Rate: How It Compares](https://www.nerdwallet.com/banking/learn/wells-fargo-savings-account-interest-rate) - Thu, 03 Dec 2026 18:14:49 +0000
+- [5 Things to Know About ‘5 Things to Know’](https://www.nerdwallet.com/credit-cards/learn/about-our-5-things-series) - Thu, 03 Dec 2026 17:54:34 +0000
+- [Truist Savings Interest Rate: How It Compares](https://www.nerdwallet.com/banking/learn/truist-savings-account-interest-rate) - Thu, 03 Dec 2026 17:45:43 +0000
+- [Mortgage Rates Are Stable This Week, but Could Head Higher](https://www.nerdwallet.com/mortgages/news/weekly-mortgage-rates-12-3-26) - Thu, 03 Dec 2026 17:42:19 +0000
+- [What My First Year With Hilton Diamond Reserve Was Like](https://www.nerdwallet.com/travel/learn/hilton-diamond-reserve-status-review) - Thu, 03 Dec 2026 17:34:52 +0000
 - [Mortgage Rates Today, Thursday, December 3: A Little Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-3-2026) - Thu, 03 Dec 2026 13:22:43 +0000
 - [First Look: JFK’s New Terminal 6 and Its Upcoming Lounges](https://www.nerdwallet.com/travel/news/jfk-terminal-6-opening) - Wed, 02 Dec 2026 21:37:14 +0000
 - [Holiday Shopping Hacks From the Nerds and the Experts](https://www.nerdwallet.com/finance/news/holiday-shopping-hacks) - Wed, 02 Dec 2026 17:09:31 +0000
-- [Mortgage Rates Today, Wednesday, December 2: A Significant Jump](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-2-2026) - Wed, 02 Dec 2026 14:53:06 +0000
-- [How I Use the Delta App to Find Less Crowded Sky Clubs](https://www.nerdwallet.com/travel/learn/use-delta-app-find-less-crowded-sky-clubs) - Wed, 02 Dec 2026 02:24:00 +0000
-- [Before You Apply to Grad School, Weigh the Cost, the Payoff and the Debt](https://www.nerdwallet.com/student-loans/news/is-grad-school-worth-it) - Tue, 01 Dec 2026 20:10:12 +0000
-- [The Chase Freedom Flex Is a Surprisingly Good Travel Card](https://www.nerdwallet.com/travel/news/freedom-flex-surprisingly-good) - Tue, 01 Dec 2026 18:29:14 +0000
-- [2027 Housing Market: Hope for a Rebound, Plan Around Reality](https://www.nerdwallet.com/mortgages/news/housing-market-predictions-2027) - Tue, 01 Dec 2026 17:56:19 +0000
-- [Best Bank of America Credit Cards](https://www.nerdwallet.com/credit-cards/learn/best-bank-of-america-credit-cards) - Tue, 01 Dec 2026 17:02:37 +0000
-- [How Much Did TV Streaming Prices Climb in 2026?](https://www.nerdwallet.com/finance/news/tv-streaming-costs-2026) - Tue, 01 Dec 2026 14:05:30 +0000
