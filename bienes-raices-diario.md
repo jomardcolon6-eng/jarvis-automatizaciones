@@ -1,9 +1,15 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-03 17:20 UTC (11:15 AM AST)
+Actualizado: 2026-12-04 16:20 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Do You NEED an LLC to Invest in Real Estate? (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-805)
+  - Publicado: Fri, 04 Dec 2026 12:00:50 +0000
+- [The Worst Housing Market in 3 Decades | 2027 Predictions](https://www.biggerpockets.com/blog/real-estate-1365)
+  - Publicado: Fri, 04 Dec 2026 12:00:36 +0000
+- [She Sold Everything, Then Bought Duplexes in a City She’s Never Visited: How Violeta Sandoval Built 10 Doors](https://www.biggerpockets.com/blog/deal-diary-violeta-sandoval)
+  - Publicado: Thu, 03 Dec 2026 18:10:32 +0000
 - [Jeff Bezos Thinks He Can Fix the Housing Market](https://www.biggerpockets.com/blog/on-the-market-483)
   - Publicado: Thu, 03 Dec 2026 12:00:13 +0000
 - [Should a Multifamily Property Be Your First Deal?](https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal)
@@ -28,9 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Wed, 25 Nov 2026 12:00:53 +0000
 - [The Bulletproof BRRRR Method in 2026](https://www.biggerpockets.com/blog/rookie-801)
   - Publicado: Wed, 25 Nov 2026 12:00:35 +0000
-- [It’s Time: We’re All Selling Our Houses.](https://www.biggerpockets.com/blog/on-the-market-480)
-  - Publicado: Tue, 24 Nov 2026 12:00:32 +0000
-- [Top Schools, Low Prices, Positive Cash Flow: Is This One of America’s Best Rental Market?](https://www.biggerpockets.com/blog/top-schools-low-prices-positive-cash-flow-is-this-one-of-americas-best-rental-market)
-  - Publicado: Mon, 23 Nov 2026 17:26:44 +0000
-- [8 Rental Units Were All She Needed to Quit Corporate America (in 2 Years)](https://www.biggerpockets.com/blog/real-estate-1360)
-  - Publicado: Mon, 23 Nov 2026 12:00:49 +0000
