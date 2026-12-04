@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-03 12:56 AST
+# Marketing y afiliados - 2026-12-04 11:56 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [CRM with email automation for movers, explained](https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company)
+- [How to find keywords in Google Analytics 4 (GA4 guide)](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
 - [How to improve brand visibility in AI search: 8 data-backed content changes to try](https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search)
 - [How to install and use Claude Skills right away [2026]](https://blog.hubspot.com/marketing/use-claude-skills)
 - [Conversational ads: What they are and how they work](https://blog.hubspot.com/marketing/conversational-ads)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Claude AI for marketing: How teams use it with HubSpot](https://blog.hubspot.com/marketing/claude-for-marketing)
 - [AI influencers: What consumer sentiment data tells brands](https://blog.hubspot.com/marketing/ai-influencers)
 - [AEO benchmarking: What market data reveals about AI search](https://blog.hubspot.com/marketing/aeo-benchmarking)
-- [How to use AI to write a blog post (that isn’t slop)](https://blog.hubspot.com/marketing/how-to-use-ai-to-write-a-blog-post)
-- [Branded vs. unbranded queries in AI search — and how to track them](https://blog.hubspot.com/marketing/branded-vs-unbranded-prompt-tracking)
