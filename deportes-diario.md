@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-03
+# Deportes diario - 2026-12-04
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10](https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza) - 2026-12-03T12:41:05Z
-- [What the MLB lockout means for the free agents left on the market](https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market) - 2026-12-03T12:32:19Z
-- [2027 NBA mock draft: Projecting all 30 first-round picks](https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks) - 2026-12-03T12:23:13Z
-- [Carlos Tevez reveals Real Madrid agreement, says Sir Alex Ferguson 'lied to my face'](https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid) - 2026-12-03T12:03:01Z
-- [Mauricio Pochettino accepts 'reality' as poor start continues at Man United](https://www.espn.com/soccer/story/_/id/50674092/mauricio-pochettino-manchester-united-premier-league) - 2026-12-03T11:58:36Z
-- [Eight trending players to stash ahead of the fantasy football playoffs](https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs) - 2026-12-03T11:40:04Z
-- [Nine ways to improve your fantasy football championship chances](https://www.espn.com/fantasy/football/story/_/id/50656499/fantasy-football-playoffs-strategy-tips-pickups) - 2026-12-03T11:38:50Z
-- [Ranking the best NFL free agent signings from the 2026 offseason through Week 12](https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12) - 2026-12-03T11:20:03Z
-- [How Brighton's Pascal Gross rose to become Premier League's best player this season](https://www.espn.com/soccer/story/_/id/50664059/pascal-gross-brighton-premier-league-dortmund-fpl) - 2026-12-03T11:05:57Z
-- [The nuance behind Vikings rookie Caleb Banks' tough season](https://www.espn.com/nfl/story/_/id/50668676/minnesota-vikings-rookie-caleb-banks-brian-flores) - 2026-12-03T11:00:01Z
-- [Wysh List: On Matvei Michkov and 'bad NHL teammates'](https://www.espn.com/nhl/story/_/id/50669146/nhl-2026-27-wysh-list-matvei-michkov-flyers-chaos-turmoil-trade) - 2026-12-03T10:52:37Z
-- [NHL Tonight: What to watch in Stars-Kraken, 11 other games on Thursday](https://www.espn.com/nhl/story/_/id/50664992/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-03T10:36:01Z
-- [Nottingham Forest to make Pro Ref complaint over decisions in Hull draw - sources](https://www.espn.com/soccer/story/_/id/50673749/nottingham-forest-pro-ref-premier-league) - 2026-12-03T10:20:09Z
-- [Pro Ref admits VAR error over Viktor Gyökeres handball in Arsenal-Man City - sources](https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city) - 2026-12-03T09:28:19Z
-- [Mammoth visit the Golden Knights after Keller's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892853) - 2026-12-03T09:11:32Z
+- [Fantasy playbook: Week 13's lineup locks and projected scores for each game](https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow) - 2026-12-04T11:42:53Z
+- [Need fantasy football lineup advice? Join our live Q&A, noon ET](https://www.espn.com/fantasy/football/story/_/id/50675257/fantasy-football-start-sit-lineup-advice-week-13) - 2026-12-04T11:34:31Z
+- [Fantasy basketball: What to do with Jaden McDaniels, Ayo Dosunmu](https://www.espn.com/fantasy/basketball/story/_/id/50679084/fantasy-basketball-timberwolves-mcdaniels-dosunmu-trade) - 2026-12-04T11:33:23Z
+- [Renaming all 60 Super Bowl MVP award winners: Who should have won every year?](https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year) - 2026-12-04T11:23:23Z
+- [Fantasy football last-minute pickups: Lemon, Perine among top candidates](https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13) - 2026-12-04T11:14:19Z
+- [What to know for Week 13: Trust Darnold, Odunze as fantasy starters](https://www.espn.com/fantasy/football/story/_/id/50675534/fantasy-football-lineup-sit-start-nfl-week-13) - 2026-12-04T11:11:39Z
+- [Enzo Maresca expects Man City fringe players to request January exits](https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers) - 2026-12-04T10:45:48Z
+- [Erling Haaland backs Oli McBurnie for award, outscored by Hull striker](https://www.espn.com/soccer/story/_/id/50683079/erling-haaland-oli-mcburnie-player-month) - 2026-12-04T09:46:38Z
+- [Predators host the Blue Jackets after Stamkos' 2-goal game](http://www.espn.com/nhl/preview?gameId=401892861) - 2026-12-04T09:11:49Z
+- [Flames host the Capitals, look to stop home skid](http://www.espn.com/nhl/preview?gameId=401892863) - 2026-12-04T09:11:48Z
+- [Mammoth visit the Kings in Western Conference action](http://www.espn.com/nhl/preview?gameId=401892869) - 2026-12-04T09:11:47Z
+- [Golden Knights take on the Jets after Theodore's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892867) - 2026-12-04T09:11:46Z
+- [Sharks bring losing streak into game against the Islanders](http://www.espn.com/nhl/preview?gameId=401892855) - 2026-12-04T09:11:44Z
+- [Man United transfer targets assessed: Who could help avoid Premier League relegation?](https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january) - 2026-12-04T08:38:28Z
+- [Premier League distance data: Does running equal winning?](https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked) - 2026-12-04T08:34:38Z
