@@ -1,10 +1,24 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-03 18:10 UTC (12:15 PM AST)
+Actualizado: 2026-12-04 17:17 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
-- [Deal alert: Save up to 20% on Europe cruises with this amazing offer](https://thepointsguy.com/cruise/deals/ponant-holiday-cruise-offer/)
+- [Credit card transfer bonuses (December): Up to 55% bonus to Copa Airlines, 40% bonus to Virgin Atlantic and more](https://thepointsguy.com/loyalty-programs/current-transfer-bonuses/)
+  - Publicado: 2026-12-04T17:00:47.000Z
+- [2-player mode: Why my husband and I have both the Venture Rewards and Venture X](https://thepointsguy.com/credit-cards/capital-one-venture-rewards-venture-x-couples-strategy/)
+  - Publicado: 2026-12-04T16:00:00.000Z
+- [Beyond points and miles: The best Amex cards for travelers](https://thepointsguy.com/credit-cards/best-amex-travel-cards/)
+  - Publicado: 2026-12-04T14:00:36.000Z
+- [Gas prices are falling. Why is airfare still so expensive?](https://thepointsguy.com/news/gas-prices-falling-why-airfare-so-expensive-tips-booking/)
+  - Publicado: 2026-12-04T11:30:40.000Z
+- [Last chance: Capital One Venture offer worth $1,000+ in travel ends Dec. 7](https://thepointsguy.com/news/last-chance-capital-one-venture-rewards/)
+  - Publicado: 2026-12-03T22:00:49.000Z
+- [Last chance to earn a Southwest Companion Pass the easy way with card bonuses extended to Dec. 14](https://thepointsguy.com/news/last-chance-earn-southwest-companion-pass-with-card-bonuses/)
+  - Publicado: 2026-12-03T20:00:41.000Z
+- [Citi / AA Platinum Select World Elite Mastercard review: Best for casual American Airlines flyers](https://thepointsguy.com/credit-cards/reviews/card-review-citiaadvantage-platinum-select/)
+  - Publicado: 2026-12-03T19:00:20.000Z
+- [Deal alert: Save up to 20% on Europe cruises with this amazing offer](https://thepointsguy.com/deals/ponant-holiday-cruise-offer/)
   - Publicado: 2026-12-03T18:00:07.000Z
 - [Why I keep the Amex Platinum card despite its high $895 annual fee](https://thepointsguy.com/credit-cards/why-i-keep-the-amex-platinum-card/)
   - Publicado: 2026-12-03T17:00:29.000Z
@@ -20,17 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-03T13:00:22.000Z
 - [It's official: Delta to add Seattle-Singapore flights in 2027, ending months of speculation](https://thepointsguy.com/news/delta-air-lines-new-route-seattle-singapore-2027/)
   - Publicado: 2026-12-03T01:00:41.000Z
-- [The 10 best places to travel in January 2027](https://thepointsguy.com/travel/the-best-places-to-travel-in-january/)
-  - Publicado: 2026-12-02T23:30:39.000Z
-- [Amex Platinum Card review: Luxury benefits and premium perks for frequent travelers](https://thepointsguy.com/credit-cards/reviews/amex-platinum-review/)
-  - Publicado: 2026-12-02T22:30:04.000Z
-- [EU261 airline delay compensation: How to get paid when things go wrong](https://thepointsguy.com/guide/eu261-airline-delay-compensation/)
-  - Publicado: 2026-12-02T21:00:41.000Z
-- [Monthly checklist: Credit card perks and benefits you should be using in December](https://thepointsguy.com/credit-cards/credit-cards-monthly-checklist/)
-  - Publicado: 2026-12-02T18:00:15.000Z
-- [How to earn and redeem IHG food-and-beverage rewards](https://thepointsguy.com/loyalty-programs/ihg-food-beverage-rewards/)
-  - Publicado: 2026-12-02T17:00:04.000Z
-- [Highest-ever welcome offers on 2 Citi / AAdvantage credit cards](https://thepointsguy.com/credit-cards/citi-aadvantage-current-offers/)
-  - Publicado: 2026-12-02T16:47:35.000Z
-- [Mexico updates travel requirements for children: What documents should you bring?](https://thepointsguy.com/travel/mexico-updates-travel-requirements-children/)
-  - Publicado: 2026-12-02T15:30:13.000Z
