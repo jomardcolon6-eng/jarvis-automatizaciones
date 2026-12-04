@@ -1,14 +1,14 @@
-# Cursos diario - 2026-12-03
+# Cursos diario - 2026-12-04
 
-Fuente: https://www.freecodecamp.org/news/rss/ (freeCodeCamp (respaldo: el RSS de Class Central falló))
+Fuente: https://www.classcentral.com/report/feed/ (Class Central)
 
-- [The Math Behind Using LoRA to Fine-Tune LLMs](https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/) - Wed, 02 Dec 2026 18:08:06 +0000
-- [How to Use SQLAlchemy ORM to Work with Databases in Python](https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/) - Wed, 02 Dec 2026 16:40:20 +0000
-- [How Social Engineering Attacks work and How to Defend Against Them](https://www.freecodecamp.org/news/social-engineering-attacks-developers/) - Tue, 01 Dec 2026 17:01:07 +0000
-- [How to Standardize Healthcare Data Using OMOP CDM and PySpark](https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/) - Tue, 01 Dec 2026 16:43:13 +0000
-- [Learn Cybersecurity for Back End Developers](https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/) - Tue, 01 Dec 2026 15:48:08 +0000
-- [How to Build a Secure Password Generator with Python](https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/) - Mon, 30 Nov 2026 23:06:53 +0000
-- [How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS](https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/) - Mon, 30 Nov 2026 14:58:03 +0000
-- [How Wearables Can Turn Your Body Into a Dashboard](https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/) - Wed, 25 Nov 2026 20:11:21 +0000
-- [How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys](https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/) - Wed, 25 Nov 2026 19:49:25 +0000
-- [How to Set Up and Customize Light and Dark Mode in shadcn with Next.js](https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/) - Wed, 25 Nov 2026 00:14:03 +0000
+- [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022](https://www.classcentral.com/report/duolingo-animade-acquihire/) - Wed, 02 Dec 2026 14:20:23 +0000
+- [125+ Online Learning Deals for December 2026](https://www.classcentral.com/report/online-learning-deals/) - Wed, 02 Dec 2026 11:10:42 +0000
+- [Scrimba Explain Makes Video Lessons in ChatGPT. We Asked It About Code, Excel, and Floods.](https://www.classcentral.com/report/scrimba-explain/) - Tue, 01 Dec 2026 14:07:29 +0000
+- [2U Quietly Cuts Staff Again, Its Eighth Round Since Buying edX](https://www.classcentral.com/report/2u-layoffs-eighth-round/) - Mon, 30 Nov 2026 12:30:36 +0000
+- [450+ Free Google Courses with Certificates & Badges [2026]](https://www.classcentral.com/report/free-google-certifications/) - Mon, 23 Nov 2026 14:30:36 +0000
+- [The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera](https://www.classcentral.com/report/coursera-pale-fire-poison-pill/) - Tue, 17 Nov 2026 12:14:21 +0000
+- [Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.](https://www.classcentral.com/report/coursera-q3-2026/) - Mon, 16 Nov 2026 16:54:30 +0000
+- [Black Friday 2026: 175+ Online Learning Deals (Updated Daily)](https://www.classcentral.com/report/online-courses-deals-black-friday-cyber-monday/) - Mon, 16 Nov 2026 08:13:03 +0000
+- [Coursera to Lay Off 10%, Its Second Round Since the Udemy Merger](https://www.classcentral.com/report/coursera-second-post-merger-layoffs/) - Thu, 12 Nov 2026 13:22:26 +0000
+- [How Chegg Makes Money Now That AI Gives the Answers Away](https://www.classcentral.com/report/how-chegg-makes-money/) - Tue, 27 Oct 2026 13:49:30 +0000
