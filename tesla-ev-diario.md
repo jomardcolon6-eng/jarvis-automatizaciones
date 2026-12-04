@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-03 16:33 UTC (10:15 AM AST)
+Actualizado: 2026-12-04 15:15 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
-- [Tesla reportedly kills AI4.5 chip, leaving cars with no next computer](https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/)
-  - Publicado: Thu, 03 Dec 2026 16:10:26 +0000
-- [Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90](https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/)
-  - Publicado: Thu, 03 Dec 2026 15:44:00 +0000
-- [Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV](https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/)
-  - Publicado: Thu, 03 Dec 2026 14:35:49 +0000
-- [Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea](https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/)
-  - Publicado: Thu, 03 Dec 2026 14:25:45 +0000
-- [This utility will pay GM EV drivers to let it schedule their charging](https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/)
-  - Publicado: Thu, 03 Dec 2026 12:00:00 +0000
-- [This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package](https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/)
-  - Publicado: Thu, 03 Dec 2026 09:44:56 +0000
-- [Another Volkswagen Group EV is on its way out in the US](https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/)
-  - Publicado: Wed, 02 Dec 2026 20:51:07 +0000
-- [Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping](https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/)
-  - Publicado: Wed, 02 Dec 2026 20:11:09 +0000
-- [Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more](https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/)
-  - Publicado: Wed, 02 Dec 2026 19:00:00 +0000
-- [The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say](https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/)
-  - Publicado: Wed, 02 Dec 2026 18:48:38 +0000
-- [Congress passes energy permitting reform and it’s (probably?) a good thing](https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/)
-  - Publicado: Wed, 02 Dec 2026 18:35:49 +0000
-- [Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have](https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/)
-  - Publicado: Wed, 02 Dec 2026 17:15:35 +0000
-- [Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US](https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/)
-  - Publicado: Wed, 02 Dec 2026 15:25:24 +0000
-- [Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote](https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/)
-  - Publicado: Wed, 02 Dec 2026 14:59:13 +0000
-- [Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo](https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/)
-  - Publicado: Wed, 02 Dec 2026 14:17:49 +0000
+- [Zero recalls its cheapest new electric motorcycles over unexpected power surge](https://electrek.co/2026/12/04/zero-recalls-its-cheapest-new-electric-motorcycles-over-unexpected-power-surge/)
+  - Publicado: Fri, 04 Dec 2026 15:13:38 +0000
+- [Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14](https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/)
+  - Publicado: Fri, 04 Dec 2026 15:04:42 +0000
+- [NYC just voted to ban its fastest street-legal e-bikes](https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/)
+  - Publicado: Fri, 04 Dec 2026 13:36:15 +0000
+- [Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet](https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/)
+  - Publicado: Fri, 04 Dec 2026 00:41:14 +0000
+- [Enphase’s Texas home battery pilot offers $2,100 in bill credits](https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/)
+  - Publicado: Thu, 03 Dec 2026 23:29:10 +0000
+- [Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV](https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/)
+  - Publicado: Thu, 03 Dec 2026 22:33:21 +0000
+- [Capital One is offering 25% back on an Electrify America charge](https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/)
+  - Publicado: Thu, 03 Dec 2026 22:22:04 +0000
+- [Musk promises Tesla HW3 owners a discount, not the self-driving they paid for](https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/)
+  - Publicado: Thu, 03 Dec 2026 21:59:06 +0000
+- [Chevy’s newest EV is an entry-level electric hatch called Joy [Images]](https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/)
+  - Publicado: Thu, 03 Dec 2026 21:46:28 +0000
+- [Musk leaves door open to saving Tesla Cybertruck after pushback](https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/)
+  - Publicado: Thu, 03 Dec 2026 21:34:23 +0000
+- [Tesla is losing its Fremont racism trial, and damages are uncapped](https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/)
+  - Publicado: Thu, 03 Dec 2026 20:38:53 +0000
+- [Volvo cuts its cheapest EX90 for 2027, pushing prices over $81,000](https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/)
+  - Publicado: Thu, 03 Dec 2026 19:45:40 +0000
+- [EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more](https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/)
+  - Publicado: Thu, 03 Dec 2026 19:00:00 +0000
+- [BYD reaffirms Hungary EV factory, but production slips to 2027](https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/)
+  - Publicado: Thu, 03 Dec 2026 18:31:39 +0000
+- [Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup](https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/)
+  - Publicado: Thu, 03 Dec 2026 17:51:27 +0000
