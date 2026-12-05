@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-03
+# Música nueva - 2026-12-05
 
 Fuente: https://www.billboard.com/feed/
 
-- [CD Baby Relaunches Distribution Platform Under Virgin Music](https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/) - Thu, 03 Dec 2026 14:30:04 +0000
-- [A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’](https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/) - Thu, 03 Dec 2026 14:24:07 +0000
-- [Adéla, Slayyyter, Sienna Spiro & More Nominated for 2027 TikTok Awards US: Full Nominations List](https://www.billboard.com/lists/2027-tiktok-awards-us-nominees-list-adela-slayyyter/) - Thu, 03 Dec 2026 14:00:00 +0000
-- [In Rare Interview, Britney Spears Calls Her 45th Birthday ‘Forever’ Zine a ‘Trip Down Memory Lane’](https://www.billboard.com/music/pop/britney-spears-interview-45th-birthday-forever-zine-merch-1236393764/) - Thu, 03 Dec 2026 13:53:23 +0000
-- [Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’](https://www.billboard.com/music/rb-hip-hop/alicia-keys-swizz-beatz-talk-first-joint-album-lovers-rose-1236393749/) - Thu, 03 Dec 2026 12:59:16 +0000
-- [Backstreet Boys Expand Residency at The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup](https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/) - Thu, 03 Dec 2026 12:13:47 +0000
-- [Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident](https://www.billboard.com/music/rb-hip-hop/blueface-arrested-los-angeles-domestic-violence-incident-1236393723/) - Thu, 03 Dec 2026 08:45:45 +0000
-- [Snoop Dogg Checks In For Christmas With All-Star Special](https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/) - Thu, 03 Dec 2026 06:52:02 +0000
-- [Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special](https://www.billboard.com/music/music-news/kelly-clarkson-ejae-nbc-all-star-rockefeller-center-special-1236393662/) - Thu, 03 Dec 2026 04:59:24 +0000
-- [Calvin Harris and Dua Lipa’s ‘One Kiss’ Passes 1 Billion Views on YouTube](https://www.billboard.com/music/music-news/calvin-harris-dua-lipas-one-kiss-1-billion-views-youtube-1236393653/) - Thu, 03 Dec 2026 04:02:16 +0000
+- [Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea](https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/) - Sat, 05 Dec 2026 06:31:14 +0000
+- [Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far](https://www.billboard.com/lists/usher-chris-brown-rb-tour-guests/) - Sat, 05 Dec 2026 02:00:00 +0000
+- [How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview](https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/) - Sat, 05 Dec 2026 01:56:47 +0000
+- [In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players](https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/) - Sat, 05 Dec 2026 01:08:58 +0000
+- [Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’](https://www.billboard.com/music/rb-hip-hop/suge-knight-tupac-tapes-angie-martinez-diddy-biggie-1236396124/) - Sat, 05 Dec 2026 01:06:25 +0000
+- [Billie Holiday and Anuel AA Pardoned by President Trump](https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/) - Sat, 05 Dec 2026 00:20:40 +0000
+- [Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’](https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/) - Sat, 05 Dec 2026 00:19:01 +0000
+- [DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’](https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/) - Fri, 04 Dec 2026 23:57:15 +0000
+- [YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices](https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/) - Fri, 04 Dec 2026 23:47:09 +0000
+- [Wilco Live at Chicago Theatre 2026: Here’s Where to Watch the Winterlude Residency Live Online](https://www.billboard.com/culture/product-recommendations/wilco-chicago-theatre-concerts-nugs-livestream-watch-online-1236393791/) - Fri, 04 Dec 2026 23:00:00 +0000
