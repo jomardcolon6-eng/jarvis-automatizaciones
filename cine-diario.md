@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-04 10:03 AST
+# Cine diario - 2026-12-05 09:57 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Byron Allen Launching BuzzFeed TV in Free Streaming Push](https://www.hollywoodreporter.com/business/digital/buzzfeed-tv-launches-byron-allen-local-now-1236769452/)
-- [Chelsea Handler and Chloe Kim Know How to Stick the Landing](https://www.hollywoodreporter.com/news/general-news/chelsea-handler-chloe-kim-success-comedy-snowboarding-1236766236/)
-- [Why Media Giants Are Dropping Out of Multibillion Dollar Race for Next Men’s World Cup](https://www.hollywoodreporter.com/business/business-news/2030-world-cup-us-media-rights-streaming-broadcast-1236768987/)
-- [‘Rivals’ Cast Reimagines Wham!’s “Last Christmas” Music Video](https://www.hollywoodreporter.com/tv/tv-news/watch-rivals-cast-wham-last-christmas-music-video-recreated-1236769436/)
-- [Russell Brand Lodges Appeal Over Rape and Sexual Assault Convictions](https://www.hollywoodreporter.com/news/general-news/russell-brand-appeal-rape-and-sexual-assault-prison-1236769400/)
-- [In Nepal’s Oscar Hopeful ‘Elephants in the Fog,’ Non-Professional Actors Challenge Gender and Family Norms](https://www.hollywoodreporter.com/movies/movie-news/oscars-2027-international-film-nepal-elephants-in-the-fog-1236761976/)
-- [MS NOW Reaches Agreement With Writers Guild East](https://www.hollywoodreporter.com/business/business-news/ms-now-agreement-writers-guild-east-1236769343/)
-- [Princess Diana’s “Revenge Dress” Heading to Auction, With $150K Starting Bid](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285/)
-- [Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.](https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296/)
-- [‘RuPaul’s Drag Race’ Season 19 Cast Revealed: Meet the 14 New Queens](https://www.hollywoodreporter.com/lists/rupauls-drag-race-season-19-cast-meet-queens/)
+- [Trump Names Mike Waltz New White House Press Secretary](https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/)
+- [2026 IDA Documentary Award Winners: ‘Concrete Land’ Wins Best Feature](https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/)
+- [Trump Signs Order Renaming San Bernardino National Forest After John Wayne](https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/)
+- [With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”](https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/)
+- [‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”](https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/)
+- [Harrison Ford Opens Up About How ‘Shrinking’ and Going Back to TV Has Changed His Career](https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/)
+- [China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector](https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/)
+- [No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie ‘Tickle Monster’ in a 5-Studio Bidding War (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/)
+- [How Disney Became Vexed by ‘Hexed’](https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/)
+- [YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists](https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616/)
