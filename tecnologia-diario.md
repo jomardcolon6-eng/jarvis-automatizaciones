@@ -1,9 +1,23 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-04 14:41 UTC (9:30 AM AST)
+Actualizado: 2026-12-05 14:24 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+  - Publicado: Sat, 05 Dec 2026 01:29:08 +0000
+- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+  - Publicado: Sat, 05 Dec 2026 00:14:47 +0000
+- [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
+  - Publicado: Fri, 04 Dec 2026 22:22:13 +0000
+- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
+  - Publicado: Fri, 04 Dec 2026 22:07:35 +0000
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
+  - Publicado: Fri, 04 Dec 2026 21:02:42 +0000
+- [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
+  - Publicado: Fri, 04 Dec 2026 20:51:06 +0000
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
+  - Publicado: Fri, 04 Dec 2026 18:52:15 +0000
 - [No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
   - Publicado: Fri, 04 Dec 2026 14:29:53 +0000
 - [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
@@ -20,17 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Fri, 04 Dec 2026 00:14:12 +0000
 - [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
   - Publicado: Thu, 03 Dec 2026 23:49:46 +0000
-- [Trump backs congressional investigation into Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)
-  - Publicado: Thu, 03 Dec 2026 22:46:02 +0000
-- [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
-  - Publicado: Thu, 03 Dec 2026 22:22:38 +0000
-- [US banks are sharing Social Security numbers with advertising giants Reddit and X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)
-  - Publicado: Thu, 03 Dec 2026 22:10:01 +0000
-- [Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
-  - Publicado: Thu, 03 Dec 2026 21:58:21 +0000
-- [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
-  - Publicado: Thu, 03 Dec 2026 21:43:28 +0000
-- [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
-  - Publicado: Thu, 03 Dec 2026 19:59:55 +0000
-- [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
-  - Publicado: Thu, 03 Dec 2026 19:52:11 +0000
