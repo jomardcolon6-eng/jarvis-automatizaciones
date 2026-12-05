@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-04
+# Tendencias diarias - 2026-12-05
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-04 (UTC)
+Actualizado: 2026-12-05 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-04 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>copa del rey</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<title>grand theft auto</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0bnjdEf6FcisNUOUXwdEaPJ9MMt1hmCHt1f_db6KQP_7PJLyvHmVruXj7-fA</ht:picture>
-			<ht:picture_source>MARCA</ht:picture_source>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ</ht:picture>
+			<ht:picture_source>Rockstar Games</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Sorteo Copa del Rey en directo hoy | Última hora de cruces, partidos y emparejamientos de tercera ronda en vivo</ht:news_item_title>
+				<ht:news_item_title>CircoLoco Records Presents Vice City Dreamin’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0bnjdEf6FcisNUOUXwdEaPJ9MMt1hmCHt1f_db6KQP_7PJLyvHmVruXj7-fA</ht:news_item_picture>
-				<ht:news_item_source>MARCA</ht:news_item_source>
+				<ht:news_item_url>https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin?utm_source=facebook_feed&amp;amp;utm_medium=o_social&amp;amp;utm_campaign=00%3Aclr026-single-presave-20261204&amp;amp;fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-m8fkpfeBrjxn8sUv7lrO5e9ltdeGFVzR5XSnj2POhSHPSPcTdFgcz7RtQlg_aem_fmx4WKhMaieFo6uJi5F_LQ</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ</ht:news_item_picture>
+				<ht:news_item_source>Rockstar Games</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Sorteo de Copa del Rey 2026-27, dieciseisavos de final: equipos, normas, formato, condicionantes y cómo funcio</ht:news_item_title>
+				<ht:news_item_title>GTA 6 Officially Gets a Brand New Release in March 2027</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-dieciseisavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfyDxIfhB4oaSG4sQfw4xgf8J2SzTA7vgGVNDgllegaXJgshmlo0OpD0EosNE</ht:news_item_picture>
-				<ht:news_item_source>Diario AS</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Sorteo de Copa del Rey hoy, en directo: cruces y fechas de los emparejamientos de tercera ronda</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sport.es/es/noticias/futbol/copa-rey/sorteo-copa-rey-directo-hoy-137176927</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSejewAhElYM7bQXcsTsbMiiX04GB7x-eeMYJ7GLwhTcwCZp7xZqw9fQbA079E</ht:news_item_picture>
-				<ht:news_item_source>SPORT</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>ice</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4</ht:picture>
-			<ht:picture_source>The Washington Post</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Princeton student ordered released from ICE custody</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonpost.com/dc-md-va/2026/12/03/princeton-student-released-ice-custody/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4</ht:news_item_picture>
-				<ht:news_item_source>The Washington Post</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Judge orders immediate release of Princeton student detained by ICE at Reagan Airport</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSob_UwOzOltUElzbU0Qs3UF8bFv6CpT-dTP3aOs9xE0tCiGST-OkSxxz-KTPM</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Eva Xie, Arrested by ICE, Ordered Freed by Federal Judge</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tapinto.net/towns/princeton/sections/inside-the-orange-bubble/articles/eva-xie-arrested-by-ice-ordered-freed-by-federal-judge</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgk5ghqukfNDHFvLPXRM6ZwBSgdfCFyqAZXUDlhtdwelByRWa37G1Py4gd_U0</ht:news_item_picture>
-				<ht:news_item_source>TAPinto</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>kimberly powell nvidia</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE</ht:picture>
-			<ht:picture_source>WSJ</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Nvidia Executive Who Had Affair With Huang Is On Leave</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE</ht:news_item_picture>
-				<ht:news_item_source>WSJ</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Nvidia Executive Kimberly Powell Is on Leave Following Reports of Alleged Affair with CEO Jensen Huang</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sg.news.yahoo.com/nvidia-executive-kimberly-powell-leave-041728253.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn0Y6tfy9eHe3ylFjOg-jHS-SE6H3Wt2zbuhbGZiHRnh1boU_mw95qCnZ6b40</ht:news_item_picture>
-				<ht:news_item_source>Yahoo News Singapore</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Nvidia executive who allegedly had affair with Jensen Huang is on leave</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojkN4dZ61uNeHzJRWtIqJrFQOyAXm07Mp60YFoxI9T8fKKcPZa56oGwF0cBg</ht:news_item_picture>
-				<ht:news_item_source>The Washington Post</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>tulsa king episode 8</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk</ht:picture>
-			<ht:picture_source>IMDb</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>‘Tulsa King’ Season 4 Episode 7 Recap &amp; Ending Explained: Dwight’s Italian Vodka Deal Comes With a Dangerous Price</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.imdb.com/news/ni66130211/?ref_=nmnw_art_perm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk</ht:news_item_picture>
-				<ht:news_item_source>IMDb</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Inside Tulsa King Season 4 Episode 8: Bodhi cracks the plane crash mystery as Dwight finds an unlikely ally</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.aol.com/articles/inside-tulsa-king-season-4-083253000.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_TLrtdo1kLx3Qyt7q0KzmGHpLLcN5kSWVkLSZTwcHQlE2rh3qzmK7mo1RhiI</ht:news_item_picture>
-				<ht:news_item_source>AOL.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Tulsa King Season 4 Episode 8 Recap: Dwight Finally Uncovers the Truth Behind Margaret’s Plane Crash</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://fandomwire.com/tulsa-king-season-4-episode-8-recap-margaret-plane-crash-bill-betrayal/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMuFlDgRUgGv5iYFi7hpq3feMWIn_m77PnR6cVM53fHR-byEcdzImWoL0uDM</ht:news_item_picture>
-				<ht:news_item_source>FandomWire</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>30th anniversary pokemon</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCfonbv89OcVURcxBXWOzsKA6mJIUIw2M2IX_c8lHHfRiBuMdTj2ftMAgMRGY</ht:picture>
-			<ht:picture_source>Pokemon.com</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Check Out Every Pokémon TCG Product Release for December 2026</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCfonbv89OcVURcxBXWOzsKA6mJIUIw2M2IX_c8lHHfRiBuMdTj2ftMAgMRGY</ht:news_item_picture>
-				<ht:news_item_source>Pokemon.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Pokémon Emerald and Crystal Collection Officially Releasing for Series&apos; 30th Anniversary</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6NvepoSZ45wImoOq2Bq3IWxFXViMg2JRZ2acWpMUl8Uq0xULws1CZ4EUYW5I</ht:news_item_picture>
+				<ht:news_item_url>https://www.polygon.com/gta-6-new-album-vice-city-dreaming/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF5-djeU5rD_NBYHzGLV7ibsVfbf6sYbHaKk-t7l3QvluQTlOhSyAaceiZvSw</ht:news_item_picture>
 				<ht:news_item_source>Polygon.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Pokemon Center Sending Out Invitations to Purchase &quot;30th Celebration&quot; Ultra-Premium Collections!</ht:news_item_title>
+				<ht:news_item_title>Rockstar is releasing another GTA album, and Larry Latenight’s Addicted is the lead single.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.pokebeach.com/2026/12/pokemon-center-sending-out-invitations-to-purchase-30th-celebration-ultra-premium-collections</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLE754xQrgc88wyPgyZVZg3Av6IxmWKyECOGMQPpLj2xaD-7rkV4rsR0dQOXk</ht:news_item_picture>
-				<ht:news_item_source>PokeBeach</ht:news_item_source>
+				<ht:news_item_url>https://www.theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs-tFgK_v_z6zyWqvJ4GiXzmcOCl2dosqjGkfBsK8jZz0C7MwiOfscR4beeiE</ht:news_item_picture>
+				<ht:news_item_source>The Verge</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>crocodile attack mexico</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThO-1LIdYVCS6eRS-8-J3JFArHKJWbE2oFde3aJxhsNxizzSQxOdLgDH5iF7c</ht:picture>
-			<ht:picture_source>ABC News - Breaking News, Latest News and Videos</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Canadian tourist injured in crocodile attack on Mexico beach</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://abcnews.com/International/tourist-injured-crocodile-attack-mexico-beach/story?id=138640136</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThO-1LIdYVCS6eRS-8-J3JFArHKJWbE2oFde3aJxhsNxizzSQxOdLgDH5iF7c</ht:news_item_picture>
-				<ht:news_item_source>ABC News - Breaking News, Latest News and Videos</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Swimmer mauled by crocodile at Mexican tourist resort</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.telegraph.co.uk/world-news/2026/12/03/swimmer-mauled-by-crocodile-at-mexican-tourist-resort/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdm83xLd7leXUgKT5V_qwsPU0NDW96a8cxlV3L8dp2mXYEz7YR7gOBNk8r_nM</ht:news_item_picture>
-				<ht:news_item_source>The Telegraph</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Canadian Tourist Attacked by Crocodile During Vacation Swim in Mexico: Reports</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/canadian-tourist-attacked-crocodile-during-vacation-swim-mexico-12335732</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjkqpW_PwB0dzQ7rwk0deDJEpi1GUzjj9x03CWoxOpEpSaIi6J2ZyPnFA1TTE</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>sophie flay</title>
+			<title>middlesbrough vs derby county</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrWLEqQiSRKd9A3q4FcrLgx3JE_xTK8eOt5Ymw4a7DbNDWu5iEB9YuQyP0lg</ht:picture>
-			<ht:picture_source>People.com</ht:picture_source>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9w8jm_acyOO1hGKea3t6nAwGyHy7P_LVeKF5_oaqoNrTF6i9thU0orIAV5eM</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Bobby Flay Shares His Father’s ‘Foundational Advice’ That He Passes Down to Daughter Sophie ‘All the Time’</ht:news_item_title>
+				<ht:news_item_title>Championship: Four early kick-offs including Bolton v Blackburn and Boro v Derby</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/bobby-flay-shares-the-foundational-advice-his-father-taught-him-that-he-passes-down-to-daughter-sophie-all-the-time-now-12325105</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrWLEqQiSRKd9A3q4FcrLgx3JE_xTK8eOt5Ymw4a7DbNDWu5iEB9YuQyP0lg</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/ckvg29n25p30t</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9w8jm_acyOO1hGKea3t6nAwGyHy7P_LVeKF5_oaqoNrTF6i9thU0orIAV5eM</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bobby Flay Praises Daughter Sophie’s ‘Smooth Work’ During Her First Time Co-Anchoring Good Morning America</ht:news_item_title>
+				<ht:news_item_title>Middlesbrough vs Derby Confirmed Lineups</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/bobby-flay-praises-daughter-sophies-first-time-co-anchoring-good-morning-america-12289163</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-jqguOnfUsmf5YpueCrJMwHmVm58cAKdyWhN6ebDuFxwF4jhKsjql4DY5lN4</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
+				<ht:news_item_url>https://www.whoscored.com/news/5odnCOr_k0GrEYdFLt8geA/show/cng112-20261205-middlesbrough-vs-derby-confirmed-lineup-1796469848</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvPvGz7jOvWxfNGEqHd5k8F0A95-niWh5awcJ4xlfJAleUW6rVVrwKhJHtDBA</ht:news_item_picture>
+				<ht:news_item_source>WhoScored.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bobby Flay’s Daughter Sophie, 30, Celebrates Major ‘Good Morning America’ Career Milestone—and Her Famous Dad Reacts</ht:news_item_title>
+				<ht:news_item_title>RAMSTV LIVE: Middlesbrough (A)</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/articles/bobby-flay-daughter-sophie-30-223837140.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOGhBrrEkLgiRsde7vyoK6AHddToNmYZqNb-NFPr3a6gmltg3NP_QcsmxPcto</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
+				<ht:news_item_url>https://www.dcfc.co.uk/news/2026/12/ramstv-live-middlesbrough-a</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3qOnZxPt5hk3Z2iR8gtWgoK7h2niGk4-uNrx1gTxmsraXR3uuLuNQWrNTBz4</ht:news_item_picture>
+				<ht:news_item_source>Derby County</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>jodie foster</title>
+			<title>russia ukraine war</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg</ht:picture>
+			<ht:picture_source>Sky News</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Ukraine war latest: Spy boss tallies Russian casualties - which show &apos;it&apos;s not working&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://news.sky.com/story/ukraine-war-latest-russia-not-serious-about-ending-conflict-rubio-tells-nato-allies-12541713</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg</ht:news_item_picture>
+				<ht:news_item_source>Sky News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Russia is amplifying a phone call Britain and France say never happened. Here’s why</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsfg64ZhN0fwASdx6103-L3avwssg0iPABxSpmn1gTwEeXdvo_pUghWFP3VQE</ht:news_item_picture>
+				<ht:news_item_source>CNN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Why is Russia making a big deal over a fake Burnham-Macron call?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bbc.com/news/articles/c6kgvyl8405jo</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRBRbMKXzv6Rwgr6tY_0vt46gGTCvf0MnTimD3Z0gA4EcPp4C3M0ZncyOOj5M</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jazz chisholm jr.</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE</ht:picture>
+			<ht:picture_source>Yahoo Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Yankees Learn Harsh Truth After Jazz Chisholm Jr. Joins Blue Jays</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/mlb/articles/yankees-learn-harsh-truth-jazz-002403092.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Jazz, Blue Jays agree to one-year deal with player option for &apos;28</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mlb.com/news/jazz-chisholm-blue-jays-contract</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbnoHoUVssmEgJIwx-7PlYzaNv76WT0Odux8x-3clrQLJXihKNvzLlznHmwv8</ht:news_item_picture>
+				<ht:news_item_source>MLB.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Blue Jays celebrate their $215 million spending spree ahead of baseball’s looming lockout</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7826017/2026/11/30/blue-jays-pre-lockout-offseason-spending-spree/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMpgOj__L9WXxkkDswbU96ZA4a3Q2_e3uT0rWVFKWImD3bI8t1HZ-dKx7RqBc</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>new york yankees</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0</ht:picture>
+			<ht:picture_source>New York Post</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Exclusive | Yankees hire ex-Astros manager Joe Espada for prominent player development role</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://nypost.com/2026/12/04/sports/yankees-hire-joe-espada-as-senior-director-of-player-development/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0</ht:news_item_picture>
+				<ht:news_item_source>New York Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Yankees to hire Joe Espada as senior director of baseball development: Source</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7824165/2026/12/04/joe-espada-yankees-hire-baseball-development/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIXnbVGjeKB8BLytQKiWnPZFK8xhUs4diR_gd0MXkK2iDV4oh-dvIj-Cs4DJ8</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Yankees Add Joe Espada To Player Development Department</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa_orulksefX7FgqewbDdYCHZS9Ul6koQecDvslzLV0yhsVHCRd9bFqyXzsOs</ht:news_item_picture>
+				<ht:news_item_source>MLB Trade Rumors</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>illinois lottery</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpl9LuQ5WARlEGCg1gnJnH2Qzv_mKq6FoYxvyCMRPjkb6ZDgG8edMVJI6Tivk</ht:picture>
-			<ht:picture_source>Yahoo</ht:picture_source>
+			<pubDate>Sat, 5 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc</ht:picture>
+			<ht:picture_source>Peoria Journal Star</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Jodie Foster found sleeping on park bench as she makes confession about life before $100 million fame</ht:news_item_title>
+				<ht:news_item_title>Illinois Lottery Mega Millions, Pick 3 results for Dec. 4, 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/interviews/articles/jodie-foster-found-sleeping-park-150522413.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpl9LuQ5WARlEGCg1gnJnH2Qzv_mKq6FoYxvyCMRPjkb6ZDgG8edMVJI6Tivk</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
+				<ht:news_item_url>https://www.pjstar.com/story/news/local/2026/12/04/illinois-lottery-results-friday-december-4-2026/93098636007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc</ht:news_item_picture>
+				<ht:news_item_source>Peoria Journal Star</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jodie Foster Reveals Aftermath of Wild Night Out in Hollywood</ht:news_item_title>
+				<ht:news_item_title>Illinois Lottery Powerball, Pick 3 results for Dec. 2, 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsbreak.com/reality-tea-1552139/5046264461090-jodie-foster-reveals-aftermath-of-wild-night-out-in-hollywood</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrzaeTxj2a7K2dJs3ySXO2jepInh4FIpHSS2xFIx11avLjpzwlhmTjF7_IRuQ</ht:news_item_picture>
-				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+				<ht:news_item_url>https://www.pjstar.com/story/news/local/2026/12/02/illinois-lottery-results-wednesday-december-2-2026/93063882007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc</ht:news_item_picture>
+				<ht:news_item_source>Peoria Journal Star</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jodie Foster says ageing gracefully has never been a problem for her</ht:news_item_title>
+				<ht:news_item_title>Illinois Lottery Pick 3, Pick 4 results for Nov. 29, 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.mid-day.com/entertainment/hollywood-news/article/jodie-foster-says-she-doesnt-worry-about-ageing-its-never-been-a-problem-23662596</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd6theyI8De5FproDsHpuEbpefIEnSMFyLyjbktFjXjlwCzaOCt2wdzSmTeXk</ht:news_item_picture>
-				<ht:news_item_source>Mid-Day</ht:news_item_source>
+				<ht:news_item_url>https://www.pjstar.com/story/news/local/2026/11/29/illinois-lottery-results-sunday-november-29-2026/93013691007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc</ht:news_item_picture>
+				<ht:news_item_source>Peoria Journal Star</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>bitcoin crypto</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<title>college board</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7HX9YWvMRNJS16omyxr4VBsMIFdzavRPCnajqPohKUPdnQHKVbQY0-BF5ck</ht:picture>
-			<ht:picture_source>CNBC</ht:picture_source>
+			<pubDate>Sat, 5 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY</ht:picture>
+			<ht:picture_source>NPR</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Bitcoin drops 12% as quantum security worries grow</ht:news_item_title>
+				<ht:news_item_title>College Board says hackers likely used AI to access student accounts</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7HX9YWvMRNJS16omyxr4VBsMIFdzavRPCnajqPohKUPdnQHKVbQY0-BF5ck</ht:news_item_picture>
-				<ht:news_item_source>CNBC</ht:news_item_source>
+				<ht:news_item_url>https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY</ht:news_item_picture>
+				<ht:news_item_source>NPR</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads</ht:news_item_title>
+				<ht:news_item_title>Effects of College Board Hack Continue Into Dec. 1 Deadline</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR7XQSnP0jXrzKm38JYKkNmuWlJ8WMaL2kvRFIX7LznInqssefuVr749C2F0M</ht:news_item_picture>
-				<ht:news_item_source>CoinDesk</ht:news_item_source>
+				<ht:news_item_url>https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGpaTheeES8Ff3RxtBdmZuVQYfvM8iQacBj5zAZlfKtCs-hyxW8LEdc0JGUMo</ht:news_item_picture>
+				<ht:news_item_source>Inside Higher Ed</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Why Even Bitcoin Diehards Are Bailing on Crypto</ht:news_item_title>
+				<ht:news_item_title>College Board breach keeps financial aid system down for Connecticut colleges</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-slump-btc-encryption-and-why-even-crypto-diehards-are-bailing</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLqTr0vJ-ofqMuPegjpeTYBLMgok_RzKyl6PMiqpN731CEdZ8wFYcLKnrPuy8</ht:news_item_picture>
-				<ht:news_item_source>Bloomberg.com</ht:news_item_source>
+				<ht:news_item_url>https://www.yahoo.com/news/us/articles/college-board-says-basic-student-202936483.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcrjNOJ7pUfAEm-YEei4FHpy2AwCqnjO73928dxE3QPi-hlt2E1mDCE701Uo</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>lng</title>
+			<title>racing santander vs deportivo</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Fri, 4 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM4HjW2eaXM1IOKezfNLto1Ef5kCedO8IsKpB_JlPUSbrKpb4TUULAolChXUY</ht:picture>
-			<ht:picture_source>Marine News Magazine</ht:picture_source>
+			<pubDate>Sat, 5 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoGS2ZjeBB5piMnzybQWEamwGv2uzjaq9thU5Mc737UyiQIN8l_g2RPPgTrTg</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>MOL Unveils Twin-Sail LNG Carrier For Tokyo Gas</ht:news_item_title>
+				<ht:news_item_title>Racing de Santander vs Deportivo de A Coruña: Spanish La Liga stats &amp; head-to-head</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.marinelink.com/news/mol-unveils-twinsail-lng-carrier-tokyo-544797</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM4HjW2eaXM1IOKezfNLto1Ef5kCedO8IsKpB_JlPUSbrKpb4TUULAolChXUY</ht:news_item_picture>
-				<ht:news_item_source>Marine News Magazine</ht:news_item_source>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoGS2ZjeBB5piMnzybQWEamwGv2uzjaq9thU5Mc737UyiQIN8l_g2RPPgTrTg</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Naming ceremony held for first Wind Challenger-equipped LNG carrier serving a Japanese Energy Company</ht:news_item_title>
+				<ht:news_item_title>Racing-Deportivo, Saturday: Racing have won all five recent meetings</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ajot.com/news/naming-ceremony-held-for-first-wind-challenger-equipped-lng-carrier-serving-a-japanese-energy-company</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT83hEDKvZ5BjoPxFBtFgM07pHdQqB2AyUUygJTr6_l-w0DacNGIPVg4Te2coc</ht:news_item_picture>
-				<ht:news_item_source>American Journal of Transportation</ht:news_item_source>
+				<ht:news_item_url>https://www.tufutbolero.com/en/news/racing-deportivo-saturday-racing-have-won-all-five-recent-e1c2aa</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGsbA4cYcR7rPqD4mnMcs7UtOh7Oabvzoey4QHhQDeyB_yUWdPrBgKCrvafuQ</ht:news_item_picture>
+				<ht:news_item_source>Tu Futbolero</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Sails Make a Comeback to Cut Fuel Costs and Greenhouse Gases</ht:news_item_title>
+				<ht:news_item_title>Racing Sant. vs. Deportivo - Live Score - December 05, 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.chosun.com/english/industry-en/2026/12/01/VMSWB7ILUJB5PLCRCXWXNGDSYQ/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_5QXJmYNJKCvVGnWm1S5dlACOo7d4H4085mDz7VkWerZ1I8gnNdwA8zJpwU</ht:news_item_picture>
-				<ht:news_item_source>조선일보</ht:news_item_source>
+				<ht:news_item_url>https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyx5-lAJU5j5OeKQlzRcf2r9QqcQL-g25_xUISMUSgM-z6tbl1Ew4d-xkNz-A</ht:news_item_picture>
+				<ht:news_item_source>FOX Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>charlotte weather</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sat, 5 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcWZwIGJ_YVD9Uqa7Q9rqD3DihGnGIzYYp5GvS4KAU8euTHk_Wf-KXfY6p81s</ht:picture>
+			<ht:picture_source>Raleigh News &amp; Observer</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>UPDATE: Weather alert issued for North Carolina Saturday morning</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsobserver.com/news/weather-news/article318410704.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcWZwIGJ_YVD9Uqa7Q9rqD3DihGnGIzYYp5GvS4KAU8euTHk_Wf-KXfY6p81s</ht:news_item_picture>
+				<ht:news_item_source>Raleigh News &amp; Observer</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Dense fog advisory in place for Midlands until Saturday midday, says the NWS</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.islandpacket.com/news/weather-news/article318410461.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnF2Asvar1yiWcf_2E3Uc95MtGz7AaNCbcEpSC_-DbeHC0I_DKba46kIfyMIg</ht:news_item_picture>
+				<ht:news_item_source>Hilton Head Island Packet</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>UPDATE: Prepare for dense fog in Myrtle Beach area and Coastal Georgetown until 2 a.m. Saturday</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.thestate.com/news/weather-news/article318406443.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8B8ISpCVpC2SR9hVj3NEbAD4_2VFVAzREjJPQNl9oN2xba2quUALdwFJU85I</ht:news_item_picture>
+				<ht:news_item_source>The State</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>cbs renews ncis new york cupertino</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sat, 5 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c</ht:picture>
+			<ht:picture_source>Deadline</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>‘NCIS: New York’ &amp; ‘Cupertino’ Renewed For Season 2 By CBS</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c</ht:news_item_picture>
+				<ht:news_item_source>Deadline</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Two Popular CBS Shows Get Season 2 Renewals, Release Date Windows</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7KYFFDGenB-m_kGs_33vveZTxcgGXDpMS380tbf63zpKqNMxlDfHRD-sy1Y</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>‘NCIS: New York’ and ‘Cupertino’ Renewed for Second Seasons at CBS</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo2_xGHcY6A-Ag_Kx6hZfqGKKCpijoK8GL4fsD7GZ4-g7nupKg7Ge10sVaM7o</ht:news_item_picture>
+				<ht:news_item_source>The Hollywood Reporter</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
