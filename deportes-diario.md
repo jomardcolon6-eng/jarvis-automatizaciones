@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-05
+# Deportes diario - 2026-12-06
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more](https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026) - 2026-12-05T11:34:34Z
-- [Premier League live updates: Chelsea welcome Liverpool in early match](https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united) - 2026-12-05T11:31:33Z
-- [Bengals' Joe Burrow navigates ankle injury like wily vet](https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle) - 2026-12-05T11:00:10Z
-- [Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top](https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry) - 2026-12-05T11:00:08Z
-- [How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'](https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats) - 2026-12-05T11:00:03Z
-- [Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots](https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving) - 2026-12-05T11:00:02Z
-- [Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest](https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich) - 2026-12-05T09:44:04Z
-- [Edmonton visits Chicago after Podkolzin's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892874) - 2026-12-05T09:11:34Z
-- [Vancouver hosts Dallas following Lekkerimaki's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892870) - 2026-12-05T09:11:33Z
-- [Buffalo visits Seattle after Benson's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892876) - 2026-12-05T09:11:32Z
-- [Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win](https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win) - 2026-12-05T08:02:53Z
-- [2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates](https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates) - 2026-12-05T07:12:17Z
-- [Nuggets face the Kings on 3-game slide](http://www.espn.com/nba/preview?gameId=401937102) - 2026-12-05T07:04:39Z
-- [Knicks face the Wizards on 4-game slide](http://www.espn.com/nba/preview?gameId=401937099) - 2026-12-05T07:04:38Z
-- [Timberwolves play the Clippers on 3-game win streak](http://www.espn.com/nba/preview?gameId=401937100) - 2026-12-05T07:04:37Z
+- [Why Geno Smith's production through 12 games is in line with only Tom Brady](https://www.espn.com/nfl/story/_/id/50678214/jets-four-wins-geno-smith-accomplishments) - 2026-12-06T11:00:01Z
+- [Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor](https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging) - 2026-12-06T11:00:01Z
+- [Texans-Steelers betting preview: Tips, analysis and top prop plays](https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props) - 2026-12-06T10:41:27Z
+- [Transfer rumors, news: Phil Foden facing uncertain future at Man City](https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes) - 2026-12-06T09:57:05Z
+- [Colorado visits New York after shootout victory](http://www.espn.com/nhl/preview?gameId=401892877) - 2026-12-06T09:11:40Z
+- [Winnipeg brings losing streak into matchup with Anaheim](http://www.espn.com/nhl/preview?gameId=401892875) - 2026-12-06T09:11:39Z
+- [Sharks visit the Penguins after Marchment's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892871) - 2026-12-06T09:11:38Z
+- [Blue Jackets take win streak into matchup with the Lightning](http://www.espn.com/nhl/preview?gameId=401892878) - 2026-12-06T09:11:37Z
+- [Montreal takes on Ottawa after Kapanen's 2-goal performance](http://www.espn.com/nhl/preview?gameId=401892873) - 2026-12-06T09:11:36Z
+- [Week 13 betting preview: Analysis, best bets, TD predictions for Sunday](https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games) - 2026-12-06T08:20:14Z
+- [2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates](https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates) - 2026-12-06T07:51:33Z
+- [Randle, Nets to visit Giddey, Bulls](http://www.espn.com/nba/preview?gameId=401937105) - 2026-12-06T07:04:36Z
+- [Charlotte faces Toronto, looks to stop road losing streak](http://www.espn.com/nba/preview?gameId=401937104) - 2026-12-06T07:04:34Z
+- [Golden State faces New Orleans on 6-game road skid](http://www.espn.com/nba/preview?gameId=401937106) - 2026-12-06T07:04:33Z
+- [Miami faces Indiana on 4-game win streak](http://www.espn.com/nba/preview?gameId=401937103) - 2026-12-06T07:04:32Z
