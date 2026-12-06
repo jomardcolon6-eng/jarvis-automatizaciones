@@ -1,9 +1,19 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-05 14:53 UTC (10:15 AM AST)
+Actualizado: 2026-12-06 14:56 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/)
+  - Publicado: Sun, 06 Dec 2026 14:56:06 +0000
+- [Xpeng puts a bullish price on its consumer humanoid robots](https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/)
+  - Publicado: Sat, 05 Dec 2026 22:16:15 +0000
+- [Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range](https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/)
+  - Publicado: Sat, 05 Dec 2026 21:02:41 +0000
+- [Why NYC is trying to ban street-legal e-bikes](https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/)
+  - Publicado: Sat, 05 Dec 2026 18:18:16 +0000
+- [More battery-powered locomotives headed to Union Pacific yards in 2027](https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/)
+  - Publicado: Sat, 05 Dec 2026 15:14:36 +0000
 - [Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it](https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/)
   - Publicado: Sat, 05 Dec 2026 14:31:39 +0000
 - [Samsung SDI ships its first US-made LFP batteries from its Stellantis plant](https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/)
@@ -24,13 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Fri, 04 Dec 2026 16:36:42 +0000
 - [This luxury brand could be making a sudden US exit](https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/)
   - Publicado: Fri, 04 Dec 2026 15:31:25 +0000
-- [Zero recalls its cheapest new electric motorcycles over unexpected power surge](https://electrek.co/2026/12/04/zero-recalls-its-cheapest-new-electric-motorcycles-over-unexpected-power-surge/)
-  - Publicado: Fri, 04 Dec 2026 15:13:38 +0000
-- [Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14](https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/)
-  - Publicado: Fri, 04 Dec 2026 15:04:42 +0000
-- [NYC just voted to ban its fastest street-legal e-bikes](https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/)
-  - Publicado: Fri, 04 Dec 2026 13:36:15 +0000
-- [Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet](https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/)
-  - Publicado: Fri, 04 Dec 2026 00:41:14 +0000
-- [Enphase’s Texas home battery pilot offers $2,100 in bill credits](https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/)
-  - Publicado: Thu, 03 Dec 2026 23:29:10 +0000
