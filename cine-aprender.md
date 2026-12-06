@@ -1,4 +1,4 @@
-# Cine aprender - 2026-12-05
+# Cine aprender - 2026-12-06
 
 Fuente: https://nofilmschool.com/rss.xml
 
