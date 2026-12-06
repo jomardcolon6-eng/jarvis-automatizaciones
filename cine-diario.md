@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-05 09:57 AST
+# Cine diario - 2026-12-06 09:55 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Trump Names Mike Waltz New White House Press Secretary](https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/)
-- [2026 IDA Documentary Award Winners: ‘Concrete Land’ Wins Best Feature](https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/)
-- [Trump Signs Order Renaming San Bernardino National Forest After John Wayne](https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/)
-- [With ‘The Body,’ Shirley Chen Finds Vulnerability and Heart: “I’m Really Searching for That Feeling of Honesty”](https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/)
-- [‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”](https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/)
-- [Harrison Ford Opens Up About How ‘Shrinking’ and Going Back to TV Has Changed His Career](https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/)
-- [China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector](https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/)
-- [No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie ‘Tickle Monster’ in a 5-Studio Bidding War (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/)
-- [How Disney Became Vexed by ‘Hexed’](https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/)
-- [YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists](https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616/)
+- [ICG Publicists Awards Nominations: ‘East of Eden,’ ‘Cupertino’ Among Contenders for Best TV Publicity Campaign](https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018/)
+- [Amanda Seyfried Shares Her ‘Mean Girls’ Regina George Audition With an Elizabeth Holmes Twist, Hopes for ‘Mamma Mia! 3’ on ‘SNL’](https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/)
+- [Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players](https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/)
+- [McKenna Grace Was Told She Was “Too Old” to Play Daphne in Netflix’s ‘Scooby-Doo’](https://www.hollywoodreporter.com/tv/tv-news/mckenna-grace-too-old-daphne-netflix-scooby-doo-1236770150/)
+- [‘Vought Rising’ Reveals Premiere Date and Trailer for ‘The Boys’ Spinoff](https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/)
+- [Jake Gyllenhaal’s ‘Road House 2’ Sets 2027 Release and Debuts First 8 Minutes](https://www.hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128/)
+- [Marlyne Barrett, ‘Chicago Med’ Actress, Dies at 48](https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/)
+- [Is Reality Slipping Away from Us?](https://www.hollywoodreporter.com/business/digital/ai-deepfakes-reality-simulation-phony-1236770020/)
+- [Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100](https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/)
+- [Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’](https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696/)
