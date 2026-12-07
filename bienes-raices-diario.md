@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-06 16:01 UTC (11:15 AM AST)
+Actualizado: 2026-12-07 16:25 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [I Manage My Rentals from Costa Rica and Only Work 20 Hours a Week!](https://www.biggerpockets.com/blog/rookie-806)
+  - Publicado: Mon, 07 Dec 2026 12:00:59 +0000
+- [How I BRRRRed My Way Out of $200K Debt and Into $2.1M in Real Estate](https://www.biggerpockets.com/blog/real-estate-1366)
+  - Publicado: Mon, 07 Dec 2026 12:00:21 +0000
 - [The Insurance Market Turned—Here’s How to Win Your Next Landlord Insurance Renewal](https://www.biggerpockets.com/blog/the-insurance-market-turned-heres-how-to-win-your-next-landlord-insurance-renewal)
   - Publicado: Fri, 04 Dec 2026 18:53:07 +0000
 - [Do You NEED an LLC to Invest in Real Estate? (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-805)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 27 Nov 2026 12:00:51 +0000
 - [How to Buy 4 Rental Properties by 40 Years Old](https://www.biggerpockets.com/blog/rookie-802)
   - Publicado: Fri, 27 Nov 2026 12:00:00 +0000
-- [Scott Galloway: Stop Being an Earner, Start Being an Owner](https://www.biggerpockets.com/blog/on-the-market-481)
-  - Publicado: Thu, 26 Nov 2026 12:00:46 +0000
-- [Why I’m Moving (More) Money Into Passive Real Estate in 2027](https://www.biggerpockets.com/blog/real-estate-1361)
-  - Publicado: Wed, 25 Nov 2026 12:00:53 +0000
