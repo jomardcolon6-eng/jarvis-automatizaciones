@@ -1,9 +1,21 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-06 16:59 UTC (12:15 PM AST)
+Actualizado: 2026-12-07 17:15 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Which Capital One Business card is best for travel rewards?](https://thepointsguy.com/credit-cards/which-capital-one-business-card-is-best-for-travel-rewards/)
+  - Publicado: 2026-12-07T16:27:13.000Z
+- [7 ways to redeem 175,000 American Express Membership Rewards points](https://thepointsguy.com/credit-cards/redeem-175000-amex-membership-rewards-points/)
+  - Publicado: 2026-12-07T14:00:14.000Z
+- [How to book a last-minute winter vacation without breaking the bank](https://thepointsguy.com/travel/last-minute-winter-vacation-budget-tips/)
+  - Publicado: 2026-12-07T12:30:22.000Z
+- [How to get a third, fourth or fifth night free on hotel award stays](https://thepointsguy.com/loyalty-programs/free-nights-hotel-award-stays/)
+  - Publicado: 2026-12-06T20:00:22.000Z
+- [Amex Platinum vs. Chase Sapphire Reserve: Which premium travel card is right for you?](https://thepointsguy.com/credit-cards/amex-platinum-vs-chase-sapphire-reserve-which-card-is-right-for-you/)
+  - Publicado: 2026-12-06T18:00:16.000Z
+- [10 real-world tips you need for flying this holiday season](https://thepointsguy.com/news/holiday-travel-tips/)
+  - Publicado: 2026-12-06T17:00:32.000Z
 - [Aeromexico's Dreamliners are getting an upgrade with new business class, premium economy seats](https://thepointsguy.com/news/aeromexico-new-business-class-premier-one-suites-premium-economy/)
   - Publicado: 2026-12-06T15:00:10.000Z
 - [These 6 cards offer Global Entry or TSA PreCheck credits for less than $100 in annual fees](https://thepointsguy.com/credit-cards/best-global-entry-tsa-precheck-cards-less-than-100-annual-fee/)
@@ -22,15 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-05T12:00:37.000Z
 - [10 beautiful beach destinations that are better in the shoulder seasons](https://thepointsguy.com/travel/shoulder-season-beaches/)
   - Publicado: 2026-12-04T23:00:34.000Z
-- [Deal alert: Points and miles travel deals for December 2026](https://thepointsguy.com/deals/points-and-miles-travel-deals/)
-  - Publicado: 2026-12-04T21:00:10.000Z
-- [All the ways the Chase Sapphire Reserve card can unlock exclusive access](https://thepointsguy.com/credit-cards/sapphire-reserve-exclusive-access/)
-  - Publicado: 2026-12-04T20:30:57.000Z
-- [7 credit card welcome offers TPG experts recommend this December](https://thepointsguy.com/credit-cards/best-credit-card-offers-this-month/)
-  - Publicado: 2026-12-04T20:00:26.000Z
-- [Under Canvas stays will soon be even more rewarding for World of Hyatt members](https://thepointsguy.com/news/world-of-hyatt-under-canvas-2027-updates/)
-  - Publicado: 2026-12-04T18:10:29.000Z
-- [What is a mattress run — and when is it worth it?](https://thepointsguy.com/loyalty-programs/using-hotel-mattress-runs/)
-  - Publicado: 2026-12-04T18:00:05.000Z
-- [Credit card transfer bonuses (December): Up to 55% bonus to Copa Airlines, 40% bonus to Virgin Atlantic and more](https://thepointsguy.com/loyalty-programs/current-transfer-bonuses/)
-  - Publicado: 2026-12-04T17:00:47.000Z
