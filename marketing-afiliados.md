@@ -1,7 +1,8 @@
-# Marketing y afiliados - 2026-12-06 11:39 AST
+# Marketing y afiliados - 2026-12-07 11:58 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [Keywords vs. prompts: Why they measure different things](https://blog.hubspot.com/marketing/keywords-vs-prompts)
 - [CRM with email automation for movers, explained](https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company)
 - [How to find keywords in Google Analytics 4 (GA4 guide)](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
 - [How to improve brand visibility in AI search: 8 data-backed content changes to try](https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search)
@@ -16,4 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [How to track your brand's visibility in AI search [2026]](https://blog.hubspot.com/marketing/brand-visibility-ai-search)
 - [Claude AI for marketing: How teams use it with HubSpot](https://blog.hubspot.com/marketing/claude-for-marketing)
 - [AI influencers: What consumer sentiment data tells brands](https://blog.hubspot.com/marketing/ai-influencers)
-- [AEO benchmarking: What market data reveals about AI search](https://blog.hubspot.com/marketing/aeo-benchmarking)
