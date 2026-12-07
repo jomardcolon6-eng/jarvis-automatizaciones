@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-06 14:19 UTC (9:30 AM AST)
+Actualizado: 2026-12-07 14:40 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [The New York Times is acquiring Letterboxd for $330M](https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/)
+  - Publicado: Mon, 07 Dec 2026 14:35:25 +0000
+- [DoorDash data breach leaks over 273M users’ addresses](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)
+  - Publicado: Mon, 07 Dec 2026 14:33:53 +0000
+- [LG’s battery business resumes partial production after cyberattack](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/)
+  - Publicado: Mon, 07 Dec 2026 14:18:44 +0000
+- [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
+  - Publicado: Mon, 07 Dec 2026 14:09:15 +0000
+- [Cohere updates its open-source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
+  - Publicado: Mon, 07 Dec 2026 14:00:00 +0000
+- [QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
+  - Publicado: Mon, 07 Dec 2026 13:00:00 +0000
+- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+  - Publicado: Sun, 06 Dec 2026 21:42:49 +0000
+- [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+  - Publicado: Sun, 06 Dec 2026 21:03:40 +0000
+- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
+  - Publicado: Sun, 06 Dec 2026 20:29:22 +0000
+- [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
+  - Publicado: Sun, 06 Dec 2026 17:05:00 +0000
+- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+  - Publicado: Sun, 06 Dec 2026 16:32:36 +0000
+- [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+  - Publicado: Sun, 06 Dec 2026 16:00:00 +0000
 - [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
   - Publicado: Sat, 05 Dec 2026 20:22:40 +0000
 - [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
   - Publicado: Sat, 05 Dec 2026 18:51:03 +0000
 - [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
   - Publicado: Sat, 05 Dec 2026 17:00:00 +0000
-- [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
-  - Publicado: Sat, 05 Dec 2026 16:45:11 +0000
-- [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
-  - Publicado: Sat, 05 Dec 2026 16:15:00 +0000
-- [8 more iPhone Duo apps that put its foldable screen to good use](https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/)
-  - Publicado: Sat, 05 Dec 2026 15:18:36 +0000
-- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
-  - Publicado: Sat, 05 Dec 2026 01:29:08 +0000
-- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
-  - Publicado: Sat, 05 Dec 2026 00:14:47 +0000
-- [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
-  - Publicado: Fri, 04 Dec 2026 22:22:13 +0000
-- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-  - Publicado: Fri, 04 Dec 2026 22:07:35 +0000
-- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
-  - Publicado: Fri, 04 Dec 2026 21:02:42 +0000
-- [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
-  - Publicado: Fri, 04 Dec 2026 20:51:06 +0000
-- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
-  - Publicado: Fri, 04 Dec 2026 18:52:15 +0000
-- [No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
-  - Publicado: Fri, 04 Dec 2026 14:29:53 +0000
-- [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
-  - Publicado: Fri, 04 Dec 2026 14:14:01 +0000
