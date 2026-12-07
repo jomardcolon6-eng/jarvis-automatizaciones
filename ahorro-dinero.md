@@ -1,7 +1,8 @@
-# Ahorro dinero - 2026-12-06
+# Ahorro dinero - 2026-12-07
 
 Fuente: https://www.nerdwallet.com/blog/feed/
 
+- [Mortgage Rates Today, Monday, December 7: Noticeably Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-7-2026) - Mon, 07 Dec 2026 14:33:00 +0000
 - [Sneak Peek: Inside JFK’s Upcoming Lufthansa Group Lounge](https://www.nerdwallet.com/travel/news/lufthansa-group-lounge-jfk-preview) - Sat, 05 Dec 2026 01:31:28 +0000
 - [Are Scholarships Taxable? It Depends on How You Use Them](https://www.nerdwallet.com/student-loans/learn/are-scholarships-taxable) - Fri, 04 Dec 2026 18:46:08 +0000
 - [Mortgage Rates Today, Friday, December 4: Slightly Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-4-2026) - Fri, 04 Dec 2026 15:03:46 +0000
@@ -11,4 +12,3 @@ Fuente: https://www.nerdwallet.com/blog/feed/
 - [Truist Savings Interest Rate: How It Compares](https://www.nerdwallet.com/banking/learn/truist-savings-account-interest-rate) - Thu, 03 Dec 2026 17:45:43 +0000
 - [Mortgage Rates Are Stable This Week, but Could Head Higher](https://www.nerdwallet.com/mortgages/news/weekly-mortgage-rates-12-3-26) - Thu, 03 Dec 2026 17:42:19 +0000
 - [What My First Year With Hilton Diamond Reserve Was Like](https://www.nerdwallet.com/travel/learn/hilton-diamond-reserve-status-review) - Thu, 03 Dec 2026 17:34:52 +0000
-- [Mortgage Rates Today, Thursday, December 3: A Little Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-3-2026) - Thu, 03 Dec 2026 13:22:43 +0000
