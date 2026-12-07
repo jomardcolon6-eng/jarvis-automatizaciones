@@ -1,9 +1,21 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-06 14:56 UTC (10:15 AM AST)
+Actualizado: 2026-12-07 15:14 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse](https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/)
+  - Publicado: Mon, 07 Dec 2026 14:27:36 +0000
+- [Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle](https://electrek.co/2026/12/07/dont-miss-out-on-climate-xchanges-huge-ev-giveaway-in-its-11th-annual-raffle/)
+  - Publicado: Mon, 07 Dec 2026 14:12:42 +0000
+- [First Drive: Lucid’s 1070hp Gravity GT-S is a gorgeous supercar family hauler](https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/)
+  - Publicado: Mon, 07 Dec 2026 14:00:13 +0000
+- [New GM patent extends winter range by using brakes to heat the cabin](https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/)
+  - Publicado: Mon, 07 Dec 2026 00:45:24 +0000
+- [E-quipment highlight: Einride reveals Level 4 autonomous snow tank](https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/)
+  - Publicado: Sun, 06 Dec 2026 23:02:56 +0000
+- [Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal](https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/)
+  - Publicado: Sun, 06 Dec 2026 17:06:30 +0000
 - [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/)
   - Publicado: Sun, 06 Dec 2026 14:56:06 +0000
 - [Xpeng puts a bullish price on its consumer humanoid robots](https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/)
@@ -22,15 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Fri, 04 Dec 2026 22:34:56 +0000
 - [Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings](https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/)
   - Publicado: Fri, 04 Dec 2026 21:58:04 +0000
-- [Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting](https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/)
-  - Publicado: Fri, 04 Dec 2026 20:49:17 +0000
-- [MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more](https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/)
-  - Publicado: Fri, 04 Dec 2026 19:00:00 +0000
-- [5 long-range EVs, one charge — Which goes the farthest? [Video]](https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/)
-  - Publicado: Fri, 04 Dec 2026 18:28:02 +0000
-- [Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip](https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/)
-  - Publicado: Fri, 04 Dec 2026 17:01:33 +0000
-- [Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix](https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/)
-  - Publicado: Fri, 04 Dec 2026 16:36:42 +0000
-- [This luxury brand could be making a sudden US exit](https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/)
-  - Publicado: Fri, 04 Dec 2026 15:31:25 +0000
