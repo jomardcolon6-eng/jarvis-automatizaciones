@@ -1,9 +1,11 @@
 # Postres para vender diario
 
-Actualizado: 2026-12-06 12:35 UTC (7:45 AM AST)
+Actualizado: 2026-12-07 12:40 UTC (7:45 AM AST)
 
 Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
 
+- [Cranberry Bliss Shortbread](https://sallysbakingaddiction.com/cranberry-bliss-shortbread/)
+  - Publicado: Mon, 07 Dec 2026 11:00:00 +0000
 - [Speculoos Cookies](https://sallysbakingaddiction.com/speculoos-cookies/)
   - Publicado: Fri, 04 Dec 2026 11:00:00 +0000
 - [Peppermint Brownie Bark](https://sallysbakingaddiction.com/peppermint-brownie-bark/)
@@ -18,5 +20,3 @@ Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
   - Publicado: Wed, 25 Nov 2026 11:25:29 +0000
 - [30+ Make-Ahead Thanksgiving Breakfast Ideas](https://sallysbakingaddiction.com/thanksgiving-breakfast-ideas/)
   - Publicado: Fri, 20 Nov 2026 11:00:00 +0000
-- [12 Thanksgiving Desserts That Aren’t Pie](https://sallysbakingaddiction.com/thanksgiving-desserts-that-arent-pie/)
-  - Publicado: Wed, 18 Nov 2026 11:01:00 +0000
