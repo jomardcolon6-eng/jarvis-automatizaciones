@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-06 14:13 UTC (9:15 AM AST)
+Actualizado: 2026-12-07 14:33 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [Joel Schumacher Directed Nicolas Cage And Joaquin Phoenix In This Disturbing '90s Crime Thriller](https://www.slashfilm.com/2332694/joel-schumacher-nicolas-cage-joaquin-phoenix-90s-crime-thriller-8mm/)
-  - Publicado: Sun, 06 Dec 2026 14:00:00 +0000
-- [Shields Up! How Do Shields Work On Star Trek?](https://www.slashfilm.com/2332275/star-trek-deflector-shields-explained/)
-  - Publicado: Sun, 06 Dec 2026 13:00:00 +0000
-- [49 Years Later, Star Wars' Most Famous Line Is Still The Greatest Sci-Fi Quote Ever](https://www.slashfilm.com/2334346/star-wars-most-famous-line-greatest-sci-fi-quote/)
-  - Publicado: Sun, 06 Dec 2026 09:10:00 +0000
-- [David Harbour Played A James Bond Character Before Stranger Things Made Him A Star](https://www.slashfilm.com/2330733/stranger-things-star-david-harbour-james-bond-character-quantum-of-solace/)
-  - Publicado: Sun, 06 Dec 2026 01:45:00 +0000
-- [Big Changes Are Coming To Star Wars In 2027](https://www.slashfilm.com/2332833/star-wars-2027-changes-explained/)
-  - Publicado: Sun, 06 Dec 2026 01:00:00 +0000
-- [5 Best Movies Like Home Alone](https://www.slashfilm.com/2330055/best-movies-like-home-alone/)
-  - Publicado: Sun, 06 Dec 2026 00:00:00 +0000
-- [Star Trek's Leonard Nimoy Had A Different Approach To Playing Spock In The 2009 Reboot](https://www.slashfilm.com/2331001/star-trek-leonard-nimoy-spock-2009-reboot-approach/)
-  - Publicado: Sat, 05 Dec 2026 23:00:00 +0000
-- [Colin Farrell Starred In An Underrated 81-Minute Thriller From Batman Director Joel Schumacher](https://www.slashfilm.com/2329775/colin-farrell-underrated-thriller-batman-director-joel-schumacher-phone-booth/)
-  - Publicado: Sat, 05 Dec 2026 22:45:00 +0000
-- [Vought Rising Trailer: The New Boys Spin-Off Is A Blast From The Past](https://www.slashfilm.com/2337141/vought-rising-trailer-the-boys-spin-off-series/)
-  - Publicado: Sat, 05 Dec 2026 22:34:32 +0000
-- [Even Tommy Lee Jones And Cate Blanchett Couldn't Save This Ron Howard-Directed Western Flop](https://www.slashfilm.com/2333005/tommy-lee-jones-cate-blanchett-western-flop-the-missing/)
-  - Publicado: Sat, 05 Dec 2026 22:00:00 +0000
-- [James McAvoy's Underrated Christmas Movie Is Streaming For Free](https://www.slashfilm.com/2331480/james-mcavoy-underrated-christmas-movie-streaming-free-arthur-christmas/)
-  - Publicado: Sat, 05 Dec 2026 21:00:00 +0000
-- [Cheyenne's Clint Walker Starred Alongside Vincent Price In This R-Rated '60s Western](https://www.slashfilm.com/2330927/cheyenne-clint-walker-vincent-price-60s-western-more-dead-than-alive/)
-  - Publicado: Sat, 05 Dec 2026 20:00:00 +0000
-- ['With Great Power...': The Origin Of Spider-Man's Most Famous Line Explained](https://www.slashfilm.com/2332427/spider-man-most-famous-line-with-great-power-origin-explained/)
-  - Publicado: Sat, 05 Dec 2026 19:00:00 +0000
-- [Sigourney Weaver's '90s Serial Killer Thriller Is A Must-Watch For True Crime Fans](https://www.slashfilm.com/2332267/sigourney-weaver-90s-serial-killer-thriller-must-watch-copycat/)
-  - Publicado: Sat, 05 Dec 2026 18:00:00 +0000
-- [The Downfall Of The Transformers Franchise Can Be Traced Back To One Moment](https://www.slashfilm.com/2329719/transformers-franchise-downfall-moment/)
-  - Publicado: Sat, 05 Dec 2026 17:00:00 +0000
+- [Marvel Officially Confirms No AI Used In Avengers: Doomsday](https://www.slashfilm.com/2337742/avengers-doomsday-no-ai-marvel/)
+  - Publicado: Mon, 07 Dec 2026 14:31:13 +0000
+- [Road House 2 Trailer: Jake Gyllenhaal Is Back As Bouncer Elwood Dalton](https://www.slashfilm.com/2337721/road-house-2-trailer-jake-gyllenhaal-sequel/)
+  - Publicado: Mon, 07 Dec 2026 14:19:50 +0000
+- [How To Watch How To Rob A Bank At Home](https://www.slashfilm.com/2337639/how-watch-how-to-rob-a-bank-home/)
+  - Publicado: Mon, 07 Dec 2026 13:27:35 +0000
+- [How To Watch Wildwood At Home](https://www.slashfilm.com/2337608/how-watch-wildwood-home/)
+  - Publicado: Mon, 07 Dec 2026 13:00:06 +0000
+- [Rod Serling's Mission With The Twilight Zone Was Ahead Of Its Time](https://www.slashfilm.com/2335209/rod-serling-the-twilight-zone-mission-ahead-time/)
+  - Publicado: Mon, 07 Dec 2026 12:30:00 +0000
+- [The Debut Review: Jesse Eisenberg's Suburban Black Swan Is Wonderfully Weird](https://www.slashfilm.com/2325033/the-debut-2026-movie-review/)
+  - Publicado: Mon, 07 Dec 2026 12:00:00 +0000
+- [Miles Morales Has To Fight Himself In The Spider-Man: Beyond The Spider-Verse Trailer](https://www.slashfilm.com/2337550/spider-man-beyond-the-spider-verse-trailer/)
+  - Publicado: Mon, 07 Dec 2026 11:47:43 +0000
+- [40 Years Later, Stand By Me's Best Line On Friendship Remains The Greatest Movie Quote](https://www.slashfilm.com/2330616/stand-by-me-best-line-friendship-greatest-movie-quote/)
+  - Publicado: Mon, 07 Dec 2026 09:10:00 +0000
+- [Leslie Nielsen Played A Beloved Cartoon Character In One Of His Biggest Box Office Flops](https://www.slashfilm.com/2333758/leslie-nielsen-cartoon-character-box-office-flop-mr-magoo-movie/)
+  - Publicado: Mon, 07 Dec 2026 01:45:00 +0000
+- [Two Star Trek: The Next Generation Characters Were Actually Named After Real Fans](https://www.slashfilm.com/2333931/star-trek-the-next-generation-characters-named-after-fans/)
+  - Publicado: Mon, 07 Dec 2026 00:30:00 +0000
+- [After Gilligan's Island, Jim Backus Starred In The Least Well-Known Remake Of Miracle On 34th Street](https://www.slashfilm.com/2334636/gilligans-island-jim-backus-miracle-on-13th-street-remake/)
+  - Publicado: Mon, 07 Dec 2026 00:00:00 +0000
+- [Jason Momoa's Forgotten 2022 Fantasy Adventure Movie Is A Hidden Gem On Netflix](https://www.slashfilm.com/2334837/jason-momoa-fantasy-adventure-movie-slumberland-netflix/)
+  - Publicado: Sun, 06 Dec 2026 23:00:00 +0000
+- [After The A-Team, Mr. T Starred In An Underrated Detective Series That's Streaming For Free](https://www.slashfilm.com/2335067/the-a-team-mr-t-detective-series-t-and-t-streaming-free-tubi/)
+  - Publicado: Sun, 06 Dec 2026 22:00:00 +0000
+- [Superman Actor David Corenswet Reacts To James Gunn's DC Studios Exit](https://www.slashfilm.com/2337377/superman-actor-david-corenswet-james-gunn-dc-studios-exit-reaction/)
+  - Publicado: Sun, 06 Dec 2026 21:43:24 +0000
+- [5 Best James Bond Watches Of All Time, Ranked](https://www.slashfilm.com/2335033/james-bond-best-watches-ranked/)
+  - Publicado: Sun, 06 Dec 2026 21:00:00 +0000
