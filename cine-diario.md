@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-07 10:19 AST
+# Cine diario - 2026-12-08 10:06 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Taylor Swift Earns Golden Globes Nomination for “I Knew It, I Knew You”](https://www.hollywoodreporter.com/music/film-tv-music-news/taylor-swift-golden-globes-nomination-toy-story-5-1236770616/)
-- [Conan O’Brien, Matt Rogers and Bowen Yang Net Golden Globes Podcast Nominations](https://www.hollywoodreporter.com/business/digital/conan-obrien-bowen-yang-golden-globes-podcast-nominations-1236770689/)
-- [Mindy Kaling Is Finally Ready to Talk About It: She Lost Weight Using a GLP-1](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/mindy-kaling-weight-loss-journey-glp1-ro-campaign-1236770054/)
-- [‘The Dreamed Adventure’ Trailer: A Woman at War With the Bulgarian Mob (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/the-dreamed-adventure-exclusive-trailer-bulgaria-oscar-1236769394/)
-- [Alexa Nikolas Wants Her Revenge](https://www.hollywoodreporter.com/business/business-news/alexa-nikolas-interview-hollywood-abuse-justice-1236766241/)
-- [A24 Secures $400 Million Investment As It Tops All Studios in Golden Globe Nominations](https://www.hollywoodreporter.com/business/business-news/a24-raises-400-million-investment-you-can-see-everything-xn-1236770591/)
-- [Golden Globes: ‘The Odyssey’ Leads Nominations With Nine](https://www.hollywoodreporter.com/movies/movie-news/golden-globes-nominations-2027-nominees-list-1236770475/)
-- [Letterboxd Sold to The New York Times for $330 Million](https://www.hollywoodreporter.com/business/business-news/letterboxd-bought-by-new-york-times-for-330-million-1236770598/)
-- [How ‘The Rings of Power’ Set Up Amazon MGM Studios to “Expand Throughout the U.K.”](https://www.hollywoodreporter.com/tv/tv-news/the-rings-of-power-amazon-mgm-studios-wales-scotland-belfast-1236770575/)
-- [The Hollywood Reporter Lands 22 First-Place Wins at National Arts & Entertainment Journalism Awards, More Than Any Other Outlet](https://www.hollywoodreporter.com/news/general-news/hollywood-reporter-wins-naej-awards-2026-1236770430/)
+- [Amazon Inks Major Creator Deal With Kai Cenat, Including TV, Movie Options](https://www.hollywoodreporter.com/business/digital/amazon-kai-cenat-tv-movie-deal-creators-1236770832/)
+- [International Literary Properties Acquires Interest in Literary Works of August Wilson](https://www.hollywoodreporter.com/movies/movie-news/august-wilson-adaptations-international-literary-properties-1236770047/)
+- [Germany’s Far-Right Win Piles Pressure on Public Broadcasting](https://www.hollywoodreporter.com/news/politics-news/german-far-right-win-puts-pressure-on-public-broadcasting-1236771794/)
+- [Formula 1 Wants to Be a Hollywood Lifestyle Brand](https://www.hollywoodreporter.com/business/business-news/inside-f1-las-vegas-stars-music-culture-relevance-1236767679/)
+- [Wrestlemania Coming to Orlando as TKO Inks Financial Incentive Deal With Florida](https://www.hollywoodreporter.com/business/business-news/wwe-tko-florida-orlando-events-deal-1236771250/)
+- [‘Avengers: Doomsday’ Stars Channing Tatum, Simu Liu Tease Gambit, Shang-Chi Fight Scene: “I Got to Dance With Magic Mike”](https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-stars-channing-tatum-simu-liu-tease-scene-1236771786/)
+- [‘Avengers: Doomsday’ Star Robert Downey Jr. Says Doctor Doom and Sue Storm Have “History,” Teases Pedro Pascal: “Me and Your Mrs. Get Into It”](https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-doom-sue-storm-history-1236771750/)
+- [How ‘Animol’ Found a Prison to Film Despite Flooding and “Marvel Money” Hurdles](https://www.hollywoodreporter.com/movies/movie-news/animol-found-prison-to-film-despite-flooding-marvel-money-1236771757/)
+- [Parke Holiday 2026: The Internet’s Favorite Sweatshirt Gets Festive in Final Drop of the Year](https://www.hollywoodreporter.com/lifestyle/shopping/parke-holiday-drop-2026-christmas-mockneck-sweatshirt-price-1236771719/)
+- [K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members](https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/)
