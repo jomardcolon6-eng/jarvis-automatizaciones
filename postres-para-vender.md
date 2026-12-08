@@ -1,9 +1,11 @@
 # Postres para vender diario
 
-Actualizado: 2026-12-07 12:40 UTC (7:45 AM AST)
+Actualizado: 2026-12-08 12:47 UTC (7:45 AM AST)
 
 Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
 
+- [Gingerbread S’mores Cookies](https://sallysbakingaddiction.com/gingerbread-smores-cookies/)
+  - Publicado: Tue, 08 Dec 2026 11:00:00 +0000
 - [Cranberry Bliss Shortbread](https://sallysbakingaddiction.com/cranberry-bliss-shortbread/)
   - Publicado: Mon, 07 Dec 2026 11:00:00 +0000
 - [Speculoos Cookies](https://sallysbakingaddiction.com/speculoos-cookies/)
@@ -18,5 +20,3 @@ Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
   - Publicado: Mon, 30 Nov 2026 11:00:00 +0000
 - [2026 Holiday Gift Guide for the Baker](https://sallysbakingaddiction.com/holiday-baking-gift-guide/)
   - Publicado: Wed, 25 Nov 2026 11:25:29 +0000
-- [30+ Make-Ahead Thanksgiving Breakfast Ideas](https://sallysbakingaddiction.com/thanksgiving-breakfast-ideas/)
-  - Publicado: Fri, 20 Nov 2026 11:00:00 +0000
