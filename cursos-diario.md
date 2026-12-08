@@ -1,4 +1,4 @@
-# Cursos diario - 2026-12-07
+# Cursos diario - 2026-12-08
 
 Fuente: https://www.classcentral.com/report/feed/ (Class Central)
 
