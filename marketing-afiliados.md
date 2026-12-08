@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-07 11:58 AST
+# Marketing y afiliados - 2026-12-08 11:56 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [How to fix negative brand sentiment in AI: A playbook](https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai)
+- [AI agent integrations: How to connect, sync, and monitor](https://blog.hubspot.com/marketing/ai-agent-integrations)
 - [Keywords vs. prompts: Why they measure different things](https://blog.hubspot.com/marketing/keywords-vs-prompts)
 - [CRM with email automation for movers, explained](https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company)
 - [How to find keywords in Google Analytics 4 (GA4 guide)](https://blog.hubspot.com/marketing/find-keywords-google-analytics)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [AI search volatility: What it means for your traffic](https://blog.hubspot.com/marketing/ai-search-volatility)
 - [Claude Cowork skills: How they work and what to build](https://blog.hubspot.com/marketing/claude-cowork-skills)
 - [How to track your brand's visibility in AI search [2026]](https://blog.hubspot.com/marketing/brand-visibility-ai-search)
-- [Claude AI for marketing: How teams use it with HubSpot](https://blog.hubspot.com/marketing/claude-for-marketing)
-- [AI influencers: What consumer sentiment data tells brands](https://blog.hubspot.com/marketing/ai-influencers)
