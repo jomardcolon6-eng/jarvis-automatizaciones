@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-07
+# Música nueva - 2026-12-08
 
 Fuente: https://www.billboard.com/feed/
 
-- [Taylor Swift Nominated for a Golden Globe: Will the 5th Time Be the Charm?](https://www.billboard.com/music/awards/taylor-swift-nominated-toy-story-5-golden-globe-2027-1236396157/) - Mon, 07 Dec 2026 13:23:18 +0000
-- [Elton John to Headline Spotify’s Next ‘Billions Club’ Live Concert in London](https://www.billboard.com/music/music-news/elton-john-spotify-billions-club-live-concert-london-1236396053/) - Mon, 07 Dec 2026 13:00:00 +0000
-- [Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit](https://www.billboard.com/culture/lifestyle/gwyneth-paltrow-letter-madonna-teen-habit-quit-smoking-1236396967/) - Mon, 07 Dec 2026 12:54:39 +0000
-- [Kevin Godley, Founding Member of 10cc & Music Video Pioneer, Dead at 81](https://www.billboard.com/music/pop/kevin-godley-death-10cc-dies-obituary-1236396950/) - Mon, 07 Dec 2026 12:18:22 +0000
-- [Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup](https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/) - Mon, 07 Dec 2026 11:05:49 +0000
-- [The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes](https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/) - Mon, 07 Dec 2026 08:00:00 +0000
-- [Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music](https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/) - Mon, 07 Dec 2026 03:29:33 +0000
-- [Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91](https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/) - Mon, 07 Dec 2026 02:30:14 +0000
-- [Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About](https://www.billboard.com/music/country/taylor-swif-i-knew-it-i-knew-you-song-meaning-toy-story-5-1236396529/) - Mon, 07 Dec 2026 00:08:39 +0000
-- [Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton](https://www.billboard.com/music/music-news/miley-cyrus-dolly-parton-final-phone-call-cnn-award-speech-1236396478/) - Sun, 06 Dec 2026 22:44:21 +0000
+- [EDM Musical ‘The Heart’ Is Coming to Broadway, With a New Song: ‘Inspired by Oklou, Fred Again.., Avicii, Charlotte de Witte & So Many Others’](https://www.billboard.com/music/music-news/the-heart-edm-musical-moving-broadway-eisendrath-interview-1236398262/) - Tue, 08 Dec 2026 13:30:00 +0000
+- [Mike Love’s Cause of Death Revealed](https://www.billboard.com/music/pop/mike-love-beach-boys-cause-of-death-1236398536/) - Tue, 08 Dec 2026 12:47:55 +0000
+- [Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’](https://www.billboard.com/pro/jackie-hyde-mbe-sony-group-departure/) - Tue, 08 Dec 2026 12:18:50 +0000
+- [Jennifer Lopez Joins The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup](https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/) - Tue, 08 Dec 2026 09:58:29 +0000
+- [Finn Wolfhard Announces Debut Australian Tour for 2027](https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/) - Tue, 08 Dec 2026 08:02:49 +0000
+- [Mariah Carey Set to Sing National Anthem at 2027 Super Bowl](https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/) - Tue, 08 Dec 2026 04:02:19 +0000
+- [Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s](https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/) - Tue, 08 Dec 2026 04:00:39 +0000
+- [New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor](https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/) - Tue, 08 Dec 2026 02:48:56 +0000
+- [Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart](https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/) - Tue, 08 Dec 2026 02:02:00 +0000
+- [Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million](https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/) - Tue, 08 Dec 2026 01:39:09 +0000
