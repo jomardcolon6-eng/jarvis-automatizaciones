@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-07 14:40 UTC (9:30 AM AST)
+Actualizado: 2026-12-08 14:38 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [The New York Times is acquiring Letterboxd for $330M](https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/)
-  - Publicado: Mon, 07 Dec 2026 14:35:25 +0000
-- [DoorDash data breach leaks over 273M users’ addresses](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)
-  - Publicado: Mon, 07 Dec 2026 14:33:53 +0000
-- [LG’s battery business resumes partial production after cyberattack](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/)
-  - Publicado: Mon, 07 Dec 2026 14:18:44 +0000
-- [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
-  - Publicado: Mon, 07 Dec 2026 14:09:15 +0000
-- [Cohere updates its open-source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
-  - Publicado: Mon, 07 Dec 2026 14:00:00 +0000
-- [QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety](https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/)
-  - Publicado: Mon, 07 Dec 2026 13:00:00 +0000
-- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
-  - Publicado: Sun, 06 Dec 2026 21:42:49 +0000
-- [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
-  - Publicado: Sun, 06 Dec 2026 21:03:40 +0000
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
-  - Publicado: Sun, 06 Dec 2026 20:29:22 +0000
-- [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
-  - Publicado: Sun, 06 Dec 2026 17:05:00 +0000
-- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
-  - Publicado: Sun, 06 Dec 2026 16:32:36 +0000
-- [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
-  - Publicado: Sun, 06 Dec 2026 16:00:00 +0000
-- [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
-  - Publicado: Sat, 05 Dec 2026 20:22:40 +0000
-- [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
-  - Publicado: Sat, 05 Dec 2026 18:51:03 +0000
-- [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
-  - Publicado: Sat, 05 Dec 2026 17:00:00 +0000
+- [Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
+  - Publicado: Tue, 08 Dec 2026 14:00:00 +0000
+- [The Commodore Callback is the coolest and most functional flip phone](https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/)
+  - Publicado: Tue, 08 Dec 2026 13:00:00 +0000
+- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)
+  - Publicado: Tue, 08 Dec 2026 11:00:00 +0000
+- [Move over lithium-ion. Thermal batteries are heating up.](https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/)
+  - Publicado: Tue, 08 Dec 2026 11:00:00 +0000
+- [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
+  - Publicado: Mon, 07 Dec 2026 23:21:34 +0000
+- [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+  - Publicado: Mon, 07 Dec 2026 21:52:18 +0000
+- [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+  - Publicado: Mon, 07 Dec 2026 21:23:35 +0000
+- [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+  - Publicado: Mon, 07 Dec 2026 20:00:00 +0000
+- [Meet the quantum diamond microscope — it could soon peer inside your brain](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
+  - Publicado: Mon, 07 Dec 2026 19:56:22 +0000
+- [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
+  - Publicado: Mon, 07 Dec 2026 18:39:09 +0000
+- [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+  - Publicado: Mon, 07 Dec 2026 18:37:57 +0000
+- [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+  - Publicado: Mon, 07 Dec 2026 17:00:03 +0000
+- [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
+  - Publicado: Mon, 07 Dec 2026 17:00:00 +0000
+- [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
+  - Publicado: Mon, 07 Dec 2026 16:46:51 +0000
+- [OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+  - Publicado: Mon, 07 Dec 2026 15:47:33 +0000
