@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-07 13:28 AST
+# Tendencias en Puerto Rico - 2026-12-08 13:29 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [jenniffer gonzález](https://trends.google.com/trending/rss?geo=PR)
-- [cable submarino](https://trends.google.com/trending/rss?geo=PR)
-- [familia](https://trends.google.com/trending/rss?geo=PR)
-- [cuba](https://trends.google.com/trending/rss?geo=PR)
-- [tornado](https://trends.google.com/trending/rss?geo=PR)
-- [marlyne barrett chicago med](https://trends.google.com/trending/rss?geo=PR)
-- [manny manuel](https://trends.google.com/trending/rss?geo=PR)
-- [lakers vs thunder](https://trends.google.com/trending/rss?geo=PR)
-- [lakers - thunder](https://trends.google.com/trending/rss?geo=PR)
-- [wizards vs knicks](https://trends.google.com/trending/rss?geo=PR)
+- [frank miller](https://trends.google.com/trending/rss?geo=PR)
+- [rosachely rivera santana](https://trends.google.com/trending/rss?geo=PR)
+- [impuesto](https://trends.google.com/trending/rss?geo=PR)
+- [terremoto](https://trends.google.com/trending/rss?geo=PR)
+- [nfl scores](https://trends.google.com/trending/rss?geo=PR)
+- [cowboys vs seahawks](https://trends.google.com/trending/rss?geo=PR)
+- [warriors vs pelicans](https://trends.google.com/trending/rss?geo=PR)
+- [warriors - pelicans](https://trends.google.com/trending/rss?geo=PR)
+- [heat - pacers](https://trends.google.com/trending/rss?geo=PR)
+- [cáncer](https://trends.google.com/trending/rss?geo=PR)
