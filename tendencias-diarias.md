@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-07
+# Tendencias diarias - 2026-12-08
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-07 (UTC)
+Actualizado: 2026-12-08 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-07 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>ayesha curry</title>
+			<title>nvidia 5 year share forecast</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk</ht:picture>
-			<ht:picture_source>Sports Illustrated</ht:picture_source>
+			<pubDate>Tue, 8 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:picture>
+			<ht:picture_source>Yahoo Finance</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Stephen Curry&apos;s Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film</ht:news_item_title>
+				<ht:news_item_title>Prediction: Nvidia Will Be a $5 Trillion Company Again. Here&apos;s When I Think It&apos;ll Happen.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-5-trillion-company-233502365.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Stephen Curry&apos;s Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film</ht:news_item_title>
+				<ht:news_item_title>Nvidia Faces New Valuation Targets as AI Spending Accelerates</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvOAqivoAWt_71KGbBAEgnJe4HzGtIjMl6EwrI4ilo46YLOq4Jg2dzSLAw50Q</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
+				<ht:news_item_url>https://cwibc.co.id/en/nvidia-ai-growth-valuation-outlook</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuuVNv3P4RmBFkflnbKYCr1ELS1n_OlvzNEmEC2GDka1g5syhnUu0J-8duIgY</ht:news_item_picture>
+				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Stephen Curry Reveals Surprising Artists That Topped His 2026 &apos;Spotify Wrapped&apos;</ht:news_item_title>
+				<ht:news_item_title>I/O Fund&apos;s Beth Kindig Sees Nvidia Hitting $20 Trillion by 2030, Implying Roughly $830 a Share</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://bleacherreport.com/articles/25541817-stephen-curry-reveals-surprising-artists-topped-his-2026-spotify-wrapped</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfNn1PW4eXghgdbH-bw8HOMiH_2B43gRih2SrCB9k3N8-HKQy2CY-7NsQy_Qk</ht:news_item_picture>
-				<ht:news_item_source>Bleacher Report</ht:news_item_source>
+				<ht:news_item_url>https://finance.biggo.com/news/f6361cb8-7273-4c0c-a473-b25220406fae</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4TxmEs7vsWDrwAIz4__SGngHA41HXMl0gAWsncbJALosLRmmfIr8NwVksKks</ht:news_item_picture>
+				<ht:news_item_source>BigGo Finance</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>from</title>
+			<title>magnolia cove north carolina</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg</ht:picture>
+			<ht:picture_source>Fox News</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>North Carolina HOA nightmare ‘could happen to anybody’ as homeowners hammered with $2,500 fees, family warns</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.foxnews.com/us/north-carolina-hoa-nightmare-could-happen-anybody-homeowners-hammered-2500-fees-family-warns</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg</ht:news_item_picture>
+				<ht:news_item_source>Fox News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>HOA hikes fees to $2,500 a month as homeowners fear losing their houses</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://nypost.com/2026/12/07/us-news/north-carolina-hoa-jacks-up-fees-to-2500-a-month-as-fed-up-homeowners-fear-losing-their-houses/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJkxeuNYe0BSRurN9HfloWHxH2QNa_7U7xYxDmoyAgRWGykFKVl3juNS6nYDw</ht:news_item_picture>
+				<ht:news_item_source>New York Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Property owners in North Carolina fear losing their homes after HOA fees increased to $2,500 per month</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.the-independent.com/news/world/americas/north-carolina-magnolia-cove-hoa-costs-b3098178.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs5NFn_eMozeh2arcut_ur941IWX1YNUiyeVbmHDqem_RdYHZ4YjpgzU4AKAM</ht:news_item_picture>
+				<ht:news_item_source>The Independent</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>anne hathaway</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Cg0bEFsAOdSr7KsAJaWt586GvPPCkE481dn7K6mZDxkoSIJHq_ebptTWuHU</ht:picture>
+			<ht:picture_source>Collider</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Anne Hathaway’s Apple TV Remake Is Officially One of the Biggest Movies in the World</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://collider.com/anne-hathaway-get-smart-apple-tv-hit-streaming-december-2026/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Cg0bEFsAOdSr7KsAJaWt586GvPPCkE481dn7K6mZDxkoSIJHq_ebptTWuHU</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>The Top 10 Movies This Month, According to Streaming Data</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://lifehacker.com/entertainment/top-movies-right-now-november-2026</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZnjQF5pdT2M3-qfxX_mhvbUMuauJWtq06nd41WNmtZ4HK091IiYF1R63nco</ht:news_item_picture>
+				<ht:news_item_source>Lifehacker</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Anne Hathaway’s 99-Minute Sci-Fi Smash Hit Refuses To Fall on Streaming With Over Half a Billion Views</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://movieweb.com/the-end-of-oak-street-anne-hathaway-ratings/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuYL120qmUKpTbKiYbYe4EHVSKrP74cndFoU02lIIIjlogWjHpXPkJ0uV9_l4</ht:news_item_picture>
+				<ht:news_item_source>MovieWeb</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>mirth island release date 2027</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkTUQn0_DFCK5F9ylljwONrvXa89EflRwPyueOtx1Q-qjC4iXlqrEugTMyJOY</ht:picture>
+			<ht:picture_source>Polygon.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Animal Crossing Alternative Officially Releases in January 2027</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.polygon.com/animal-crossing-mirth-island-january-2027/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkTUQn0_DFCK5F9ylljwONrvXa89EflRwPyueOtx1Q-qjC4iXlqrEugTMyJOY</ht:news_item_picture>
+				<ht:news_item_source>Polygon.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Animal Crossing Meets Crypt Of The Necrodancer In Steam Game You Can Try For Free</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://opencritic.com/news/40954/animal-crossing-meets-crypt-of-the-necrodancer-in-steam-game-you-can-try-for-free</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKTK9cZguRR4ys1CadDfgfuJe4q5WbBRL4po31ZURnBzlDwpxaUkKUkACq1Ag</ht:news_item_picture>
+				<ht:news_item_source>OpenCritic</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Cozy rhythm game Mirth Island launches in early 2027</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://nichegamer.com/cozy-rhythm-game-mirth-island-launches-in-early-2027/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB9tw1jzMR1YsenlG-17rGrK2XangII1Hg1l0mkaMRnzEkgm6JPKxI5QtH2tI</ht:news_item_picture>
+				<ht:news_item_source>Niche Gamer</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>g20 summit</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg</ht:picture>
-			<ht:picture_source>Axios</ht:picture_source>
+			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNupzkAdsJfOBZpIHsfw33Yx9Z4lnsz5FEgWO218rvjffjrVKsjMhktV1021k</ht:picture>
+			<ht:picture_source>The Telegraph</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Nvidia to face more pressure from lawmakers, investors</ht:news_item_title>
+				<ht:news_item_title>Zelensky: Trump is not my friend</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.axios.com/2026/12/07/nvidia-huang-accounting-congress</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg</ht:news_item_picture>
-				<ht:news_item_source>Axios</ht:news_item_source>
+				<ht:news_item_url>https://www.telegraph.co.uk/world-news/2026/12/07/zelensky-trump-is-not-my-friend/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNupzkAdsJfOBZpIHsfw33Yx9Z4lnsz5FEgWO218rvjffjrVKsjMhktV1021k</ht:news_item_picture>
+				<ht:news_item_source>The Telegraph</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete</ht:news_item_title>
+				<ht:news_item_title>Zelenskyy on US threats to halt aid: Pressuring us does not work</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZEsIlyUtvLQF2qW0C_bxJIcNAcxMnjNQ_KM2ThV-8-Eq6B-IykVBKuhKLT0k</ht:news_item_picture>
-				<ht:news_item_source>WSJ</ht:news_item_source>
+				<ht:news_item_url>https://www.pravda.com.ua/eng/news/2026/12/08/8066665/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRgP1vQshNi_WBmDjlP8pIEySaiBfULrHE2mqxPkK1A3F8MSQB-8AkfaRwpfY</ht:news_item_picture>
+				<ht:news_item_source>Українська правда</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nvidia CFO says export curbs, leadership turmoil have not dented growth plans</ht:news_item_title>
+				<ht:news_item_title>Ukraine’s President Zelenskyy urges US to support Ukraine and ‘not be afraid’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2uIEAKzDzGHiyDR2EscC6AgmCWOeZB0QdaJjtcEBabKVy5_caSgdeJVtSgy4</ht:news_item_picture>
-				<ht:news_item_source>Reuters</ht:news_item_source>
+				<ht:news_item_url>https://www.chathamhouse.org/2026/12/ukraines-president-zelenskyy-urges-us-support-ukraine-and-not-be-afraid</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUzVjxKKJAzSpSBx80Pm6fBzy-srDuAr8qmUP3ZZVXVrDrNDbEOo5cr5rkvf0</ht:news_item_picture>
+				<ht:news_item_source>Chatham House</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>wall street federal reserve data critique</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
+			<title>nancy walton laurie</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
+			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3WDNDuXGFKjbYHEbXfTWBzjvkJux-5on9dF3FzrFmhqfaXqBJVMi7uizaRs</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>The Fed is set to raise rates this week. Its next move is less clear.</ht:news_item_title>
+				<ht:news_item_title>Sources: Nancy Walton Laurie group favorite to win bid for NBA&apos;s Las Vegas team</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3WDNDuXGFKjbYHEbXfTWBzjvkJux-5on9dF3FzrFmhqfaXqBJVMi7uizaRs</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net</ht:news_item_title>
+				<ht:news_item_title>Rival bidders join forces for Las Vegas NBA expansion team bid: reports</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThPVFumZhVRc2kDN3CYssBoiQAGvv4S6kmGWyr0d1HE_jDCf6xEsMuP3z6Gg0</ht:news_item_picture>
-				<ht:news_item_source>Bloomberg</ht:news_item_source>
+				<ht:news_item_url>https://news3lv.com/news/local/rival-bidders-join-forces-for-las-vegas-nba-expansion-team-bid-reports</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0tteV5INbgZ1TMA_k2D34KjlD4sNaXLX9s4zuJ-Ikf-3BiCtY5HNcRmw9exM</ht:news_item_picture>
+				<ht:news_item_source>KSNV</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jobs report may resurface Fed debate over health of US labor market but won&apos;t stop rate hike</ht:news_item_title>
+				<ht:news_item_title>Nikola Jokic Predicted to Leave Denver After Nuggets Owner’s Family Member Closes In on New NBA Team</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaK3Pp8cJXr41Ab1h5IeF49I0LsMJPcWW_6cXo32_q5pHzwJXjMJPPjaLMe7Y</ht:news_item_picture>
-				<ht:news_item_source>Reuters</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>lly stock</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Everyone Is Watching Eli Lilly’s Weight-Loss Drugs. Few Are Watching Its Dividend</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0FrxdWEIk4x_YGTJqE0lqi_vfTWWOWu7haPkYxMu5CD5iNfhM3_gs28v4Wf8</ht:news_item_picture>
-				<ht:news_item_source>24/7 Wall St.</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Eli Lilly stock initiated at Outperform by William Blair on obesity, Alzheimer’s outlook</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ca.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-4998717</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSQnXQJyaCuRW24vH6KSI8zzBOcz1IF-J7WGC91mHN68kaOz6H7nBS0pYS57A</ht:news_item_picture>
-				<ht:news_item_source>Investing.com Canada</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/nba/articles/nikola-jokic-predicted-leave-denver-183900333.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn8pHOHvaWKXATogp-s5FavssMsS2xR95Z1tBpfukIFwTZqOZsSZ0ftVXW-2k</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>josephine movie</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4</ht:picture>
-			<ht:picture_source>SFGATE</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>&apos;Josephine&apos; is a San Francisco-set &apos;masterpiece&apos; that&apos;s making film critics swoon</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sfgate.com/sf-culture/article/josephine-review-22563369.php</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4</ht:news_item_picture>
-				<ht:news_item_source>SFGATE</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Channing Tatum and Gemma Chan Had Never Made a Movie Like ‘Josephine.’ They Had to Fight For It</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hollywoodreporter.com/movies/movie-features/channing-tatum-gemma-chan-josephine-feature-1236767910/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ3Jm-4guUGv-OgKCWOylfsT3lGKETzxD_CGucRRu36G0C9VFNgrVTuDrkTno</ht:news_item_picture>
-				<ht:news_item_source>The Hollywood Reporter</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Gemma Chan reveals why her harrowing film &apos;Josephine&apos; struck a nerve</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.usatoday.com/story/entertainment/movies/2026/12/04/gemma-chan-interview-josephine-sexual-assault/93017593007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BmLFluO1YqUaCf5R1MQlLw_x744LnKDrQrZ2wHdJvabpxXxlP29yWRZlpd4</ht:news_item_picture>
-				<ht:news_item_source>USA Today</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>kennedy center honors 2026</title>
+			<title>population decline</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
+			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZOj_Uyr1urzuLfj-Hsh3-KokOe3i02GHD6fr1hbCgLsykkBEQ8WmcZm7Xz_o</ht:picture>
+			<ht:picture_source>NPR</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Trump Posts Renderings of a Transformed Kennedy Center to Truth Social</ht:news_item_title>
+				<ht:news_item_title>Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
+				<ht:news_item_url>https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZOj_Uyr1urzuLfj-Hsh3-KokOe3i02GHD6fr1hbCgLsykkBEQ8WmcZm7Xz_o</ht:news_item_picture>
+				<ht:news_item_source>NPR</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>2026 Kennedy Center Honors to Take Place at Different Venue</ht:news_item_title>
+				<ht:news_item_title>Macroeconomic implications of immigration flows, 2025–2028: December 2026 update</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.today.com/video/2026-kennedy-center-honors-to-take-place-at-different-venue-274764357573</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6aXJ-rt-SKHcWBvRPhUFEuL6hrZ0_Eh68pH0GEZ4Y82qq1EEykTIXph22h24</ht:news_item_picture>
-				<ht:news_item_source>TODAY.com</ht:news_item_source>
+				<ht:news_item_url>https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk0lUBqNtZ1wfkD1c1gSELZuW8bm540VJgK4Ls9KIdLSlLAGgZ69F3x-k2Au8</ht:news_item_picture>
+				<ht:news_item_source>Brookings</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Trump shares rendering of transformed, neoclassical Kennedy Center</ht:news_item_title>
+				<ht:news_item_title>Shrinking US population projection linked to Trump policies sparks alarm</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI5ZNFyGIjQ84GBk1HdyG1KgWsihHtTSUXDbrhekxpUwPvSeWBdHVea3LbwI8</ht:news_item_picture>
-				<ht:news_item_source>The Washington Post</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>alexandria ocasio-cortez</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Schumer&apos;s audacious last act</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfU-yp8m6XmKdMd0OaQw58CyfsNbwwKzDsnJ372PsZe4t2qGuQQcc2zgL06E</ht:news_item_picture>
-				<ht:news_item_source>Axios</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Chuck Schumer to retire</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.politico.com/news/2026/12/06/schumer-to-retire-01195030</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb03DqMRsoHXrLketRC8L_pIPNFXvz7KCiHmT1_Z9j6ROEwE3-mo-Yx5a2-1Q</ht:news_item_picture>
-				<ht:news_item_source>Politico</ht:news_item_source>
+				<ht:news_item_url>https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf2826F3fPZ6f6tkAhMX8_ccrKyeZEWXt4fkuAR1l2ObPl7w4Gc-8WPSiBIUc</ht:news_item_picture>
+				<ht:news_item_source>The Hill</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>wordle dec 7</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Today’s Wordle Hints for December 8, 2026</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Wordle Puzzle SMOKY Challenges Players on December 8</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtOiGBOTQiwEb93q60noFU8aTB1RLUPtBE9t0dOETcgfDs7oloBhZhP33j2BM</ht:news_item_picture>
-				<ht:news_item_source>Limapagi</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROh6VwHVMCGgMeuZmdVI3qHN6COTca6AocJqEKCUzCHb_dId7DY5wELNIgm1Q</ht:news_item_picture>
-				<ht:news_item_source>Forbes</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>spcx stock</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>SpaceX&apos;s 180-Day IPO Lockup Ends Dec. 8. Here&apos;s the Price at Which I Think the Stock Is a Buy.</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Is It Too Late for SpaceX Stock to Make You a Millionaire?</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFhlhsUDwVXlsP3HDWE3qiCdbjEXT_-mR6RIDD8s7FF90viDqGzb3j6221uGI</ht:news_item_picture>
-				<ht:news_item_source>The Motley Fool</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2Z4xmER-thyiZBdRsJ_PrUQ5lm3bJGxRgab2ZFDKjEIVMgpaOe4YVTqU3ag</ht:news_item_picture>
-				<ht:news_item_source>Moomoo</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>julian sayin ohio state future</title>
+			<title>uber stock</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 7 Dec 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lzLL7M0NlLbvsXDwY-kkiSuFT-2-O0UKfe1kRkpC0gika89QuSsi5qGDrFU</ht:picture>
-			<ht:picture_source>Cleveland.com</ht:picture_source>
+			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KSYHUjGkDcJ8RMxGyjR4pUeSgGbOgkvm2KXhfJGTt_40p3rL5Jv3Ne-AfY0</ht:picture>
+			<ht:picture_source>Simply Wall St</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Julian Sayin’s future at Ohio State is less certain than you thought</ht:news_item_title>
+				<ht:news_item_title>Uber Technologies (UBER) Retail Push Puts Valuation Back In Focus</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cleveland.com/buckeye-talk-podcast/2026/12/julian-sayins-future-at-ohio-state-is-less-certain-than-you-thought.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lzLL7M0NlLbvsXDwY-kkiSuFT-2-O0UKfe1kRkpC0gika89QuSsi5qGDrFU</ht:news_item_picture>
-				<ht:news_item_source>Cleveland.com</ht:news_item_source>
+				<ht:news_item_url>https://simplywall.st/stocks/us/transportation/nyse-uber/uber-technologies/news/uber-technologies-uber-retail-push-puts-valuation-back-in-fo</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KSYHUjGkDcJ8RMxGyjR4pUeSgGbOgkvm2KXhfJGTt_40p3rL5Jv3Ne-AfY0</ht:news_item_picture>
+				<ht:news_item_source>Simply Wall St</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Ryan Day says Ohio State football QB Julian Sayin nearing decision on future</ht:news_item_title>
+				<ht:news_item_title>Uber stock weekly forecast: Sellers keep pressure as shares test key support zone</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.dispatch.com/story/sports/college/football/2026/12/02/julian-sayin-ohio-state-football-nfl-draft-decision/93052767007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSprT2h6wL3Z0egUPx0lYNy0qr7jvr4GLrPIdjO5XPYduHK1OXK_aAMh6c5bLM</ht:news_item_picture>
-				<ht:news_item_source>The Columbus Dispatch</ht:news_item_source>
+				<ht:news_item_url>https://tradersunion.com/news/stocks/show/4594860-uber-slides-3-11percent-this-week/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJQmAV4235BC29wE0OUg-oz0z703rQ7F4bwirYoxGObtgGTeFPhmZn0SJ9FIQ</ht:news_item_picture>
+				<ht:news_item_source>Traders Union</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>OSU Legend Sends Luke Fahey Message to Ryan Day As HC Awaits Julian Sayin&apos;s Decision</ht:news_item_title>
+				<ht:news_item_title>Uber (UBER) Down 5% Since Last Earnings Report: Can It Rebound?</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsbreak.com/essentially-sports-363861119/5045839801280-osu-legend-sends-luke-fahey-message-to-ryan-day-as-hc-awaits-julian-sayin-s-decision</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ZWdIJ-VOQVNkKKD1ve3k4j8K31-hYzEh_EHEapbedcmH7TuZov9jBONa6FU</ht:news_item_picture>
-				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+				<ht:news_item_url>https://www.nasdaq.com/articles/uber-uber-down-5-last-earnings-report-can-it-rebound</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ</ht:news_item_picture>
+				<ht:news_item_source>Nasdaq</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>calabasas</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBE8r9mUGweu1SI0zPXLag8lhZZlStdTjPF7vyRtrBPGo7oAeSBkotmXAWO78</ht:picture>
+			<ht:picture_source>KTLA</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Mountain lion seen lurking near child walking to school in Calabasas</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ktla.com/news/local-news/mountain-lion-seen-lurking-near-child-walking-to-school-in-calabasas/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBE8r9mUGweu1SI0zPXLag8lhZZlStdTjPF7vyRtrBPGo7oAeSBkotmXAWO78</ht:news_item_picture>
+				<ht:news_item_source>KTLA</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Terrifying moment young schoolgirl strolls past massive mountain lion lurking in bushes on affluent California street</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://nypost.com/2026/12/07/us-news/terrifying-moment-young-schoolgirl-strolls-past-massive-mountain-lion-lurking-in-bushes-on-affluent-california-street/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR3_TPO-2pMypT5VjPI0AomQC4SixgpLvDJBRvgHB4CGNSjmpsMC5IZfV-dC4</ht:news_item_picture>
+				<ht:news_item_source>New York Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Mountain lion spotted near child walking to school</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wsoctv.com/news/mountain-lion-spotted-near-child-walking-school/8692c15d-2469-4727-8f76-25e9f2eeefee/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFy6wsGCaN50NYQwFFEFbI8ZzacbDKTGYxtk3xc9CicrNlHgmVCwWSBDPc9J0</ht:news_item_picture>
+				<ht:news_item_source>WSOC TV</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>2026 cfp game predictions</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHzbcyNQ8lpxdgUg-TbexACmjLs3bfU6KHlSwLw68ax4FDMezEWNQcBbWF5sI</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>2026 CFP, bowl game picks: We predicted the score of every game</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHzbcyNQ8lpxdgUg-TbexACmjLs3bfU6KHlSwLw68ax4FDMezEWNQcBbWF5sI</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ranking every college football bowl game from worst to best</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/college-football/article/ranking-every-college-football-bowl-game-from-worst-to-best-013247376.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyiVhet-e-B06XHXJ4ZaGqcqpYyopOxuob7hDqQLJ9Uq3CNp4jXk6UP-AU_7g</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh4-At6_aRb2yN4PRv9yfkzNqtc2UUz0uig4HT0DLC2Ynsq46HP_uSRXN6WGs</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
