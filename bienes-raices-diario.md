@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-07 16:25 UTC (11:15 AM AST)
+Actualizado: 2026-12-08 16:25 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [2027 Housing Market Predictions (Mortgage Rates, Prices, Rents)](https://www.biggerpockets.com/blog/on-the-market-484)
+  - Publicado: Tue, 08 Dec 2026 12:00:53 +0000
+- [BiggerPockets brings off-market deals on investment properties to more than 3 million investors with Pocket Listings](https://www.biggerpockets.com/blog/pocket-listings-launch)
+  - Publicado: Mon, 07 Dec 2026 13:08:00 +0000
 - [I Manage My Rentals from Costa Rica and Only Work 20 Hours a Week!](https://www.biggerpockets.com/blog/rookie-806)
   - Publicado: Mon, 07 Dec 2026 12:00:59 +0000
 - [How I BRRRRed My Way Out of $200K Debt and Into $2.1M in Real Estate](https://www.biggerpockets.com/blog/real-estate-1366)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 30 Nov 2026 12:00:28 +0000
 - [She Quit Her Job (and Started a Family) with Just 5 Small Multifamily Rentals](https://www.biggerpockets.com/blog/real-estate-1363)
   - Publicado: Mon, 30 Nov 2026 12:00:13 +0000
-- [Buffett’s Berkshire Hathaway Bets $600M on Housing](https://www.biggerpockets.com/blog/real-estate-1362)
-  - Publicado: Fri, 27 Nov 2026 12:00:51 +0000
-- [How to Buy 4 Rental Properties by 40 Years Old](https://www.biggerpockets.com/blog/rookie-802)
-  - Publicado: Fri, 27 Nov 2026 12:00:00 +0000
