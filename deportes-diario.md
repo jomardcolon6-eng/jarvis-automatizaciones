@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-07
+# Deportes diario - 2026-12-08
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'](https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training) - 2026-12-07T11:34:18Z
-- [QB Tommy DeVito stepped up when the Patriots needed him most: Can it continue?](https://www.espn.com/nfl/story/_/id/50711260/patriots-bills-tommy-devito-qb-week-13-win-stats) - 2026-12-07T11:13:54Z
-- [2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks](https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks) - 2026-12-07T11:04:30Z
-- [2027 NFL draft order projections for Round 1, chances for top pick after Week 13](https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks) - 2026-12-07T11:00:13Z
-- [What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?](https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good) - 2026-12-07T11:00:11Z
-- [How Cowboys' CeeDee Lamb 'upped the ante' to stay healthy](https://www.espn.com/nfl/story/_/id/50702167/dallas-cowboys-ceedee-lamb-acupuncture-staying-healthy) - 2026-12-07T11:00:03Z
-- [Arsenal's Declan Rice: This Premier League season 'hardest it's been'](https://www.espn.com/soccer/story/_/id/50712363/arsenal-declan-rice-premier-league-season-hardest) - 2026-12-07T10:47:01Z
-- [Welcome to Manchester: The Premier League's capital of chaos](https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league) - 2026-12-07T10:36:41Z
-- [Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report](https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league) - 2026-12-07T10:09:10Z
-- [Manchester City charges: Features, explainers, what's next after guilty verdict](https://www.espn.com/soccer/story/_/id/50117156/manchester-city-guilty-verdict-premier-league-financial-charges-features-explainers) - 2026-12-07T09:44:36Z
-- [Edmonton brings 4-game win streak into matchup against Minnesota](http://www.espn.com/nhl/preview?gameId=401892889) - 2026-12-07T09:11:41Z
-- [Ducks take road losing streak into matchup with the Senators](http://www.espn.com/nhl/preview?gameId=401892882) - 2026-12-07T09:11:39Z
-- [Canadiens and Golden Knights meet for non-conference matchup](http://www.espn.com/nhl/preview?gameId=401892881) - 2026-12-07T09:11:38Z
-- [Jets host the Flyers on losing streak](http://www.espn.com/nhl/preview?gameId=401892887) - 2026-12-07T09:11:37Z
-- [Predators visit the Flames after Josi's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892888) - 2026-12-07T09:11:36Z
+- [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys) - 2026-12-08T11:48:00Z
+- [Man United's attack is better than Arsenal's - Paul Merson](https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson) - 2026-12-08T11:38:19Z
+- [NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors](https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch) - 2026-12-08T11:27:00Z
+- [Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta](https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league) - 2026-12-08T11:08:27Z
+- [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production) - 2026-12-08T11:00:13Z
+- [How QB Richardson can parlay his (final?) shot with Colts](https://www.espn.com/nfl/story/_/id/50679623/colts-anthony-richardson-last-stand) - 2026-12-08T11:00:03Z
+- [Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick](https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14) - 2026-12-08T11:00:01Z
+- [Blues host the Avalanche after overtime victory](http://www.espn.com/nhl/preview?gameId=401892886) - 2026-12-08T09:11:36Z
+- [Hurricanes in action against the Rangers following overtime victory](http://www.espn.com/nhl/preview?gameId=401892885) - 2026-12-08T09:11:35Z
+- [New Jersey takes on Detroit following Hischier's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892891) - 2026-12-08T09:11:33Z
+- [Dallas takes on Toronto following Rantanen's 2-goal showing](http://www.espn.com/nhl/preview?gameId=401892892) - 2026-12-08T09:11:32Z
+- [Tottenham's James Maddison confident he can return to playing three matches a week](https://www.espn.com/soccer/story/_/id/50720583/tottenham-james-maddison-premier-league) - 2026-12-08T08:34:18Z
+- [Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?](https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal) - 2026-12-08T08:28:43Z
+- [Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'](https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one) - 2026-12-08T07:53:04Z
+- [Most consecutive games played in MLB, NFL, NBA, NHL](https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl) - 2026-12-08T06:58:05Z
