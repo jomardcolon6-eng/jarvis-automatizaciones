@@ -1,7 +1,9 @@
-# Empleos remotos - 2026-12-08 10:09 AST
+# Empleos remotos - 2026-12-09 10:46 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
+- [Cato Networks: NOC Engineer](https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [G-P: Software Engineer II](https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Lightbox Animation: Render Wrangler](https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Elvoro: AI Creative Engineer (Social Media)](https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [Careerflow.ai: Code Reviewer - C++/C# (LATAM)](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
@@ -15,5 +17,3 @@ Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 - [WeVote: Newsletter Team Co-Lead](https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [WeVote: Financial Controller 1](https://weworkremotely.com/remote-jobs/wevote-financial-controller-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [RHONDOS Inc: Director, Solutions Engineering](https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)](https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [V4C.ai: Databricks QA Engineer](https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
