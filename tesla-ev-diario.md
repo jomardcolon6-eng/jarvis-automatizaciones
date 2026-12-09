@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-08 15:12 UTC (10:15 AM AST)
+Actualizado: 2026-12-09 15:47 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/)
+  - Publicado: Wed, 09 Dec 2026 15:35:20 +0000
+- [Hyundai gives the Santa Fe a sharp new look and high-tech interior [Images]](https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/)
+  - Publicado: Wed, 09 Dec 2026 15:15:52 +0000
+- [Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range](https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/)
+  - Publicado: Wed, 09 Dec 2026 14:31:25 +0000
+- [The country where a third of all motorcycles sold are electric](https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/)
+  - Publicado: Wed, 09 Dec 2026 14:29:00 +0000
+- [Woolworths goes green with 41 new electric delivery vans](https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/)
+  - Publicado: Wed, 09 Dec 2026 12:38:05 +0000
+- [E-bikes make great holiday gifts for teens, but here’s what parents should know first](https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/)
+  - Publicado: Wed, 09 Dec 2026 12:27:33 +0000
+- [Tesla’s 4680 battery chief exits as cells hold back vehicle production](https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/)
+  - Publicado: Wed, 09 Dec 2026 00:34:13 +0000
+- [Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y](https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/)
+  - Publicado: Tue, 08 Dec 2026 22:20:22 +0000
+- [Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y](https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/)
+  - Publicado: Tue, 08 Dec 2026 21:07:06 +0000
+- [IONNA brings discounted charging and Plug & Charge to Stellantis EVs](https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/)
+  - Publicado: Tue, 08 Dec 2026 20:14:14 +0000
+- [EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more](https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/)
+  - Publicado: Tue, 08 Dec 2026 19:00:00 +0000
+- [The Lexus TZ is on sale for under $65,000, but the long-range version costs more](https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/)
+  - Publicado: Tue, 08 Dec 2026 17:58:56 +0000
+- [StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected](https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/)
+  - Publicado: Tue, 08 Dec 2026 16:54:29 +0000
+- [Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X](https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/)
+  - Publicado: Tue, 08 Dec 2026 15:44:28 +0000
 - [Ferrari CEO says Luce’s launch colors led to the design backlash](https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/)
   - Publicado: Tue, 08 Dec 2026 14:48:00 +0000
-- [Tesla flirts with Airstream on an electric RV, but don’t hold your breath](https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/)
-  - Publicado: Tue, 08 Dec 2026 13:56:00 +0000
-- [Nice: Santa set to deliver gifts in a custom electric semi truck](https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/)
-  - Publicado: Tue, 08 Dec 2026 12:16:39 +0000
-- [US solar just hit 300 GW. It could double in five years.](https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/)
-  - Publicado: Tue, 08 Dec 2026 05:01:00 +0000
-- [Britain backs 12 big batteries and a pumped hydro comeback](https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/)
-  - Publicado: Mon, 07 Dec 2026 23:35:49 +0000
-- [BMW is ditching the iX for something much better](https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/)
-  - Publicado: Mon, 07 Dec 2026 22:08:10 +0000
-- [House votes this week on 15-year ban on Chinese cars, even US-built ones](https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/)
-  - Publicado: Mon, 07 Dec 2026 20:34:45 +0000
-- [BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]](https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/)
-  - Publicado: Mon, 07 Dec 2026 19:58:32 +0000
-- [Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more](https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/)
-  - Publicado: Mon, 07 Dec 2026 19:00:00 +0000
-- [These 10 EVs have had the biggest price cuts over the past year](https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/)
-  - Publicado: Mon, 07 Dec 2026 18:59:08 +0000
-- [BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one](https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/)
-  - Publicado: Mon, 07 Dec 2026 17:47:43 +0000
-- [Bad day for big oil as big EVs save Fortescue 500,000 gallons of diesel PER DAY](https://electrek.co/2026/12/07/bad-day-for-big-oil-as-big-evs-save-fortescue-500000-gallons-of-diesel-per-day/)
-  - Publicado: Mon, 07 Dec 2026 16:21:28 +0000
-- [Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons](https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/)
-  - Publicado: Mon, 07 Dec 2026 16:07:35 +0000
-- [Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it](https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/)
-  - Publicado: Mon, 07 Dec 2026 15:57:54 +0000
-- [Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse](https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/)
-  - Publicado: Mon, 07 Dec 2026 14:27:36 +0000
