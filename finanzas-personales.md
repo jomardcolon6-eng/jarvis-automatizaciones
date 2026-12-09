@@ -1,9 +1,19 @@
 # Finanzas personales
 
-Actualizado: 2026-12-08 12:34 UTC (7:30 AM AST)
+Actualizado: 2026-12-09 13:00 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [My First Flight With My Baby: What Worked (and What Didn’t)](https://www.nerdwallet.com/travel/learn/flying-baby-first-time)
+  - Publicado: Tue, 08 Dec 2026 22:46:00 +0000
+- [Should You Shift Your Bill Due Dates? Plus, More December Money Questions](https://www.nerdwallet.com/finance/news/december-money-questions)
+  - Publicado: Tue, 08 Dec 2026 22:32:18 +0000
+- [These Centurion Lounges Have Standout Amenities](https://www.nerdwallet.com/travel/learn/centurion-lounge-amenities)
+  - Publicado: Tue, 08 Dec 2026 18:09:34 +0000
+- [What Is Airbnb Luxe?](https://www.nerdwallet.com/travel/learn/airbnb-luxe)
+  - Publicado: Tue, 08 Dec 2026 18:07:30 +0000
+- [Mortgage Rates Today, Tuesday, December 8: Moving Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-tuesday-december-8-2026)
+  - Publicado: Tue, 08 Dec 2026 14:29:29 +0000
 - [Dear NerdWallet: My Credit Card Keeps Lowering My Credit Limit](https://www.nerdwallet.com/finance/news/dear-nerdwallet-card-lowering-limit)
   - Publicado: Mon, 07 Dec 2026 21:19:49 +0000
 - [Dear NerdWallet Reader Submission Rules](https://www.nerdwallet.com/finance/news/dear-nerdwallet-submission-rules)
@@ -14,13 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Mon, 07 Dec 2026 14:33:00 +0000
 - [Sneak Peek: Inside JFK’s Upcoming Lufthansa Group Lounge](https://www.nerdwallet.com/travel/news/lufthansa-group-lounge-jfk-preview)
   - Publicado: Sat, 05 Dec 2026 01:31:28 +0000
-- [Are Scholarships Taxable? It Depends on How You Use Them](https://www.nerdwallet.com/student-loans/learn/are-scholarships-taxable)
-  - Publicado: Fri, 04 Dec 2026 18:46:08 +0000
-- [Mortgage Rates Today, Friday, December 4: Slightly Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-4-2026)
-  - Publicado: Fri, 04 Dec 2026 15:03:46 +0000
-- [I Flew One of the First ‘New’ Delta One Flights. Here’s What Actually Changed](https://www.nerdwallet.com/travel/news/new-delta-one-review)
-  - Publicado: Thu, 03 Dec 2026 18:22:03 +0000
-- [Wells Fargo Savings Interest Rate: How It Compares](https://www.nerdwallet.com/banking/learn/wells-fargo-savings-account-interest-rate)
-  - Publicado: Thu, 03 Dec 2026 18:14:49 +0000
-- [5 Things to Know About ‘5 Things to Know’](https://www.nerdwallet.com/credit-cards/learn/about-our-5-things-series)
-  - Publicado: Thu, 03 Dec 2026 17:54:34 +0000
