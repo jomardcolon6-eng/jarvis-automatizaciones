@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-08 14:29 UTC (9:15 AM AST)
+Actualizado: 2026-12-09 15:04 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [5 Best Movies Like Elf](https://www.slashfilm.com/2335840/best-movies-like-elf/)
-  - Publicado: Tue, 08 Dec 2026 12:45:00 +0000
-- [38 Years Later, Die Hard's Best Christmas Line Is Still The Greatest Action Movie Quote](https://www.slashfilm.com/2330849/die-hard-best-christmas-line-greatest-action-movie-quote/)
-  - Publicado: Tue, 08 Dec 2026 09:10:00 +0000
-- [Jeff Bridges Starred In A Failed Hollywood Remake Of One Of The Best '80s Thrillers](https://www.slashfilm.com/2335194/jeff-bridges-failed-hollywood-remake-80s-thriller-the-vanishing/)
-  - Publicado: Tue, 08 Dec 2026 01:45:00 +0000
-- [The Twilight Zone Featured A Young Ron Howard Years Before Happy Days](https://www.slashfilm.com/2335538/ron-howard-the-twilight-zone-episode-before-happy-days/)
-  - Publicado: Mon, 07 Dec 2026 23:00:00 +0000
-- [Marshals Showrunner Gives An Encouraging Update On A Dutton Ranch Crossover](https://www.slashfilm.com/2338778/marshals-showrunner-dutton-ranch-crossover-update/)
-  - Publicado: Mon, 07 Dec 2026 22:27:08 +0000
-- [A James Bond Villain Actor Was Almost Cast As 007 Before Pierce Brosnan](https://www.slashfilm.com/2335711/james-bond-villain-actor-cast-007-before-pierce-brosnan-sean-bean/)
-  - Publicado: Mon, 07 Dec 2026 22:00:00 +0000
-- [A Must-Watch 2026 Documentary With 100% On Rotten Tomatoes Is Streaming For Free](https://www.slashfilm.com/2338649/naza-2026-gaza-documentary-streaming-free/)
-  - Publicado: Mon, 07 Dec 2026 21:11:26 +0000
-- [Roger Ebert Gave This Animated Western Movie A Rare Perfect Score](https://www.slashfilm.com/2329808/roger-ebert-animated-western-movie-perfect-score-rango/)
-  - Publicado: Mon, 07 Dec 2026 21:00:00 +0000
-- [Things Have Gone From Bad To Worse For Disney's Hexed At The Box Office](https://www.slashfilm.com/2338142/disney-hexed-second-weekend-box-office-drop/)
-  - Publicado: Mon, 07 Dec 2026 20:00:00 +0000
-- [Marshals Season 2 Episode 9: Kayce Dutton Finds A New Love Interest After Monica's Death](https://www.slashfilm.com/2338484/marshals-season-2-episode-9-kayce-dutton-shelby-gaines-kiss/)
-  - Publicado: Mon, 07 Dec 2026 19:54:00 +0000
-- [KFC's Dune: Part Three Meal Lets The Spice Flow With A Sweet & Savory Flavor Combo](https://www.slashfilm.com/2338388/dune-part-three-x-kfc-12th-spice-meal-review/)
-  - Publicado: Mon, 07 Dec 2026 19:45:00 +0000
-- [First Godzilla X Kong: Supernova Teaser Officially Confirms SpaceGodzilla](https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/)
-  - Publicado: Mon, 07 Dec 2026 19:06:39 +0000
-- [Supergirl's Box Office Failure Looks A Little Less Disastrous After New Budget Details](https://www.slashfilm.com/2338256/supergirl-box-office-failure-less-disastrous-budget-details/)
-  - Publicado: Mon, 07 Dec 2026 18:18:30 +0000
-- [The Simpsons Vs. The Future: The Movie Trailer Brings America's Favorite Family Into The MCU (Sort Of)](https://www.slashfilm.com/2338117/the-simpsons-vs-the-future-the-movie-trailer-mcu/)
-  - Publicado: Mon, 07 Dec 2026 17:25:41 +0000
-- [Steve Rogers' Son Had His Own Marvel Movie Long Before Avengers: Doomsday](https://www.slashfilm.com/2337976/steve-rogers-son-marvel-movie-before-avengers-doomsday/)
-  - Publicado: Mon, 07 Dec 2026 17:00:00 +0000
+- [Sonic The Hedgehog 4 Trailer: Amy (And Her Hammer) Finally Join The Series](https://www.slashfilm.com/2340651/sonic-the-hedgehog-4-trailer/)
+  - Publicado: Wed, 09 Dec 2026 14:04:58 +0000
+- [The New Slayground Trailer Is A Perfect Taste Of Jeremy Saulnier's Next Movie – Right Down To The Song Choice](https://www.slashfilm.com/2340556/slayground-trailer-cory-michael-smith-jeremy-saulnier-movie/)
+  - Publicado: Wed, 09 Dec 2026 13:45:00 +0000
+- [Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens](https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/)
+  - Publicado: Wed, 09 Dec 2026 13:39:41 +0000
+- [Official Avengers: Doomsday Clip Offers A New Look At Gambit, Beast, And More X-Men](https://www.slashfilm.com/2340585/avengers-doomsday-clip-gambit-beast-x-men/)
+  - Publicado: Wed, 09 Dec 2026 13:21:38 +0000
+- [James Gunn's DC Studios Reportedly 'Derailed' Some Of Matt Reeves' Batman Plans](https://www.slashfilm.com/2340554/james-gunn-dc-studios-derailed-matt-reeves-batman-plans/)
+  - Publicado: Wed, 09 Dec 2026 12:16:30 +0000
+- [43 Years Later, Clint Eastwood's Dirty Harry Line Is Still The Coolest Movie Quote Ever](https://www.slashfilm.com/2337659/clint-eastwood-sudden-impact-line-coolest-movie-quote/)
+  - Publicado: Wed, 09 Dec 2026 09:10:00 +0000
+- [Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn](https://www.slashfilm.com/2335945/zack-snyder-directorial-debut-horror-movie-james-gunn-dawn-of-the-dead/)
+  - Publicado: Wed, 09 Dec 2026 01:45:00 +0000
+- [Vanessa Kirby Explains How Sue Storm Has Changed From Fantastic Four: First Steps To Avengers: Doomsday](https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/)
+  - Publicado: Tue, 08 Dec 2026 22:18:55 +0000
+- [The Most Popular Movies, TV Shows And Actors Of 2026, According To IMDb](https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/)
+  - Publicado: Tue, 08 Dec 2026 22:01:06 +0000
+- [Doctor Doom's Darkest Marvel Comics Tradition Could Change The MCU Forever](https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/)
+  - Publicado: Tue, 08 Dec 2026 22:00:00 +0000
+- [5 Best Movies And TV Shows Inspired By Frank Miller, Ranked](https://www.slashfilm.com/2340225/best-movies-tv-shows-inspired-by-frank-miller-ranked/)
+  - Publicado: Tue, 08 Dec 2026 21:38:55 +0000
+- [5 Best Frank Miller Comic Book Stories Of All Time, Ranked](https://www.slashfilm.com/2340157/frank-miller-best-comic-book-stories-ranked/)
+  - Publicado: Tue, 08 Dec 2026 20:58:03 +0000
+- [Frank Miller Wrote The Greatest Daredevil Story Of All Time](https://www.slashfilm.com/2339895/frank-miller-writer-greatest-daredevil-story-born-again/)
+  - Publicado: Tue, 08 Dec 2026 19:42:49 +0000
+- [Avengers: Doomsday Puts Steve Rogers' Best Friends In An 'Identity Crisis'](https://www.slashfilm.com/2339866/avengers-doomsday-steve-rogers-best-friends-identity-crisis/)
+  - Publicado: Tue, 08 Dec 2026 19:29:56 +0000
+- [Avengers: Doomsday Cast On What It's Like To Be Directed By The Russo Brothers](https://www.slashfilm.com/2339785/avengers-doomsday-cast-russo-brothers-direction-explained/)
+  - Publicado: Tue, 08 Dec 2026 18:49:17 +0000
