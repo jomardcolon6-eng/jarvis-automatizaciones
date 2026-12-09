@@ -1,7 +1,18 @@
-# Aprender cine - 2026-12-08 10:57 AST
+# Aprender cine - 2026-12-09 11:32 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [No Film School's Best Winter Holiday Deals of 2026](https://nofilmschool.com/winter-holiday-deals-2026)
+- [A Colorist Breaks Down the 'Star Wars: Starfighter' Trailer](https://nofilmschool.com/star-wars-starfighter-trailer-colorist)
+- [See What Made The 2026 Black List](https://nofilmschool.com/the-2026-black-list)
+- [A First Look at AfterParty, a New “Platform Prep” Video Application From the Creators of LumaFusion](https://nofilmschool.com/afterparty-lumatouch)
+- [“They Pull a Knife, You Pull a Gun”: Sean Connery's Unforgettable Lesson in 'The Untouchables'](https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun)
+- [How to Make an Easy, Cheap Rain Machine for Your Set](https://nofilmschool.com/diy-rain-machine-film)
+- [Another Fun Ultra-Wide Fisheye Lens is Here for Your Favorite APS-C Camera Systems](https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961)
+- [RØDE’s New Wireless Headphones are Looking to be a True Do-It-All Option for Content Creators](https://nofilmschool.com/rode-nth-50-wireless-headphones)
+- [The Fujifilm GFX ETERNA 55 Gets a Boost With Support for ProRemote App and Other Updates](https://nofilmschool.com/fujifilm-gfx-eterna-55-firmware-update-1-20)
+- [Using Cinematography to Capture a Person's Psychological Unraveling](https://nofilmschool.com/jonathan-mccormack-games-we-play)
+- [Watching Movies Didn't Make Tarantino a Filmmaker](https://nofilmschool.com/tarantino-failed-first-film-school)
 - [Film Quote of the Day: The 'Into the Spider-Verse' Line that Gets Wisdom from a Pig](https://nofilmschool.com/you-can-t-save-everybody-spiderham)
 - [The 2027 Golden Globe Nominations](https://nofilmschool.com/the-2027-golden-globe-nominations)
 - [David Perell's Storytelling Tools for Screenwriters](https://nofilmschool.com/david-perell-sweat-equity)
@@ -11,14 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [How a Composer Turned a Symphony of Street Musicians Into His Feature Directorial Debut](https://nofilmschool.com/mateo-messina-oh-season)
 - [Go 'Beyond The Spider-Verse' In The First Trailer for The Highly Anticipated Film](https://nofilmschool.com/beyond-the-spider-verse-trailer)
 - [Canon Gears Up for Its New DM-E10D Microphone With These Important Camera Firmware Updates](https://nofilmschool.com/canon-firmware-updates-december-2026)
-- [Just Send the Email: How a Micro-Budget Film Made It to Criterion](https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion)
-- [I Found a 35-Year-Old Manuscript in My Garage. I Had 17 Days to Turn It Into My First Feature Film](https://nofilmschool.com/henry-quilici-bridged)
-- [Here's Your 2026 Movie Bingo Card](https://nofilmschool.com/2026-movie-bingo-card)
-- [Capture On-the-Go Content With These On-Sale DJI Osmo Action Cams](https://nofilmschool.com/dji-osmo-pocket-4-action-cam)
-- [10 Movies That Define Chris Columbus’ Career](https://nofilmschool.com/chris-columbus-movies)
-- [These New Clamp-On Matte Boxes Can Help Save Time and Streamline Light Control on Set](https://nofilmschool.com/nisi-jetmag-pro-matte-box-kit)
-- [Is This 16-50mm f/2.8 Kit Lens Combo the Best Starter Pack for the New Nikon Z70?](https://nofilmschool.com/nikon-nikkor-z-dx-16-50mm-f-2-8-vr-lens-2678620352)
-- [Hollyland Has a New Solidcom SE 2 Wireless Intercom System For Your On-Set Comms](https://nofilmschool.com/hollyland-solidcom-se-2-wireless-intercom-system)
-- [How Production Designer Neil Patel Built Milton Hershey’s World From Scratch](https://nofilmschool.com/production-designer-neil-patel)
-- [The Michael Caine Performance That Should Have Won an Oscar](https://nofilmschool.com/michael-caine-quiet-american-oscar)
-- [Film Quote of the Day: The Other Great “Two Kinds” Line in The Good, the Bad and the Ugly](https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs)
