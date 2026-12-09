@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-08 10:06 AST
+# Cine diario - 2026-12-09 10:43 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Amazon Inks Major Creator Deal With Kai Cenat, Including TV, Movie Options](https://www.hollywoodreporter.com/business/digital/amazon-kai-cenat-tv-movie-deal-creators-1236770832/)
-- [International Literary Properties Acquires Interest in Literary Works of August Wilson](https://www.hollywoodreporter.com/movies/movie-news/august-wilson-adaptations-international-literary-properties-1236770047/)
-- [Germany’s Far-Right Win Piles Pressure on Public Broadcasting](https://www.hollywoodreporter.com/news/politics-news/german-far-right-win-puts-pressure-on-public-broadcasting-1236771794/)
-- [Formula 1 Wants to Be a Hollywood Lifestyle Brand](https://www.hollywoodreporter.com/business/business-news/inside-f1-las-vegas-stars-music-culture-relevance-1236767679/)
-- [Wrestlemania Coming to Orlando as TKO Inks Financial Incentive Deal With Florida](https://www.hollywoodreporter.com/business/business-news/wwe-tko-florida-orlando-events-deal-1236771250/)
-- [‘Avengers: Doomsday’ Stars Channing Tatum, Simu Liu Tease Gambit, Shang-Chi Fight Scene: “I Got to Dance With Magic Mike”](https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-stars-channing-tatum-simu-liu-tease-scene-1236771786/)
-- [‘Avengers: Doomsday’ Star Robert Downey Jr. Says Doctor Doom and Sue Storm Have “History,” Teases Pedro Pascal: “Me and Your Mrs. Get Into It”](https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-doom-sue-storm-history-1236771750/)
-- [How ‘Animol’ Found a Prison to Film Despite Flooding and “Marvel Money” Hurdles](https://www.hollywoodreporter.com/movies/movie-news/animol-found-prison-to-film-despite-flooding-marvel-money-1236771757/)
-- [Parke Holiday 2026: The Internet’s Favorite Sweatshirt Gets Festive in Final Drop of the Year](https://www.hollywoodreporter.com/lifestyle/shopping/parke-holiday-drop-2026-christmas-mockneck-sweatshirt-price-1236771719/)
-- [K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members](https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/)
+- [The Hollywood Reporter Critics Pick the Best Films of 2026](https://www.hollywoodreporter.com/lists/best-movies-2026/)
+- [Hal Barwood, ‘Sugarland Express,’ ‘Bingo Long’ and ‘MacArthur’ Screenwriter, Dies at 86](https://www.hollywoodreporter.com/movies/movie-news/hal-barwood-dead-sugarland-express-bingo-long-macarthur-1236772838/)
+- [Apple’s ‘Tenzing,’ Netflix’s ‘My Brilliant Career’ Lead Australia’s AACTA Awards With 16 Nominations Each](https://www.hollywoodreporter.com/movies/movie-news/apple-tenzing-netflix-my-brilliant-career-australia-aacta-awards-nominations-1236772759/)
+- [‘The Westies’ Renewed by MGM+ for Season 2](https://www.hollywoodreporter.com/tv/tv-news/the-westies-renewed-season-2-mgm-1236772842/)
+- [‘Dreamgirls’ Broadway Revival Sets 2027 Dates](https://www.hollywoodreporter.com/lifestyle/arts/dreamgirls-broadway-revival-2027-dates-1236772640/)
+- [CNBC Doubles Down on Direct-to-Consumer With Two New Products Next Month](https://www.hollywoodreporter.com/business/digital/new-cnbc-subscription-offering-alpha-paywall-livestream-1236772192/)
+- [Spotify Cuts 400 Staffers In Restructuring Move](https://www.hollywoodreporter.com/business/business-news/spotify-layoffs-400-employees-1236772810/)
+- [Dubai Launches 40 Percent Film and TV Rebate to Draw Back International Shoots](https://www.hollywoodreporter.com/movies/movie-news/dubai-sets-40-percent-film-tv-rebate-international-shoots-1236772783/)
+- [‘There Will Be Blood,’ ‘Stand by Me,’ ‘Rain Man,’ ‘The Blair Witch Project,’ ‘The Avengers’ Enter National Film Registry](https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625/)
+- [Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive)](https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/)
