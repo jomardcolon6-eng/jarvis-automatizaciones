@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-08
+# Tendencias diarias - 2026-12-09
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-08 (UTC)
+Actualizado: 2026-12-09 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,289 @@ Actualizado: 2026-12-08 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>nvidia 5 year share forecast</title>
+			<title>christian eriksen</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUCgSYcl1IL_kCEKJOywAxAhLt3fmCVgG9eWG_Kwuqnvoq_t6TpNQbd_1McH4</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Christian Eriksen retires from football, aged 34</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUCgSYcl1IL_kCEKJOywAxAhLt3fmCVgG9eWG_Kwuqnvoq_t6TpNQbd_1McH4</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Christian Eriksen announces retirement from football: ‘It feels like now is the right time to stop’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSapedideOUUnlAH3UPveHhrjyR9AjoRvTMvNxrYK9ETZOi7ucr2V_Kk4iSb80</ht:news_item_picture>
+				<ht:news_item_source>The Guardian</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Tributes pour in as Tottenham great Christian Eriksen retires from football</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/articles/tributes-pour-tottenham-great-christian-122338325.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjCl6yaWvsIbiKRVYWJEmt-mCbTNu8ME80h2lg8VA6a6i17-JA5sg8ZAcihcQ</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>forex factory</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfvOuEUhA1IGY-GF5MmTrdp96uVC3oaJfAHKJSQ-goqNacVSg_kYcQrddu_4Q</ht:picture>
+			<ht:picture_source>Reuters</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Gold rises as dollar pauses ahead of Fed rate decision</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfvOuEUhA1IGY-GF5MmTrdp96uVC3oaJfAHKJSQ-goqNacVSg_kYcQrddu_4Q</ht:news_item_picture>
+				<ht:news_item_source>Reuters</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Gold edges down as traders brace for Fed&apos;s final rate decision of the year</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCYjxJD7ICRiD1iDQSK6SW2BJW_0kVvnyPn6viJ4PvcgGfgETS-9Ypdwp6lk</ht:news_item_picture>
+				<ht:news_item_source>CNBC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>US Dollar Bulls Face a High Fed Hurdle, Gold Rallies Towards Resistance</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.forex.com/en-us/news-and-analysis/us-dollar-bulls-face-a-high-fed-hurdle-gold-rallies-towards-resistance/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0tR_dTimwXZgpnK_2dEGoMA5BzVyt802N0ygNdFmXJKHLNOk8w0cGzgAf1A</ht:news_item_picture>
+				<ht:news_item_source>FOREX.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>vince neil</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:picture>
+			<pubDate>Wed, 9 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShaCRNA6sq-RWz3abhlfkVjjBBlyUM4i-ysNiCSad8lIPOsV6MtpGlsVJJFUw</ht:picture>
+			<ht:picture_source>AP News</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShaCRNA6sq-RWz3abhlfkVjjBBlyUM4i-ysNiCSad8lIPOsV6MtpGlsVJJFUw</ht:news_item_picture>
+				<ht:news_item_source>AP News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.seattletimes.com/nation-world/unsecure-landing-gear-on-motley-crue-singers-jet-went-undetected-before-fatal-crash-report-says/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZPdKUC6HIhZDUBMJdCl6e697riVBp3uDMze6bvWSsJ620iR5yPmNsu09-jpA</ht:news_item_picture>
+				<ht:news_item_source>The Seattle Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>NTSB reveals what caused fatal crash of Mötley Crüe singer Vince Neil’s jet in Scottsdale</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.fox10phoenix.com/news/ntsb-reveals-what-caused-fatal-crash-motley-crue-singer-vince-neils-jet-scottsdale</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9YKWtqJiQ2D5zEVKwjaopRVDEIM0b-wwrnNTMBzaw1FDdmjIDhAohar_ckSg</ht:news_item_picture>
+				<ht:news_item_source>FOX 10 Phoenix</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>boeing 777</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I</ht:picture>
+			<ht:picture_source>Simple Flying</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I</ht:news_item_picture>
+				<ht:news_item_source>Simple Flying</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg</ht:news_item_picture>
+				<ht:news_item_source>airlive</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Boeing 777 Faces Diversions and Expands Global Cargo Operations</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://cwibc.co.id/en/boeing-777-global-aviation-developments</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgiRY8373UMLABTSKXXZnP7_cLhZPHVzn1r2_lvexkyh2fH7cc9P0En1j3l7Q</ht:news_item_picture>
+				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>rivian</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq_JhIeN6clQV2faCbL89Bldryj_Gx02_iq8pku78mjYJGZ-YYSQau74Q0aBA</ht:picture>
 			<ht:picture_source>Yahoo Finance</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Prediction: Nvidia Will Be a $5 Trillion Company Again. Here&apos;s When I Think It&apos;ll Happen.</ht:news_item_title>
+				<ht:news_item_title>Rivian Has 250 Million Reasons to Impress Investors This Week</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-5-trillion-company-233502365.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:news_item_picture>
+				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/rivian-250-million-reasons-impress-000909384.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq_JhIeN6clQV2faCbL89Bldryj_Gx02_iq8pku78mjYJGZ-YYSQau74Q0aBA</ht:news_item_picture>
 				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nvidia Faces New Valuation Targets as AI Spending Accelerates</ht:news_item_title>
+				<ht:news_item_title>Rivian&apos;s Autonomy &amp; AI Day Is an Event Entirely Dedicated to Tesla Owners, Showing What&apos;s at Stake</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://cwibc.co.id/en/nvidia-ai-growth-valuation-outlook</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuuVNv3P4RmBFkflnbKYCr1ELS1n_OlvzNEmEC2GDka1g5syhnUu0J-8duIgY</ht:news_item_picture>
-				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
+				<ht:news_item_url>https://www.autoevolution.com/news/rivian-s-autonomy-ai-day-is-an-event-entirely-dedicated-to-tesla-owners-showing-what-s-at-stake-279617.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfQyweJpMh9Q8N9TsI86fVA-921yC9mb6e2MNlCo74_tXNyNRSLPjoyqeG0OE</ht:news_item_picture>
+				<ht:news_item_source>autoevolution</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>I/O Fund&apos;s Beth Kindig Sees Nvidia Hitting $20 Trillion by 2030, Implying Roughly $830 a Share</ht:news_item_title>
+				<ht:news_item_title>Can Rivian (NASDAQ:RIVN) Turn a 38.3% Revenue Jump Into Autonomy Proof at Its December 9 Event?</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.biggo.com/news/f6361cb8-7273-4c0c-a473-b25220406fae</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4TxmEs7vsWDrwAIz4__SGngHA41HXMl0gAWsncbJALosLRmmfIr8NwVksKks</ht:news_item_picture>
-				<ht:news_item_source>BigGo Finance</ht:news_item_source>
+				<ht:news_item_url>https://kalkine.com/news/technology/can-rivian-nasdaqrivn-turn-a-383-revenue-jump-into-autonomy-proof-at-its-december-9-event</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsPRrV_a32DBFqgdX4JVAYHBNfmEgcOL8v0WLmdNUQKSLHHfzOL244JXJPjXo</ht:news_item_picture>
+				<ht:news_item_source>kalkine.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>magnolia cove north carolina</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>taye diggs</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg</ht:picture>
-			<ht:picture_source>Fox News</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybpsjFwN6vMUF3XW7tJ-rlK_Ho9aYKBYEM6p2XOsjLkvbH-WlodhgR1kvH2A</ht:picture>
+			<ht:picture_source>IMDb</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>North Carolina HOA nightmare ‘could happen to anybody’ as homeowners hammered with $2,500 fees, family warns</ht:news_item_title>
+				<ht:news_item_title>Casting News: The Chosen Crowns Taye Diggs, Clueless Star Returning For Sequel Series, And More</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.foxnews.com/us/north-carolina-hoa-nightmare-could-happen-anybody-homeowners-hammered-2500-fees-family-warns</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg</ht:news_item_picture>
-				<ht:news_item_source>Fox News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>HOA hikes fees to $2,500 a month as homeowners fear losing their houses</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://nypost.com/2026/12/07/us-news/north-carolina-hoa-jacks-up-fees-to-2500-a-month-as-fed-up-homeowners-fear-losing-their-houses/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJkxeuNYe0BSRurN9HfloWHxH2QNa_7U7xYxDmoyAgRWGykFKVl3juNS6nYDw</ht:news_item_picture>
-				<ht:news_item_source>New York Post</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Property owners in North Carolina fear losing their homes after HOA fees increased to $2,500 per month</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.the-independent.com/news/world/americas/north-carolina-magnolia-cove-hoa-costs-b3098178.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs5NFn_eMozeh2arcut_ur941IWX1YNUiyeVbmHDqem_RdYHZ4YjpgzU4AKAM</ht:news_item_picture>
-				<ht:news_item_source>The Independent</ht:news_item_source>
+				<ht:news_item_url>https://www.imdb.com/news/ni66105168/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybpsjFwN6vMUF3XW7tJ-rlK_Ho9aYKBYEM6p2XOsjLkvbH-WlodhgR1kvH2A</ht:news_item_picture>
+				<ht:news_item_source>IMDb</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>anne hathaway</title>
+			<title>bangladesh</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Cg0bEFsAOdSr7KsAJaWt586GvPPCkE481dn7K6mZDxkoSIJHq_ebptTWuHU</ht:picture>
+			<pubDate>Wed, 9 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh-er-vxRCIGjLcSqA9baRA_iNk9r-lfJWtn5GmK4F06uhdOMl5idA9yhGT5A</ht:picture>
+			<ht:picture_source>DW.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>India news: Bangladesh claims Indian drones violated its airspace</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.dw.com/en/india-bangladesh-drones-airspace-live-blog/live-80163838</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh-er-vxRCIGjLcSqA9baRA_iNk9r-lfJWtn5GmK4F06uhdOMl5idA9yhGT5A</ht:news_item_picture>
+				<ht:news_item_source>DW.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>India&apos;s &quot;Migratory Birds&quot; Reply To Bangladesh&apos;s Drone Incursions Charge</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.ndtv.com/india-news/indias-migratory-birds-reply-to-bangladeshs-drone-incursions-charge-12435143</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS68nezA5EOoeU0cSpzOQb-r_PZgzkyMxMuBugo7Lzdtp6-D_E2ema24PDphRQ</ht:news_item_picture>
+				<ht:news_item_source>NDTV</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Bangladesh summons India diplomat over alleged drone incursion</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.dawn.com/news/2049884</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3CN3QprpeJOipFys5FSG7TErcFrsA__c9iSJSN0zVKF5d7PQyRewDJw-GAE8</ht:news_item_picture>
+				<ht:news_item_source>Dawn</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>mindhunter</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIbkuBA4Yxpm4mQRNakYD6UAQstn1yTQsBHfTB3YzgZatRgrIeWoveGVRNztc</ht:picture>
 			<ht:picture_source>Collider</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Anne Hathaway’s Apple TV Remake Is Officially One of the Biggest Movies in the World</ht:news_item_title>
+				<ht:news_item_title>Netflix Quietly Released a Spiritual Season 3 to ‘Mindhunter’ With One Big Difference</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://collider.com/anne-hathaway-get-smart-apple-tv-hit-streaming-december-2026/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Cg0bEFsAOdSr7KsAJaWt586GvPPCkE481dn7K6mZDxkoSIJHq_ebptTWuHU</ht:news_item_picture>
+				<ht:news_item_url>https://collider.com/netflix-mindhunter-spiritual-sequel-series-monster-the-ed-gein-story/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIbkuBA4Yxpm4mQRNakYD6UAQstn1yTQsBHfTB3YzgZatRgrIeWoveGVRNztc</ht:news_item_picture>
 				<ht:news_item_source>Collider</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>The Top 10 Movies This Month, According to Streaming Data</ht:news_item_title>
+				<ht:news_item_title>Mindhunter Remains Netflix&apos;s Benchmark for Crime Thrillers</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://lifehacker.com/entertainment/top-movies-right-now-november-2026</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZnjQF5pdT2M3-qfxX_mhvbUMuauJWtq06nd41WNmtZ4HK091IiYF1R63nco</ht:news_item_picture>
-				<ht:news_item_source>Lifehacker</ht:news_item_source>
+				<ht:news_item_url>https://demokratis.co.id/en/mindhunter-netflix-crime-thriller</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNwSRzcy3NU1lfSmFHtyv0PP3Gd7BheqoYaN1l1Mbn11jMyIz9csve2cU1sHQ</ht:news_item_picture>
+				<ht:news_item_source>Demokratis.co.id</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Anne Hathaway’s 99-Minute Sci-Fi Smash Hit Refuses To Fall on Streaming With Over Half a Billion Views</ht:news_item_title>
+				<ht:news_item_title>Monster Recreates Mindhunter With FBI Detectives</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://movieweb.com/the-end-of-oak-street-anne-hathaway-ratings/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuYL120qmUKpTbKiYbYe4EHVSKrP74cndFoU02lIIIjlogWjHpXPkJ0uV9_l4</ht:news_item_picture>
-				<ht:news_item_source>MovieWeb</ht:news_item_source>
+				<ht:news_item_url>https://cwibc.co.id/en/monster-recreates-mindhunter-fbi-detectives</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNwSRzcy3NU1lfSmFHtyv0PP3Gd7BheqoYaN1l1Mbn11jMyIz9csve2cU1sHQ</ht:news_item_picture>
+				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>mirth island release date 2027</title>
+			<title>javits frimpong</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0QL0ubHJ2ZbdigMFfqxRIIULXRv-fjh2wCZQQ8ODbL7zCwcUlMCzw9EtQY1I</ht:picture>
+			<ht:picture_source>NBC New York</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>2 more teens charged with murder in NYC killing of Javits Frimpong before school</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nbcnewyork.com/bronx/two-teens-arrested-charged-murder-bronx-killing-javits-frimpong/6577909/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0QL0ubHJ2ZbdigMFfqxRIIULXRv-fjh2wCZQQ8ODbL7zCwcUlMCzw9EtQY1I</ht:news_item_picture>
+				<ht:news_item_source>NBC New York</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Three teens in custody in Bronx teen Javits Frimpong&apos;s killing</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ny1.com/nyc/all-boroughs/news/2026/12/02/three-teens-in-custody-in-bronx-teen-javits-frimpongs-killing</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKgM-TurE6GtASnU-KxB5PUOkD_93G1ddceczsD1tONx_nbu75jTb54g3YzC0</ht:news_item_picture>
+				<ht:news_item_source>Spectrum News NY1</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>#TSRUpdatez: The NYPD announced that in addition to their initial arrest, detectives also arrested another unidentified 17-year-old male and 18-year-old #JordanRyer making 3 teen arrests in connection with the fatal shooting of 15-year-old #JavitsFrimpong</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.instagram.com/p/DgardOLmA84/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUZMnOg7QUhicKhuydMRRaX71x0kCP5TdWw59wSaz2E8ryW-RtnOTCqKifQ9A</ht:news_item_picture>
+				<ht:news_item_source>Instagram</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>rahm emanuel</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkTUQn0_DFCK5F9ylljwONrvXa89EflRwPyueOtx1Q-qjC4iXlqrEugTMyJOY</ht:picture>
-			<ht:picture_source>Polygon.com</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU</ht:picture>
+			<ht:picture_source>The Washington Post</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Animal Crossing Alternative Officially Releases in January 2027</ht:news_item_title>
+				<ht:news_item_title>Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.polygon.com/animal-crossing-mirth-island-january-2027/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkTUQn0_DFCK5F9ylljwONrvXa89EflRwPyueOtx1Q-qjC4iXlqrEugTMyJOY</ht:news_item_picture>
-				<ht:news_item_source>Polygon.com</ht:news_item_source>
+				<ht:news_item_url>https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlg0ax9JOWWPq7GfSVbtODeM4hssg8q6lkUkT-9xGAJK1n0RQ3P_-XHyJTaHU</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Animal Crossing Meets Crypt Of The Necrodancer In Steam Game You Can Try For Free</ht:news_item_title>
+				<ht:news_item_title>Emanuel announces book amid 2028 White House speculation</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://opencritic.com/news/40954/animal-crossing-meets-crypt-of-the-necrodancer-in-steam-game-you-can-try-for-free</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKTK9cZguRR4ys1CadDfgfuJe4q5WbBRL4po31ZURnBzlDwpxaUkKUkACq1Ag</ht:news_item_picture>
-				<ht:news_item_source>OpenCritic</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Cozy rhythm game Mirth Island launches in early 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://nichegamer.com/cozy-rhythm-game-mirth-island-launches-in-early-2027/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB9tw1jzMR1YsenlG-17rGrK2XangII1Hg1l0mkaMRnzEkgm6JPKxI5QtH2tI</ht:news_item_picture>
-				<ht:news_item_source>Niche Gamer</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>g20 summit</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNupzkAdsJfOBZpIHsfw33Yx9Z4lnsz5FEgWO218rvjffjrVKsjMhktV1021k</ht:picture>
-			<ht:picture_source>The Telegraph</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Zelensky: Trump is not my friend</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.telegraph.co.uk/world-news/2026/12/07/zelensky-trump-is-not-my-friend/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNupzkAdsJfOBZpIHsfw33Yx9Z4lnsz5FEgWO218rvjffjrVKsjMhktV1021k</ht:news_item_picture>
-				<ht:news_item_source>The Telegraph</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Zelenskyy on US threats to halt aid: Pressuring us does not work</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.pravda.com.ua/eng/news/2026/12/08/8066665/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRgP1vQshNi_WBmDjlP8pIEySaiBfULrHE2mqxPkK1A3F8MSQB-8AkfaRwpfY</ht:news_item_picture>
-				<ht:news_item_source>Українська правда</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Ukraine’s President Zelenskyy urges US to support Ukraine and ‘not be afraid’</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.chathamhouse.org/2026/12/ukraines-president-zelenskyy-urges-us-support-ukraine-and-not-be-afraid</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUzVjxKKJAzSpSBx80Pm6fBzy-srDuAr8qmUP3ZZVXVrDrNDbEOo5cr5rkvf0</ht:news_item_picture>
-				<ht:news_item_source>Chatham House</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>nancy walton laurie</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3WDNDuXGFKjbYHEbXfTWBzjvkJux-5on9dF3FzrFmhqfaXqBJVMi7uizaRs</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Sources: Nancy Walton Laurie group favorite to win bid for NBA&apos;s Las Vegas team</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3WDNDuXGFKjbYHEbXfTWBzjvkJux-5on9dF3FzrFmhqfaXqBJVMi7uizaRs</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Rival bidders join forces for Las Vegas NBA expansion team bid: reports</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://news3lv.com/news/local/rival-bidders-join-forces-for-las-vegas-nba-expansion-team-bid-reports</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0tteV5INbgZ1TMA_k2D34KjlD4sNaXLX9s4zuJ-Ikf-3BiCtY5HNcRmw9exM</ht:news_item_picture>
-				<ht:news_item_source>KSNV</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Nikola Jokic Predicted to Leave Denver After Nuggets Owner’s Family Member Closes In on New NBA Team</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/nba/articles/nikola-jokic-predicted-leave-denver-183900333.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn8pHOHvaWKXATogp-s5FavssMsS2xR95Z1tBpfukIFwTZqOZsSZ0ftVXW-2k</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>population decline</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZOj_Uyr1urzuLfj-Hsh3-KokOe3i02GHD6fr1hbCgLsykkBEQ8WmcZm7Xz_o</ht:picture>
-			<ht:picture_source>NPR</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZOj_Uyr1urzuLfj-Hsh3-KokOe3i02GHD6fr1hbCgLsykkBEQ8WmcZm7Xz_o</ht:news_item_picture>
-				<ht:news_item_source>NPR</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Macroeconomic implications of immigration flows, 2025–2028: December 2026 update</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk0lUBqNtZ1wfkD1c1gSELZuW8bm540VJgK4Ls9KIdLSlLAGgZ69F3x-k2Au8</ht:news_item_picture>
-				<ht:news_item_source>Brookings</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Shrinking US population projection linked to Trump policies sparks alarm</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf2826F3fPZ6f6tkAhMX8_ccrKyeZEWXt4fkuAR1l2ObPl7w4Gc-8WPSiBIUc</ht:news_item_picture>
+				<ht:news_item_url>https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrKeku1n01ZODdsSESpKZRdR-No-dKnJje7oQOz5w3-9ryX-EqU3qzSrjF3xo</ht:news_item_picture>
 				<ht:news_item_source>The Hill</ht:news_item_source>
 			</ht:news_item>
-		</item>
-		<item>
-			<title>uber stock</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KSYHUjGkDcJ8RMxGyjR4pUeSgGbOgkvm2KXhfJGTt_40p3rL5Jv3Ne-AfY0</ht:picture>
-			<ht:picture_source>Simply Wall St</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Uber Technologies (UBER) Retail Push Puts Valuation Back In Focus</ht:news_item_title>
+				<ht:news_item_title>Rahm Emanuel Announces Book on Presidential Bipartisan Friendships</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://simplywall.st/stocks/us/transportation/nyse-uber/uber-technologies/news/uber-technologies-uber-retail-push-puts-valuation-back-in-fo</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KSYHUjGkDcJ8RMxGyjR4pUeSgGbOgkvm2KXhfJGTt_40p3rL5Jv3Ne-AfY0</ht:news_item_picture>
-				<ht:news_item_source>Simply Wall St</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Uber stock weekly forecast: Sellers keep pressure as shares test key support zone</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://tradersunion.com/news/stocks/show/4594860-uber-slides-3-11percent-this-week/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJQmAV4235BC29wE0OUg-oz0z703rQ7F4bwirYoxGObtgGTeFPhmZn0SJ9FIQ</ht:news_item_picture>
-				<ht:news_item_source>Traders Union</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Uber (UBER) Down 5% Since Last Earnings Report: Can It Rebound?</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nasdaq.com/articles/uber-uber-down-5-last-earnings-report-can-it-rebound</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ</ht:news_item_picture>
-				<ht:news_item_source>Nasdaq</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>calabasas</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBE8r9mUGweu1SI0zPXLag8lhZZlStdTjPF7vyRtrBPGo7oAeSBkotmXAWO78</ht:picture>
-			<ht:picture_source>KTLA</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Mountain lion seen lurking near child walking to school in Calabasas</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ktla.com/news/local-news/mountain-lion-seen-lurking-near-child-walking-to-school-in-calabasas/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBE8r9mUGweu1SI0zPXLag8lhZZlStdTjPF7vyRtrBPGo7oAeSBkotmXAWO78</ht:news_item_picture>
-				<ht:news_item_source>KTLA</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Terrifying moment young schoolgirl strolls past massive mountain lion lurking in bushes on affluent California street</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://nypost.com/2026/12/07/us-news/terrifying-moment-young-schoolgirl-strolls-past-massive-mountain-lion-lurking-in-bushes-on-affluent-california-street/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR3_TPO-2pMypT5VjPI0AomQC4SixgpLvDJBRvgHB4CGNSjmpsMC5IZfV-dC4</ht:news_item_picture>
-				<ht:news_item_source>New York Post</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Mountain lion spotted near child walking to school</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wsoctv.com/news/mountain-lion-spotted-near-child-walking-school/8692c15d-2469-4727-8f76-25e9f2eeefee/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFy6wsGCaN50NYQwFFEFbI8ZzacbDKTGYxtk3xc9CicrNlHgmVCwWSBDPc9J0</ht:news_item_picture>
-				<ht:news_item_source>WSOC TV</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>2026 cfp game predictions</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHzbcyNQ8lpxdgUg-TbexACmjLs3bfU6KHlSwLw68ax4FDMezEWNQcBbWF5sI</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>2026 CFP, bowl game picks: We predicted the score of every game</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHzbcyNQ8lpxdgUg-TbexACmjLs3bfU6KHlSwLw68ax4FDMezEWNQcBbWF5sI</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Ranking every college football bowl game from worst to best</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/college-football/article/ranking-every-college-football-bowl-game-from-worst-to-best-013247376.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyiVhet-e-B06XHXJ4ZaGqcqpYyopOxuob7hDqQLJ9Uq3CNp4jXk6UP-AU_7g</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh4-At6_aRb2yN4PRv9yfkzNqtc2UUz0uig4HT0DLC2Ynsq46HP_uSRXN6WGs</ht:news_item_picture>
-				<ht:news_item_source>CBS Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.limapagi.id/en/emanuel-presidential-friendship-book</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcNI1-ot9-e7ehIZrDty3OeT8ujVIFrNVLHvJlmWx0b6_f9mXjj_ZHQhY5SFI</ht:news_item_picture>
+				<ht:news_item_source>Limapagi</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
