@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-08
+# Deportes diario - 2026-12-09
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott](https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys) - 2026-12-08T11:48:00Z
-- [Man United's attack is better than Arsenal's - Paul Merson](https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson) - 2026-12-08T11:38:19Z
-- [NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors](https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch) - 2026-12-08T11:27:00Z
-- [Cesc Fàbregas credits Arsenal for 'sticking with' Mikel Arteta](https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league) - 2026-12-08T11:08:27Z
-- [What's going on with Josh Allen? And can the Bills' QB return to MVP form?](https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production) - 2026-12-08T11:00:13Z
-- [How QB Richardson can parlay his (final?) shot with Colts](https://www.espn.com/nfl/story/_/id/50679623/colts-anthony-richardson-last-stand) - 2026-12-08T11:00:03Z
-- [Tanking? Why struggling Ravens insist focus is on winning, not higher draft pick](https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14) - 2026-12-08T11:00:01Z
-- [Blues host the Avalanche after overtime victory](http://www.espn.com/nhl/preview?gameId=401892886) - 2026-12-08T09:11:36Z
-- [Hurricanes in action against the Rangers following overtime victory](http://www.espn.com/nhl/preview?gameId=401892885) - 2026-12-08T09:11:35Z
-- [New Jersey takes on Detroit following Hischier's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892891) - 2026-12-08T09:11:33Z
-- [Dallas takes on Toronto following Rantanen's 2-goal showing](http://www.espn.com/nhl/preview?gameId=401892892) - 2026-12-08T09:11:32Z
-- [Tottenham's James Maddison confident he can return to playing three matches a week](https://www.espn.com/soccer/story/_/id/50720583/tottenham-james-maddison-premier-league) - 2026-12-08T08:34:18Z
-- [Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?](https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal) - 2026-12-08T08:28:43Z
-- [Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'](https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one) - 2026-12-08T07:53:04Z
-- [Most consecutive games played in MLB, NFL, NBA, NHL](https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl) - 2026-12-08T06:58:05Z
+- [NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential](https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25) - 2026-12-09T12:22:19Z
+- [What to make of the early-season NBA injury wave: Theories, potential solutions](https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes) - 2026-12-09T12:09:54Z
+- [Tatum makes season-high 7 3s as the Celtics beat the Hawks 111-97 to reach the NBA Cup final](http://www.espn.com/nba/recap?gameId=401937079) - 2026-12-09T12:09:37Z
+- [NBA Power Rankings: Where all 30 teams rank this week](https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons) - 2026-12-09T12:07:27Z
+- [MLB labor battle: Latest updates, full coverage on CBA, salary cap, more](https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates) - 2026-12-09T11:52:41Z
+- [Major League Baseball, MLBPA set to resume bargaining meetings Thursday](https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday) - 2026-12-09T11:48:51Z
+- [What MLB's TV rights deadline could mean for 2027 season](https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season) - 2026-12-09T11:45:02Z
+- [Bears CB Jaylon Johnson finding his groove at perfect time](https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract) - 2026-12-09T11:34:12Z
+- [NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing](https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026) - 2026-12-09T11:33:31Z
+- [Ranking nine potential NFL head coach openings: What are the best, worst jobs?](https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027) - 2026-12-09T11:30:16Z
+- [NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings](https://www.espn.com/nhl/story/_/id/50723407/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-09T11:07:14Z
+- [How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense](https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run) - 2026-12-09T11:00:01Z
+- [Why the debate for NY rookies Bailey, Reese is about preference, not production](https://www.espn.com/nfl/story/_/id/50708433/david-bailey-vs-arvell-reese-rookie-year) - 2026-12-09T11:00:00Z
+- [Sharks visit the Kings after shootout win](http://www.espn.com/nhl/preview?gameId=401892893) - 2026-12-09T09:11:45Z
+- [Blackhawks bring losing streak into game against the Jets](http://www.espn.com/nhl/preview?gameId=401892901) - 2026-12-09T09:11:44Z
