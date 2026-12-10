@@ -1,7 +1,16 @@
-# Aprender cine - 2026-12-09 11:32 AST
+# Aprender cine - 2026-12-10 11:37 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [How Costume Designer Lynn Ollie Used Color and Restraint to Build the Power Dynamics of Transplant](https://nofilmschool.com/costume-designer-lynn-ollie-transplant)
+- [Blackmagic RAW Player Gets Support for Panasonic SHX1, Sony FX6, and Apple Media Extensions](https://nofilmschool.com/blackmagic-raw-player-update-6-1)
+- [How Batman’s “Operating Table” Speech Cemented Frank Miller’s Darker Vision of the Hero](https://nofilmschool.com/frank-miller-batman-quote)
+- [The DJI Osmo Pocket 4P Gets a Boost With Latest Firmware Update, But Still Not Available in the US](https://nofilmschool.com/dji-osmo-pocket-4p-firmware-update)
+- [Blackmagic Video Assist Adds Support for Blackmagic RAW Recording from Sony FX6 Cameras](https://nofilmschool.com/blackmagic-video-assist-update-3-24)
+- [A First Look at VEGA, Aputure’s First Product in Its New Theatrical and Live Event Line](https://nofilmschool.com/aputure-vega-introduced)
+- [Sundance 2027 Announces Its Lineup](https://nofilmschool.com/sundance-2027-lineup)
+- [How Brandon Feldman Wrote 'Canopy', Sold It to Netflix, and Made the 2026 Black List All In Three Months](https://nofilmschool.com/brandon-feldman-canopy)
+- [How to Stop a Script from Landing in Development Hell](https://nofilmschool.com/naked-gun-writers-development-hell)
 - [No Film School's Best Winter Holiday Deals of 2026](https://nofilmschool.com/winter-holiday-deals-2026)
 - [A Colorist Breaks Down the 'Star Wars: Starfighter' Trailer](https://nofilmschool.com/star-wars-starfighter-trailer-colorist)
 - [See What Made The 2026 Black List](https://nofilmschool.com/the-2026-black-list)
@@ -13,12 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [The Fujifilm GFX ETERNA 55 Gets a Boost With Support for ProRemote App and Other Updates](https://nofilmschool.com/fujifilm-gfx-eterna-55-firmware-update-1-20)
 - [Using Cinematography to Capture a Person's Psychological Unraveling](https://nofilmschool.com/jonathan-mccormack-games-we-play)
 - [Watching Movies Didn't Make Tarantino a Filmmaker](https://nofilmschool.com/tarantino-failed-first-film-school)
-- [Film Quote of the Day: The 'Into the Spider-Verse' Line that Gets Wisdom from a Pig](https://nofilmschool.com/you-can-t-save-everybody-spiderham)
-- [The 2027 Golden Globe Nominations](https://nofilmschool.com/the-2027-golden-globe-nominations)
-- [David Perell's Storytelling Tools for Screenwriters](https://nofilmschool.com/david-perell-sweat-equity)
-- [SmallRig Drops One of the First Cage Kit Options for the New Fujifilm X-T6](https://nofilmschool.com/smallrig-fujifilm-x-t6-cage-kit)
-- [A New Affordable Wide-Angle Prime With Nearly Zero Distortion is Here for Your Sony E-Mount Cameras](https://nofilmschool.com/yongnuo-18mm-f-2-8-df-vcm-lens)
-- [The RED Control App Now Supports the Nikon ZR and Adds Other Updates](https://nofilmschool.com/red-camera-control-update-4-0-2)
-- [How a Composer Turned a Symphony of Street Musicians Into His Feature Directorial Debut](https://nofilmschool.com/mateo-messina-oh-season)
-- [Go 'Beyond The Spider-Verse' In The First Trailer for The Highly Anticipated Film](https://nofilmschool.com/beyond-the-spider-verse-trailer)
-- [Canon Gears Up for Its New DM-E10D Microphone With These Important Camera Firmware Updates](https://nofilmschool.com/canon-firmware-updates-december-2026)
