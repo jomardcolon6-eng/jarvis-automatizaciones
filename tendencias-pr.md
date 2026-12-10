@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-09 13:55 AST
+# Tendencias en Puerto Rico - 2026-12-10 14:00 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
+- [secretario](https://trends.google.com/trending/rss?geo=PR)
+- [fraude](https://trends.google.com/trending/rss?geo=PR)
+- [estafa](https://trends.google.com/trending/rss?geo=PR)
+- [lotería](https://trends.google.com/trending/rss?geo=PR)
+- [powerball](https://trends.google.com/trending/rss?geo=PR)
 - [vevo](https://trends.google.com/trending/rss?geo=PR)
-- [energía](https://trends.google.com/trending/rss?geo=PR)
-- [spurs - grizzlies](https://trends.google.com/trending/rss?geo=PR)
-- [celtics vs hawks](https://trends.google.com/trending/rss?geo=PR)
-- [celtics - hawks](https://trends.google.com/trending/rss?geo=PR)
-- [aeropuerto](https://trends.google.com/trending/rss?geo=PR)
-- [el pentágono](https://trends.google.com/trending/rss?geo=PR)
-- [liga de campeones de la uefa](https://trends.google.com/trending/rss?geo=PR)
-- [uefa champions league](https://trends.google.com/trending/rss?geo=PR)
-- [champions league](https://trends.google.com/trending/rss?geo=PR)
+- [laura bozzo](https://trends.google.com/trending/rss?geo=PR)
+- [fbi](https://trends.google.com/trending/rss?geo=PR)
+- [airbus](https://trends.google.com/trending/rss?geo=PR)
+- [malik beasley](https://trends.google.com/trending/rss?geo=PR)
