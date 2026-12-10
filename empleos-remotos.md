@@ -1,19 +1,19 @@
-# Empleos remotos - 2026-12-09 10:46 AST
+# Empleos remotos - 2026-12-10 10:49 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
+- [Elvoro: AI Creative Engineer (Social Media)](https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
+- [Sanctuary Computer: Head of Technology](https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [Cato Networks: NOC Engineer](https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [G-P: Software Engineer II](https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Lightbox Animation: Render Wrangler](https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [Elvoro: AI Creative Engineer (Social Media)](https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [Careerflow.ai: Code Reviewer - C++/C# (LATAM)](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Careerflow.ai: Code Reviewer - Golang](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [WeVote: Director of Content Strategy](https://weworkremotely.com/remote-jobs/wevote-director-of-content-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [Sanctuary Computer: Head of Technology](https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Movement Labs: Senior Data Engineers](https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Life360: Senior Software Engineer, Verticals (AI Native)](https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)](https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [WeVote: Managing Editor (Volunteer)](https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [WeVote: Newsletter Team Co-Lead](https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [WeVote: Financial Controller 1](https://weworkremotely.com/remote-jobs/wevote-financial-controller-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [RHONDOS Inc: Director, Solutions Engineering](https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
