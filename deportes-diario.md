@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-09
+# Deportes diario - 2026-12-10
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential](https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25) - 2026-12-09T12:22:19Z
-- [What to make of the early-season NBA injury wave: Theories, potential solutions](https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes) - 2026-12-09T12:09:54Z
-- [Tatum makes season-high 7 3s as the Celtics beat the Hawks 111-97 to reach the NBA Cup final](http://www.espn.com/nba/recap?gameId=401937079) - 2026-12-09T12:09:37Z
-- [NBA Power Rankings: Where all 30 teams rank this week](https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons) - 2026-12-09T12:07:27Z
-- [MLB labor battle: Latest updates, full coverage on CBA, salary cap, more](https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates) - 2026-12-09T11:52:41Z
-- [Major League Baseball, MLBPA set to resume bargaining meetings Thursday](https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday) - 2026-12-09T11:48:51Z
-- [What MLB's TV rights deadline could mean for 2027 season](https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season) - 2026-12-09T11:45:02Z
-- [Bears CB Jaylon Johnson finding his groove at perfect time](https://www.espn.com/nfl/story/_/id/50725097/bears-jaylon-johnson-contract) - 2026-12-09T11:34:12Z
-- [NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing](https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026) - 2026-12-09T11:33:31Z
-- [Ranking nine potential NFL head coach openings: What are the best, worst jobs?](https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027) - 2026-12-09T11:30:16Z
-- [NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings](https://www.espn.com/nhl/story/_/id/50723407/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-09T11:07:14Z
-- [How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense](https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run) - 2026-12-09T11:00:01Z
-- [Why the debate for NY rookies Bailey, Reese is about preference, not production](https://www.espn.com/nfl/story/_/id/50708433/david-bailey-vs-arvell-reese-rookie-year) - 2026-12-09T11:00:00Z
-- [Sharks visit the Kings after shootout win](http://www.espn.com/nhl/preview?gameId=401892893) - 2026-12-09T09:11:45Z
-- [Blackhawks bring losing streak into game against the Jets](http://www.espn.com/nhl/preview?gameId=401892901) - 2026-12-09T09:11:44Z
+- [The biggest contender holes coming out of MLB's free agent frenzy](https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout) - 2026-12-10T12:20:23Z
+- [2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft](https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects) - 2026-12-10T12:02:07Z
+- [Fantasy football: 13 questions about key players ahead of the fantasy playoffs](https://www.espn.com/fantasy/football/story/_/id/50732187/fantasy-football-start-sit) - 2026-12-10T11:57:43Z
+- [How to bet Vikings-Patriots: Tips, analysis and our top prop plays](https://www.espn.com/espn/betting/story/_/id/50444042/nfl-week-14-odds-vikings-patriots-betting-preview-props) - 2026-12-10T11:55:48Z
+- [What Karl-Anthony Towns' past can tell us about his Knicks future](https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset) - 2026-12-10T11:41:30Z
+- [2027 NBA draft: Answering big questions after month of college basketball season](https://www.espn.com/nba/story/_/id/50732685/2027-nba-draft-questions-lottery-reform) - 2026-12-10T11:39:54Z
+- [Bad luck or sign of things to come? A.J. Brown's first six months with Patriots](https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return) - 2026-12-10T11:39:27Z
+- [Transfer rumors, news: Arsenal turn to Antonio Nusa as Vinicius Jr pursuit ends](https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid) - 2026-12-10T11:04:20Z
+- [How Vikings unlocked Hockenson even before Cousins arrived](https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency) - 2026-12-10T11:00:01Z
+- [NHL Tonight: What to watch in Penguins-Panthers, Capitals-Kraken, nine other games](https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-10T10:58:06Z
+- [Man United, Omar Berrada, Mauricio Pochettino must get January transfers right](https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino) - 2026-12-10T10:22:50Z
+- [Kings visit the Sharks following Byfield's 2-goal performance](http://www.espn.com/nhl/preview?gameId=401892908) - 2026-12-10T09:11:33Z
+- [Red Wings play the Rangers on losing streak](http://www.espn.com/nhl/preview?gameId=401892905) - 2026-12-10T09:11:32Z
+- [BAL announce Pretoria and Kigali as 2027 Conference hosts, finals venue TBC](https://www.espn.com/espn/story/_/id/50739109/bal-pretoria-kigali-2027-conference-hosts-finals-tbc) - 2026-12-10T07:34:04Z
+- [Spurs take on the Celtics, look for 4th straight win](http://www.espn.com/nba/preview?gameId=401909456) - 2026-12-10T07:04:40Z
