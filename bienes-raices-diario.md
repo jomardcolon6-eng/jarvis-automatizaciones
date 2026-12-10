@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-09 16:57 UTC (11:15 AM AST)
+Actualizado: 2026-12-10 16:53 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [You Have 6 Years Until the U.S. Retirement System Begins to Break](https://www.biggerpockets.com/blog/on-the-market-485)
+  - Publicado: Thu, 10 Dec 2026 12:00:47 +0000
 - [2027 Could Be the Best Time to Start Investing in Real Estate (in Years)](https://www.biggerpockets.com/blog/real-estate-1367)
   - Publicado: Wed, 09 Dec 2026 12:00:52 +0000
 - [How to Become a Millionaire Through Real Estate (Starting with One Rental)](https://www.biggerpockets.com/blog/rookie-807)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Wed, 02 Dec 2026 12:00:26 +0000
 - [New Airbnb House Rules (What Changes for Hosts NOW)](https://www.biggerpockets.com/blog/rookie-804)
   - Publicado: Wed, 02 Dec 2026 12:00:15 +0000
-- [Zillow: The Housing Market Enters “Peak Despair” (Will 2027 Get Better?)](https://www.biggerpockets.com/blog/on-the-market-482)
-  - Publicado: Tue, 01 Dec 2026 12:00:00 +0000
