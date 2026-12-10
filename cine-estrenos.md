@@ -1,9 +1,27 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-09 15:04 UTC (9:15 AM AST)
+Actualizado: 2026-12-10 15:00 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [5 Movies To Watch If You Like The Polar Express](https://www.slashfilm.com/2341921/movies-like-the-polar-express/)
+  - Publicado: Thu, 10 Dec 2026 14:05:53 +0000
+- [A New Canon Mummy Comic Reveals What Happened To Rick And Evy Before The Sequel [Exclusive]](https://www.slashfilm.com/2341654/the-mummy-canon-comic-what-happened-rick-evy-before-sequel/)
+  - Publicado: Thu, 10 Dec 2026 14:00:00 +0000
+- [Netflix Adds A Nicolas Cage Horror Movie That's Among The Best Of The Decade](https://www.slashfilm.com/2341850/nicolas-cage-horror-movie-longlegs-streaming-netflix/)
+  - Publicado: Thu, 10 Dec 2026 12:37:48 +0000
+- [39 Years Later, Dirty Dancing's Most Famous Line Is Still The Greatest Romantic Movie Quote](https://www.slashfilm.com/2339868/dirty-dancing-most-famous-line-greatest-romantic-movie-quote/)
+  - Publicado: Thu, 10 Dec 2026 09:10:00 +0000
+- [The Murder Of JonBenét Ramsey Review: Netflix's True Crime Drama Feels Far Too Familiar](https://www.slashfilm.com/2339379/the-murder-of-jonbenet-ramsey-review-netflix/)
+  - Publicado: Thu, 10 Dec 2026 08:01:00 +0000
+- [Jason Statham's Action Thriller From The Director Of Greenland Is Prime Video's Biggest Streaming Hit](https://www.slashfilm.com/2341597/jason-statham-action-thriler-greenland-director-shelter-streaming-prime-video/)
+  - Publicado: Wed, 09 Dec 2026 22:20:30 +0000
+- [Does Dune: Part Three Have A Post-Credits Scene? A Spoiler-Free Guide](https://www.slashfilm.com/2333629/dune-part-three-post-credits-scene-guide/)
+  - Publicado: Wed, 09 Dec 2026 22:02:00 +0000
+- [Dune: Part Three Review: A Massive, Awe-Inspiring, Unsatisfying Conclusion](https://www.slashfilm.com/2341120/dune-part-three-review/)
+  - Publicado: Wed, 09 Dec 2026 22:00:00 +0000
+- [Jacob Elordi And Margaret Qualley's Sci-Fi Flop Is One Of Disney's Biggest Streaming Hits](https://www.slashfilm.com/2341203/jacob-elordi-margaret-qualley-sci-fi-flop-the-dog-stars-disney-streaming-hit/)
+  - Publicado: Wed, 09 Dec 2026 18:31:28 +0000
 - [Sonic The Hedgehog 4 Trailer: Amy (And Her Hammer) Finally Join The Series](https://www.slashfilm.com/2340651/sonic-the-hedgehog-4-trailer/)
   - Publicado: Wed, 09 Dec 2026 14:04:58 +0000
 - [The New Slayground Trailer Is A Perfect Taste Of Jeremy Saulnier's Next Movie – Right Down To The Song Choice](https://www.slashfilm.com/2340556/slayground-trailer-cory-michael-smith-jeremy-saulnier-movie/)
@@ -16,21 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Wed, 09 Dec 2026 12:16:30 +0000
 - [43 Years Later, Clint Eastwood's Dirty Harry Line Is Still The Coolest Movie Quote Ever](https://www.slashfilm.com/2337659/clint-eastwood-sudden-impact-line-coolest-movie-quote/)
   - Publicado: Wed, 09 Dec 2026 09:10:00 +0000
-- [Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn](https://www.slashfilm.com/2335945/zack-snyder-directorial-debut-horror-movie-james-gunn-dawn-of-the-dead/)
-  - Publicado: Wed, 09 Dec 2026 01:45:00 +0000
-- [Vanessa Kirby Explains How Sue Storm Has Changed From Fantastic Four: First Steps To Avengers: Doomsday](https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/)
-  - Publicado: Tue, 08 Dec 2026 22:18:55 +0000
-- [The Most Popular Movies, TV Shows And Actors Of 2026, According To IMDb](https://www.slashfilm.com/2340248/most-popular-movies-tv-shows-actors-2026-imdb/)
-  - Publicado: Tue, 08 Dec 2026 22:01:06 +0000
-- [Doctor Doom's Darkest Marvel Comics Tradition Could Change The MCU Forever](https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/)
-  - Publicado: Tue, 08 Dec 2026 22:00:00 +0000
-- [5 Best Movies And TV Shows Inspired By Frank Miller, Ranked](https://www.slashfilm.com/2340225/best-movies-tv-shows-inspired-by-frank-miller-ranked/)
-  - Publicado: Tue, 08 Dec 2026 21:38:55 +0000
-- [5 Best Frank Miller Comic Book Stories Of All Time, Ranked](https://www.slashfilm.com/2340157/frank-miller-best-comic-book-stories-ranked/)
-  - Publicado: Tue, 08 Dec 2026 20:58:03 +0000
-- [Frank Miller Wrote The Greatest Daredevil Story Of All Time](https://www.slashfilm.com/2339895/frank-miller-writer-greatest-daredevil-story-born-again/)
-  - Publicado: Tue, 08 Dec 2026 19:42:49 +0000
-- [Avengers: Doomsday Puts Steve Rogers' Best Friends In An 'Identity Crisis'](https://www.slashfilm.com/2339866/avengers-doomsday-steve-rogers-best-friends-identity-crisis/)
-  - Publicado: Tue, 08 Dec 2026 19:29:56 +0000
-- [Avengers: Doomsday Cast On What It's Like To Be Directed By The Russo Brothers](https://www.slashfilm.com/2339785/avengers-doomsday-cast-russo-brothers-direction-explained/)
-  - Publicado: Tue, 08 Dec 2026 18:49:17 +0000
