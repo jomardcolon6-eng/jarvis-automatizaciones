@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-09 15:47 UTC (10:15 AM AST)
+Actualizado: 2026-12-10 15:53 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027](https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/)
+  - Publicado: Thu, 10 Dec 2026 15:06:02 +0000
+- [Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock](https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/)
+  - Publicado: Thu, 10 Dec 2026 14:43:33 +0000
+- [Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina](https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/)
+  - Publicado: Thu, 10 Dec 2026 13:34:52 +0000
+- [Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more](https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/)
+  - Publicado: Thu, 10 Dec 2026 13:07:34 +0000
+- [Uber EV drivers can now fast-charge without leaving the app](https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/)
+  - Publicado: Thu, 10 Dec 2026 13:00:00 +0000
+- [Global EV sales hit a 2026 high as plug-in hybrids stumble](https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/)
+  - Publicado: Thu, 10 Dec 2026 00:01:00 +0000
+- [Volkswagen turned its compact electric SUV into a pint-sized minivan](https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/)
+  - Publicado: Wed, 09 Dec 2026 22:09:17 +0000
+- [Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes](https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/)
+  - Publicado: Wed, 09 Dec 2026 20:54:13 +0000
+- [EVE claims insane 100C battery cell that charges in 36 seconds](https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/)
+  - Publicado: Wed, 09 Dec 2026 20:30:05 +0000
+- [Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record](https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/)
+  - Publicado: Wed, 09 Dec 2026 19:34:08 +0000
+- [Velotric 70-mile Breeze 1 e-bike hits new $1,599 low, EcoFlow flash sale drops 800W alternator charger to new $209 low, more](https://electrek.co/2026/12/09/velotric-breeze-1-e-bike-ecoflow-flash-sale-800w-alternator-charger-more/)
+  - Publicado: Wed, 09 Dec 2026 19:00:00 +0000
+- [BYD’s new Tang SUV can launch a drone from its roof](https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/)
+  - Publicado: Wed, 09 Dec 2026 18:03:23 +0000
+- [Rivian unveils D2, its lidar-equipped Uber set to debut in 2028](https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/)
+  - Publicado: Wed, 09 Dec 2026 16:50:50 +0000
+- [Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD](https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/)
+  - Publicado: Wed, 09 Dec 2026 16:48:51 +0000
 - [Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery](https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/)
   - Publicado: Wed, 09 Dec 2026 15:35:20 +0000
-- [Hyundai gives the Santa Fe a sharp new look and high-tech interior [Images]](https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/)
-  - Publicado: Wed, 09 Dec 2026 15:15:52 +0000
-- [Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range](https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/)
-  - Publicado: Wed, 09 Dec 2026 14:31:25 +0000
-- [The country where a third of all motorcycles sold are electric](https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/)
-  - Publicado: Wed, 09 Dec 2026 14:29:00 +0000
-- [Woolworths goes green with 41 new electric delivery vans](https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/)
-  - Publicado: Wed, 09 Dec 2026 12:38:05 +0000
-- [E-bikes make great holiday gifts for teens, but here’s what parents should know first](https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/)
-  - Publicado: Wed, 09 Dec 2026 12:27:33 +0000
-- [Tesla’s 4680 battery chief exits as cells hold back vehicle production](https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/)
-  - Publicado: Wed, 09 Dec 2026 00:34:13 +0000
-- [Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y](https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/)
-  - Publicado: Tue, 08 Dec 2026 22:20:22 +0000
-- [Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y](https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/)
-  - Publicado: Tue, 08 Dec 2026 21:07:06 +0000
-- [IONNA brings discounted charging and Plug & Charge to Stellantis EVs](https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/)
-  - Publicado: Tue, 08 Dec 2026 20:14:14 +0000
-- [EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more](https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/)
-  - Publicado: Tue, 08 Dec 2026 19:00:00 +0000
-- [The Lexus TZ is on sale for under $65,000, but the long-range version costs more](https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/)
-  - Publicado: Tue, 08 Dec 2026 17:58:56 +0000
-- [StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected](https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/)
-  - Publicado: Tue, 08 Dec 2026 16:54:29 +0000
-- [Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X](https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/)
-  - Publicado: Tue, 08 Dec 2026 15:44:28 +0000
-- [Ferrari CEO says Luce’s launch colors led to the design backlash](https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/)
-  - Publicado: Tue, 08 Dec 2026 14:48:00 +0000
