@@ -1,7 +1,12 @@
-# Marketing y afiliados - 2026-12-09 12:37 AST
+# Marketing y afiliados - 2026-12-10 12:33 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [Probabilistic vs. deterministic AI: Why AI answers change](https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai)
+- [Lead generation challenges in the age of AI search](https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search)
+- [ChatGPT Ads explained: Targeting, budgeting, and creative](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
+- [What is an AI workflow builder, and how do you use one?](https://blog.hubspot.com/marketing/ai-workflow-builder)
+- [How to repurpose existing content for AEO](https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo)
 - [How to fix negative brand sentiment in AI: A playbook](https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai)
 - [AI agent integrations: How to connect, sync, and monitor](https://blog.hubspot.com/marketing/ai-agent-integrations)
 - [Keywords vs. prompts: Why they measure different things](https://blog.hubspot.com/marketing/keywords-vs-prompts)
@@ -12,8 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Conversational ads: What they are and how they work](https://blog.hubspot.com/marketing/conversational-ads)
 - [How to plan a marketing campaign with AI: Step by step](https://blog.hubspot.com/marketing/ai-campaign-planning)
 - [The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking](https://blog.hubspot.com/marketing/ai-fact-checking-for-writers)
-- [AEO content strategy: How we brief writers differently](https://blog.hubspot.com/marketing/aeo-content-strategy)
-- [CRM for political campaigns: Key terms and FAQs answered](https://blog.hubspot.com/marketing/crm-for-political-campaigns)
-- [AI search volatility: What it means for your traffic](https://blog.hubspot.com/marketing/ai-search-volatility)
-- [Claude Cowork skills: How they work and what to build](https://blog.hubspot.com/marketing/claude-cowork-skills)
-- [How to track your brand's visibility in AI search [2026]](https://blog.hubspot.com/marketing/brand-visibility-ai-search)
