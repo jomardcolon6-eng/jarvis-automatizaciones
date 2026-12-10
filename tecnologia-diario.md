@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-09 15:12 UTC (9:30 AM AST)
+Actualizado: 2026-12-10 15:15 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
-  - Publicado: Wed, 09 Dec 2026 14:30:00 +0000
-- [This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too](https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/)
-  - Publicado: Wed, 09 Dec 2026 14:00:00 +0000
-- [Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/)
-  - Publicado: Wed, 09 Dec 2026 14:00:00 +0000
-- [Spotify lays off 400 people as part of broad restructuring exercise](https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/)
-  - Publicado: Wed, 09 Dec 2026 12:15:01 +0000
-- [Reflection Robotics’ new model aims to one-shot electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
-  - Publicado: Wed, 09 Dec 2026 12:00:00 +0000
-- [Fusion startup Realta clears a key heat threshold on the road to a power plant](https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/)
-  - Publicado: Wed, 09 Dec 2026 10:00:00 +0000
-- [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
-  - Publicado: Tue, 08 Dec 2026 23:54:44 +0000
-- [Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
-  - Publicado: Tue, 08 Dec 2026 23:06:51 +0000
-- [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
-  - Publicado: Tue, 08 Dec 2026 22:54:27 +0000
-- [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
-  - Publicado: Tue, 08 Dec 2026 21:26:35 +0000
-- [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
-  - Publicado: Tue, 08 Dec 2026 21:20:00 +0000
-- [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
-  - Publicado: Tue, 08 Dec 2026 20:32:13 +0000
-- [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
-  - Publicado: Tue, 08 Dec 2026 20:08:46 +0000
-- [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
-  - Publicado: Tue, 08 Dec 2026 19:45:07 +0000
-- [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
-  - Publicado: Tue, 08 Dec 2026 18:04:02 +0000
+- [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+  - Publicado: Thu, 10 Dec 2026 14:58:02 +0000
+- [Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers](https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/)
+  - Publicado: Thu, 10 Dec 2026 14:00:00 +0000
+- [Government immigration systems around the world exposed millions of people’s passports and travel data](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
+  - Publicado: Thu, 10 Dec 2026 13:00:08 +0000
+- [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
+  - Publicado: Thu, 10 Dec 2026 13:00:00 +0000
+- [Uber launches EV charging features to get more drivers to go electric](https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/)
+  - Publicado: Thu, 10 Dec 2026 13:00:00 +0000
+- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+  - Publicado: Thu, 10 Dec 2026 02:00:00 +0000
+- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+  - Publicado: Thu, 10 Dec 2026 00:38:14 +0000
+- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+  - Publicado: Wed, 09 Dec 2026 22:26:39 +0000
+- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
+  - Publicado: Wed, 09 Dec 2026 22:19:32 +0000
+- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+  - Publicado: Wed, 09 Dec 2026 21:48:56 +0000
+- [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/)
+  - Publicado: Wed, 09 Dec 2026 21:43:58 +0000
+- [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
+  - Publicado: Wed, 09 Dec 2026 21:17:22 +0000
+- [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
+  - Publicado: Wed, 09 Dec 2026 20:53:13 +0000
+- [You might be able to get an iPhone Duo for the holidays after all](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
+  - Publicado: Wed, 09 Dec 2026 20:21:26 +0000
+- [AI’s Jevons paradox may be losing steam](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
+  - Publicado: Wed, 09 Dec 2026 20:04:30 +0000
