@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-10 15:15 UTC (9:30 AM AST)
+Actualizado: 2026-12-11 15:06 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
-  - Publicado: Thu, 10 Dec 2026 14:58:02 +0000
-- [Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers](https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/)
-  - Publicado: Thu, 10 Dec 2026 14:00:00 +0000
-- [Government immigration systems around the world exposed millions of people’s passports and travel data](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
-  - Publicado: Thu, 10 Dec 2026 13:00:08 +0000
-- [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
-  - Publicado: Thu, 10 Dec 2026 13:00:00 +0000
-- [Uber launches EV charging features to get more drivers to go electric](https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/)
-  - Publicado: Thu, 10 Dec 2026 13:00:00 +0000
-- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
-  - Publicado: Thu, 10 Dec 2026 02:00:00 +0000
-- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
-  - Publicado: Thu, 10 Dec 2026 00:38:14 +0000
-- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
-  - Publicado: Wed, 09 Dec 2026 22:26:39 +0000
-- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
-  - Publicado: Wed, 09 Dec 2026 22:19:32 +0000
-- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
-  - Publicado: Wed, 09 Dec 2026 21:48:56 +0000
-- [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/)
-  - Publicado: Wed, 09 Dec 2026 21:43:58 +0000
-- [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
-  - Publicado: Wed, 09 Dec 2026 21:17:22 +0000
-- [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
-  - Publicado: Wed, 09 Dec 2026 20:53:13 +0000
-- [You might be able to get an iPhone Duo for the holidays after all](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
-  - Publicado: Wed, 09 Dec 2026 20:21:26 +0000
-- [AI’s Jevons paradox may be losing steam](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
-  - Publicado: Wed, 09 Dec 2026 20:04:30 +0000
+- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
+  - Publicado: Fri, 11 Dec 2026 07:41:20 +0000
+- [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
+  - Publicado: Fri, 11 Dec 2026 06:13:00 +0000
+- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+  - Publicado: Fri, 11 Dec 2026 00:55:42 +0000
+- [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
+  - Publicado: Thu, 10 Dec 2026 23:08:36 +0000
+- [StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)
+  - Publicado: Thu, 10 Dec 2026 22:56:36 +0000
+- [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
+  - Publicado: Thu, 10 Dec 2026 22:26:15 +0000
+- [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
+  - Publicado: Thu, 10 Dec 2026 21:58:08 +0000
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
+  - Publicado: Thu, 10 Dec 2026 21:20:03 +0000
+- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+  - Publicado: Thu, 10 Dec 2026 21:14:59 +0000
+- [AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+  - Publicado: Thu, 10 Dec 2026 21:09:57 +0000
+- [FBI data breach exposed personal information of 100,000 people, lawmaker says](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
+  - Publicado: Thu, 10 Dec 2026 21:09:39 +0000
+- [Allstate’s website is down again, while agents complain of continued outages](https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/)
+  - Publicado: Thu, 10 Dec 2026 19:18:10 +0000
+- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+  - Publicado: Thu, 10 Dec 2026 18:49:39 +0000
+- [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)
+  - Publicado: Thu, 10 Dec 2026 17:00:00 +0000
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
+  - Publicado: Thu, 10 Dec 2026 16:39:55 +0000
