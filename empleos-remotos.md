@@ -1,4 +1,4 @@
-# Empleos remotos - 2026-12-10 10:49 AST
+# Empleos remotos - 2026-12-11 10:42 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
