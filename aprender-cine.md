@@ -1,7 +1,16 @@
-# Aprender cine - 2026-12-10 11:37 AST
+# Aprender cine - 2026-12-11 11:28 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Why Color Mode in Premiere Rethinks Lift, Gamma, Gain](https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain)
+- [10 Best Movies of 2026](https://nofilmschool.com/10-best-movies-of-2026)
+- [How 'DISC' Shot an Oscar-Contending Short in One Hotel Room](https://nofilmschool.com/blake-winston-rice-disc)
+- [Maxon’s Winter Release is Here With Improved 2D/3D Workflows and Upgrades for Autograph and Red Giant](https://nofilmschool.com/maxon-winter-2026-release)
+- [SmallHD’s PageOS Gets Boost With El Zone Support Updates and Other Upgrades](https://nofilmschool.com/smallhd-pageos-update-6-4-2)
+- [Wanna Be a RED-Head? This KOMODO-X Essentials Pack Gets a $2,000 Holiday Savings Discount](https://nofilmschool.com/red-komodo-x-essentials-pack)
+- [What Joe Wright's 'Pride & Prejudice' Camera Knew That Most Period Dramas Don't](https://nofilmschool.com/joe-wright-pride-prejudice-camera)
+- [A24 Drops Chilling First Teaser for Kyle Edward Ball’s 'The Land of Nod'](https://nofilmschool.com/the-land-of-nod-trailer)
+- [Read and Download the 2027 Oscar Screenplays](https://nofilmschool.com/2027-oscar-screenplays)
 - [How Costume Designer Lynn Ollie Used Color and Restraint to Build the Power Dynamics of Transplant](https://nofilmschool.com/costume-designer-lynn-ollie-transplant)
 - [Blackmagic RAW Player Gets Support for Panasonic SHX1, Sony FX6, and Apple Media Extensions](https://nofilmschool.com/blackmagic-raw-player-update-6-1)
 - [How Batman’s “Operating Table” Speech Cemented Frank Miller’s Darker Vision of the Hero](https://nofilmschool.com/frank-miller-batman-quote)
@@ -13,12 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [How to Stop a Script from Landing in Development Hell](https://nofilmschool.com/naked-gun-writers-development-hell)
 - [No Film School's Best Winter Holiday Deals of 2026](https://nofilmschool.com/winter-holiday-deals-2026)
 - [A Colorist Breaks Down the 'Star Wars: Starfighter' Trailer](https://nofilmschool.com/star-wars-starfighter-trailer-colorist)
-- [See What Made The 2026 Black List](https://nofilmschool.com/the-2026-black-list)
-- [A First Look at AfterParty, a New “Platform Prep” Video Application From the Creators of LumaFusion](https://nofilmschool.com/afterparty-lumatouch)
-- [“They Pull a Knife, You Pull a Gun”: Sean Connery's Unforgettable Lesson in 'The Untouchables'](https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun)
-- [How to Make an Easy, Cheap Rain Machine for Your Set](https://nofilmschool.com/diy-rain-machine-film)
-- [Another Fun Ultra-Wide Fisheye Lens is Here for Your Favorite APS-C Camera Systems](https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961)
-- [RØDE’s New Wireless Headphones are Looking to be a True Do-It-All Option for Content Creators](https://nofilmschool.com/rode-nth-50-wireless-headphones)
-- [The Fujifilm GFX ETERNA 55 Gets a Boost With Support for ProRemote App and Other Updates](https://nofilmschool.com/fujifilm-gfx-eterna-55-firmware-update-1-20)
-- [Using Cinematography to Capture a Person's Psychological Unraveling](https://nofilmschool.com/jonathan-mccormack-games-we-play)
-- [Watching Movies Didn't Make Tarantino a Filmmaker](https://nofilmschool.com/tarantino-failed-first-film-school)
