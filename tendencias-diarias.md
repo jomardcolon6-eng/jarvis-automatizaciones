@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-10
+# Tendencias diarias - 2026-12-11
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-10 (UTC)
+Actualizado: 2026-12-11 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-10 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>jack osbourne</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>byu cougars football</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 05:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxRZFlxCr4JMerOoYXuR3q-iOfXRDtqNLVFjz5-VGludU1mDyGsolLWsRfYis</ht:picture>
-			<ht:picture_source>People.com</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-o1RUc0GT58IRgtRB7gWTiROrZKOVJazrKtzA2CCKOZPipLC75JH_aI0FDk4</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Jack Osbourne Says His Daughter Maple, 4, Has Been ‘Crying’ at School About Her Late Grandpa Ozzy</ht:news_item_title>
+				<ht:news_item_title>CFP &apos;confident&apos; in BYU&apos;s field conditions for Dec. 18 playoff game vs. Indiana</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxRZFlxCr4JMerOoYXuR3q-iOfXRDtqNLVFjz5-VGludU1mDyGsolLWsRfYis</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-o1RUc0GT58IRgtRB7gWTiROrZKOVJazrKtzA2CCKOZPipLC75JH_aI0FDk4</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jack Osbourne Opens Up About the Quiet At-Home Side of Ozzy Osbourne—and How It Shaped His Life With 5 Girls</ht:news_item_title>
+				<ht:news_item_title>Heat lamps, an icy forecast and a CFP site visit put BYU’s field in the spotlight before Indiana game</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTjEeJpvB9L-Mk-l1tIONo1F5sAb3oozzXT18c_crvStuxcpTV_gFoevoUX-o</ht:news_item_picture>
-				<ht:news_item_source>Realtor.com</ht:news_item_source>
+				<ht:news_item_url>https://www.foxnews.com/outkick-sports/heat-lamps-icy-forecast-cfp-site-visit-put-byu-field-spotlight-before-indiana-game</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEebOrg7H7GJSKAFyhJ6plKUik0VcqYS_ympBRb44OuUwRu5Dh3PWh_KOd0rk</ht:news_item_picture>
+				<ht:news_item_source>Fox News</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jack Osbourne opens up about inheriting dad Ozzy&apos;s &apos;bad behaviour&apos;</ht:news_item_title>
+				<ht:news_item_title>CFP Issues Update on Field Conditions in Provo, Utah</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thenews.com.pk/latest/1427084-jack-osbourne-opens-up-about-inheriting-dad-ozzys-bad-behaviour</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtus0kmUJHX4EuwtPxEl5aosx675TaeqdpXTeY-ggbSQ7GqjqjiHGVVG4mzYk</ht:news_item_picture>
-				<ht:news_item_source>The News International</ht:news_item_source>
+				<ht:news_item_url>https://collegefootballplayoff.com/news/2026/12/10/byu-field-conditions-update</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfQsiX3dz3ao37yLB22oSiX8FVGK8j3yR8HHn98CLI0pDW8CpUl6W3SQ7P8PM</ht:news_item_picture>
+				<ht:news_item_source>College Football Playoff</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>essence festival 2027</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 05:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDOkuDT9fnPcr5FkOdo9eV9-uKP5KAxgYOBaEU9cvIuGwxtJ2fee17liTkWX8</ht:picture>
-			<ht:picture_source>WWLTV.com</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>This new festival will replace ESSENCE Fest in New Orleans in 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wwltv.com/article/entertainment/events/festivals/this-new-festival-will-replace-essence-fest-in-new-orleans-in-2027/289-8db10233-f2c1-4233-b25b-4ec80b9fac7d</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDOkuDT9fnPcr5FkOdo9eV9-uKP5KAxgYOBaEU9cvIuGwxtJ2fee17liTkWX8</ht:news_item_picture>
-				<ht:news_item_source>WWLTV.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>After leaving New Orleans, Essence Festival announces where it is headed for 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nola.com/news/essence-fest-new-city/article_d27e6241-0eb6-4eb4-b15b-24816e83a57f.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3BIGzJ_gbIWxuXojetp72FBDb2Rz_MCeVYSMhZ96b_-dSM9sElvJgqfwOTN0</ht:news_item_picture>
-				<ht:news_item_source>NOLA.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>New Orleans says Onyx Fest will replace the Essence Festival</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fox8live.com/2026/12/02/onyxfest-replaces-new-orleans-essence-fest/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5SYFgbPGD3BPnHmPVfJYlZzX7x1zwDKOuoFSZ7NG8RCZl3P_RLMW-iyExZLk</ht:news_item_picture>
-				<ht:news_item_source>FOX 8 Local First</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>keith hernandez</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWtwpNvWdin8KKVJXHzQ3wSfp50boVanowb4QtA2W5hOOvwU3eWddnh-JEuM</ht:picture>
-			<ht:picture_source>Yahoo Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>“Some Lies, Some Exaggerations”: Keith Hernandez Makes Eye-Opening Remark About SNY’s Mets Coverage</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/mlb/articles/lies-exaggerations-keith-hernandez-makes-035015136.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWtwpNvWdin8KKVJXHzQ3wSfp50boVanowb4QtA2W5hOOvwU3eWddnh-JEuM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Keith Hernandez talks Mets, Tarik Skubal, MLB lockout, stories from 1986</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://bvmsports.com/2026/12/08/keith-hernandez-talks-mets-tarik-skubal-mlb-lockout-stories-from-1986/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBtcb-LkLKeZgHAS2aABsFDQFgZZ1TsNpYt__6xCv2q8dZWDmZqRu0M-szT6A</ht:news_item_picture>
-				<ht:news_item_source>BVM Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Keith Hernandez Explains Mets Broadcast Humor During Blowouts</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://demokratis.co.id/en/hernandez-mets-broadcast-humor</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-xrpheG2yylH6_35LeH_AUBz4yueM_eDMM6zFHUp1RSH85Y3V2KTgsI090T4</ht:news_item_picture>
-				<ht:news_item_source>Demokratis.co.id</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>portal</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3tzGPC8aDOW6bBJyGYW8HQCs1EEkvYKpPjB2x0uKSMhZOB391Y2jvbP6_5U4</ht:picture>
-			<ht:picture_source>247Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>LSU WR Jayce Brown plans to enter NCAA Transfer Portal — and the dominoes are set to fall</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://247sports.com/college/lsu/article/lsu-tigers-football-wide-receiver-jayce-brown-enters-transfer-portal-lane-kiffin-dominoes-294157159/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3tzGPC8aDOW6bBJyGYW8HQCs1EEkvYKpPjB2x0uKSMhZOB391Y2jvbP6_5U4</ht:news_item_picture>
-				<ht:news_item_source>247Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Which LSU players are leaving Lane Kiffin&apos;s roster for the portal?</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.on3.com/teams/lsu-tigers/news/lsu-transfer-portal-tracker-which-tigers-are-leaving-kiffins-roster/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKtv5q5M_U76KGh0QeAinj3sxZam3mY7QIXKgnuN1EGZcKc69OlOJLLWp_6RU</ht:news_item_picture>
-				<ht:news_item_source>On3</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Intriguing potential Ohio State football transfer portal target just came about from the SEC</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://atozsports.com/college-football/ohio-state-buckeyes-news/intriguing-potential-ohio-state-football-transfer-portal-target-just-came-about-from-the-sec/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQahtUElqVXmd8Lv9jmthAQfNK6tkW73H9GG7OzDPdqtWlXXNzI7Uyd-8dsFpQ</ht:news_item_picture>
-				<ht:news_item_source>A to Z Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>jamie dimon</title>
+			<title>haitian neighbourhood trapped gang battle</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYNqHdhcQi8Ci20W-e30Wrpt9iUcKTicLf9RL3Zjioan2xrgBSlUcueO4X4uM</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmD3xjR-OiB2i3QU_fCgwQWLo1akw0AIRK0Blj1pnrxBuqwVH6Z94uRvIgWTU</ht:picture>
+			<ht:picture_source>Al Jazeera</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Jamie Dimon says JPMorgan’s outage was its own mistake—and warns the AI security rush will bring 10 times more errors</ht:news_item_title>
+				<ht:news_item_title>Battle against armed gangs leaves Haitian neighbourhood under siege</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-jpmorgan-outage-175626324.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYNqHdhcQi8Ci20W-e30Wrpt9iUcKTicLf9RL3Zjioan2xrgBSlUcueO4X4uM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
+				<ht:news_item_url>https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmD3xjR-OiB2i3QU_fCgwQWLo1akw0AIRK0Blj1pnrxBuqwVH6Z94uRvIgWTU</ht:news_item_picture>
+				<ht:news_item_source>Al Jazeera</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jamie Dimon on AI: ‘Buying a fire extinguisher from the arsonists’</ht:news_item_title>
+				<ht:news_item_title>Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf6c7jYuhxz1pvs6fcDM2-1Xcz_f1FMwl_DwvuCbtqd3qZAZ6Ki354LeqYIXI</ht:news_item_picture>
-				<ht:news_item_source>The Irish Times</ht:news_item_source>
+				<ht:news_item_url>https://apnews.com/article/haiti-carrefour-fleeing-krisla-gangs-el-salvador-c2727e9b081822b8e861b4d227416a71</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBMOOtFB17FOeca-2mGXWOb3e0S6p61SyN7FJICRAqjuyFMDETSrNLAUPWyb4</ht:news_item_picture>
+				<ht:news_item_source>AP News</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Big banks vow ‘unconstrained’ spending on cybersecurity</ht:news_item_title>
+				<ht:news_item_title>Carrefour residents continue fleeing gang violence as Haiti prepares relocation to Léogâne</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.americanbanker.com/news/big-banks-vow-unconstrained-spending-on-cybersecurity</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSELP3gKo-sJTY43C8zqzIlDOGRY4fbjNCkd6P6wuWaJRD2I16cdeWKR9XheJw</ht:news_item_picture>
-				<ht:news_item_source>American Banker</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>dadeschools</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRJvLsaqZnnKXtGDqYw2_sOMhwq5f8dqKIhjDQbcWH839_TbKNF-_iu12o108</ht:picture>
-			<ht:picture_source>NBC 6 South Florida</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Miami-Dade schools lost 88,000 students. Now they&apos;re considering employee buyouts</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcmiami.com/news/local/miami-dade-schools-lost-88000-students-now-theyre-considering-employee-buyouts/3897803/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRJvLsaqZnnKXtGDqYw2_sOMhwq5f8dqKIhjDQbcWH839_TbKNF-_iu12o108</ht:news_item_picture>
-				<ht:news_item_source>NBC 6 South Florida</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Miami-Dade schools consider ‘early retirement’ buyouts to save millions</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.miamiherald.com/news/local/education/article318472157.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqs0VqvXW0Jr4t9fuIkdFy3ccmK15-wJm2Jeubv2QTPVV8_U5b43ihiW9g8sA</ht:news_item_picture>
-				<ht:news_item_source>Miami Herald</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Miami-Dade County Public Schools proposes early retirement buyouts for teachers</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/miami/video/miami-dade-county-public-schools-proposes-early-retirement-buyouts-for-teachers/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKwEAklTbKhuEX1oBtEDFs-9EPJHdgmPusvy3QYwGMKY1cKViKelPMFhmtsgA</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
+				<ht:news_item_url>https://haitiantimes.com/2026/12/10/haiti-carrefour-residents-continue-fleeing-gangs-government-relocation-leogane/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYbr3U17wMe-6BLnnXoPNZSY5BMv4KqRthr98y5fsdhDDEQPL7-bRrLBYwWHA</ht:news_item_picture>
+				<ht:news_item_source>The Haitian Times</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>g20 summit 2026</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa3W_c5UpA5166e7qfsX4aVsa8VXu3JnDZID2hCjP-c48dqWHTtW4kO3wQ-RM</ht:picture>
-			<ht:picture_source>Sun Sentinel</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>70 miles of major South Florida highway to close for G20 summit</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sun-sentinel.com/2026/12/04/70-miles-of-major-south-florida-highway-to-close-for-g20-summit/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa3W_c5UpA5166e7qfsX4aVsa8VXu3JnDZID2hCjP-c48dqWHTtW4kO3wQ-RM</ht:news_item_picture>
-				<ht:news_item_source>Sun Sentinel</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Doral is hosting the G20 next week. Expect impacts to traffic, transit and schools</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.axios.com/local/miami/2026/12/10/doral-g20-traffic-schools-transit-security</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh_ZXSuzWpUvt1LPCtcKrdjcQpmtYCpFycXtl9tRS69bHZmfZzzyLbOv77veY</ht:news_item_picture>
-				<ht:news_item_source>Axios</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>All G20 Summit traffic impacts: See the road closures, detours in South Florida</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcmiami.com/g20-miami/all-g20-summit-traffic-impacts-see-the-road-closures-detours-in-south-florida/3898002/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC419cI3oP521C1xQDXNOAPEh9a6E2qx48CcKppGOoYo6r7nR5Hidjra_8LSQ</ht:news_item_picture>
-				<ht:news_item_source>NBC 6 South Florida</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>putin</title>
+			<title>jonas brothers</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8</ht:picture>
-			<ht:picture_source>CNN</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlbm2XOMebC6SW0-ENLuDMu11t8gakPcrPUnNHxP0aNIjhAzMgMQ9hxjRRxx0</ht:picture>
+			<ht:picture_source>KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Takeaways from Putin’s epic end-of-year press conference</ht:news_item_title>
+				<ht:news_item_title>Nebraska volleyball players join Jonas Brothers on ‘Hey Jonas!’ podcast</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDEJ6BgTaOznrGokeiaoMFB74N57uDcVY0V16T36YUmeiL1y6KRckC9BwJko8</ht:news_item_picture>
-				<ht:news_item_source>CNN</ht:news_item_source>
+				<ht:news_item_url>https://www.1011now.com/2026/12/09/nebraska-volleyball-players-join-jonas-brothers-hey-jonas-podcast/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlbm2XOMebC6SW0-ENLuDMu11t8gakPcrPUnNHxP0aNIjhAzMgMQ9hxjRRxx0</ht:news_item_picture>
+				<ht:news_item_source>KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Flaunting Russia’s Nuclear Might, Putin Warns Europe of Risks of Wider War</ht:news_item_title>
+				<ht:news_item_title>The Jonas Brothers are burning up for the Huskers. Will they be at Friday&apos;s match?</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLEY7bnIpi_nOc2w7QKT_3j3C_i1OXYdYD0PuUZyX34_b7UgbCNI-JegcaTY</ht:news_item_picture>
+				<ht:news_item_url>https://omaha.com/sports/huskers/volleyball/article_25725239-5a1b-55cf-81d3-0485e56f244f.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX9SwAD6k8xhy2H3dZLF5buhLZXMoMu-hfd6qvrXFf7gtayeDaFOl2NCeQMb0</ht:news_item_picture>
+				<ht:news_item_source>Omaha World-Herald</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Nebraska volleyball&apos;s NCAA Tournament run gets Jonas Brothers twist</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.usatoday.com/story/sports/college/volleyball/2026/12/09/nebraska-volleyball-ncaa-tournament-jonas-brothers/93147711007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3xWuOjThEcLNi7g73PjEE73BEc-wBndhk19LqnBR0JANGQPqCxsWTjQb9-i0</ht:news_item_picture>
+				<ht:news_item_source>USA Today</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kuwait drone strike wounded count</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 11 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUOBzhCsJi2w9hEQ2xIrpSbQ6HM_GedEcNsjFtUuhMNfv_9lgIfAkCMZKl4RA</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Senators Vent Frustration With the Iran War and Those Running It</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUOBzhCsJi2w9hEQ2xIrpSbQ6HM_GedEcNsjFtUuhMNfv_9lgIfAkCMZKl4RA</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live</ht:news_item_title>
+				<ht:news_item_title>Iranian attack that killed U.S. soldiers wounded more than previously known</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpU18Oe63t2KsqM8LcD5CpU_YxJWq8ppm5-5ckHGAKHG9hNZNB43p_iOw5V0</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAJ1-0pbNO2LKzy7Q44Kx2X4BH_wnbqAd2wninixscQmmbmY4sxbTdOzA78DE</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Cumberland crash Monday results in heavy damage and two drivers hospitalized</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://wgme.com/news/local/cumberland-crash-monday-results-in-heavy-damage-and-two-drivers-hospitalized</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD7C_K3mtYM8N2NrFT9_Hh1HPXFMXA7lrJz2tewFXtfYD0VncQ7rayvv4Ck10</ht:news_item_picture>
+				<ht:news_item_source>WGME</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>philadelphia phillies</title>
+			<title>dp world tour</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD0Cu3Rs981QBXprWNY6h_kDprN2HLJaHjOsdf2x0COCGdRBpXgGRDtxk92Ss</ht:picture>
-			<ht:picture_source>Inquirer.com</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwRwCbC9R_yXp6aULPjlVB_H18LYEW6Owb7BWYdS3M_hXBDIHw46Y6gNmiT3k</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Reliever free agent options, trade targets for the Phillies when the lockout ends</ht:news_item_title>
+				<ht:news_item_title>YouTube content creator Finch opens with 75 at Mauritius Open</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.inquirer.com/phillies/mlb-lockout-free-agency-trade-options-relievers-20261210.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD0Cu3Rs981QBXprWNY6h_kDprN2HLJaHjOsdf2x0COCGdRBpXgGRDtxk92Ss</ht:news_item_picture>
-				<ht:news_item_source>Inquirer.com</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/golf/story/_/id/50740599/youtube-content-creator-finch-opens-75-mauritius-open</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwRwCbC9R_yXp6aULPjlVB_H18LYEW6Owb7BWYdS3M_hXBDIHw46Y6gNmiT3k</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Philadelphia Phillies offseason snapshot: After a step back in 2026, what can the Phillies do to get over the hump in 2027?</ht:news_item_title>
+				<ht:news_item_title>YouTuber’s controversial pro-golf invite opens in ‘uncomfortable’ fashion</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/mlb/article/philadelphia-phillies-offseason-snapshot-after-a-step-back-in-2026-what-can-the-phillies-do-to-get-over-the-hump-in-2027-221119283.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoY2LQkLcTRKBWQEm0cwRWdQZbIWtAJCDQbcdej6UJkft57ZpwBHAxGNme3LM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://golf.com/news/youtuber-controversial-tour-invite-reality/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMAgMFe3z31cywQfNHUzDBM7xtadI7sUFSQPOxXDptskGCPQ_SVUuc9g0VOxY</ht:news_item_picture>
+				<ht:news_item_source>GOLF.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Why Pursuing Randy Arozarena After MLB Lockout Seems Unlikely for Phillies</ht:news_item_title>
+				<ht:news_item_title>DP World Tour: YouTube content creator Peter Finch struggles on debut at Mauritius Open after &apos;diabolical&apos; putting</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/mlb/phillies/onsi/why-pursuing-randy-arozarena-after-mlb-lockout-seems-unlikely-for-phillies</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnm4fXNGmfeqYw3m8fy6J2FXHcT76-bATVWdj0RRv_DLejhrI4OLdCr7lYsUY</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+				<ht:news_item_url>https://www.skysports.com/golf/news/13622263/dp-world-tour-youtube-content-creator-peter-finch-struggles-on-debut-at-mauritius-open-after-diabolical-putting</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbL6ly8-5WsHh8aEL_4imRVeNQM_KHB-Dykx-OQjBhLpgEjNmZqy3n1HhlAGg</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>eritrea</title>
+			<title>avengers doomsday disney+ special</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Thu, 10 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzh6g4_va4EmevSRWc3GDHAl9VkuoPDX0nc5bl9S4pgkg4Hwh2KStt3ATx0U</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
+			<pubDate>Fri, 11 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VPxsoBeM2mI2EHf2B0nN2BkG7J5s7S8fcDHJ9f1JfuRHcAsCXmHS4qIOcPw</ht:picture>
+			<ht:picture_source>What&apos;s On Disney Plus</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Eritrean nationals blocked from visiting UK</ht:news_item_title>
+				<ht:news_item_title>Marvel’s “Avengers: Doomsday” World Premiere To Stream On Disney+</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/news/articles/cw772ynrdl03o</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzh6g4_va4EmevSRWc3GDHAl9VkuoPDX0nc5bl9S4pgkg4Hwh2KStt3ATx0U</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
+				<ht:news_item_url>https://whatsondisneyplus.com/marvels-avengers-doomsday-world-premiere-to-stream-on-disney/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9VPxsoBeM2mI2EHf2B0nN2BkG7J5s7S8fcDHJ9f1JfuRHcAsCXmHS4qIOcPw</ht:news_item_picture>
+				<ht:news_item_source>What&apos;s On Disney Plus</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Home Office bans all Eritreans from visiting UK in unprecedented move</ht:news_item_title>
+				<ht:news_item_title>Marvel invites fans to Avengers: Doomsday’s December 14 premiere stream</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgOUPHIZjk1ihdK7U79xfEgCvqWEu_QwKre8NMF29Wfc6U8VpViosMlzGROvk</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://digg.com/entertainment/3bj6m2f1</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk28CSpJrEI11b8UdWle58zSAgzo-7ctpJIHfP2Decff_0S488SHkgVu-Rir0</ht:news_item_picture>
+				<ht:news_item_source>Digg</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Britain hits Eritrea with a sweeping visa ban over refused migrant returns</ht:news_item_title>
+				<ht:news_item_title>Where to Watch Avengers: Doomsday Online After it Leaves Theatres</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwXmEdflJhHtIbAaDQI5qF-Z_SG6Ss6OgtnMwF5UwbZ3DMx2RvO4xUIhX-yOc</ht:news_item_picture>
-				<ht:news_item_source>ABC News - Breaking News, Latest News and Videos</ht:news_item_source>
+				<ht:news_item_url>https://epicstream.com/article/where-to-watch-avengers-doomsday</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIpBLsaGPKt3Bwlaz58SLZDq5tqtNPckVn37Pu6128YT2Elo2B2P12of4DN1E</ht:news_item_picture>
+				<ht:news_item_source>Epicstream</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>nasa imap heliosphere observations</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 11 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStfMWDSXiNNXjSiuGNKETaP69Quf3woUDsYNPoN4tVI9MSbj93lkF_cKb8agI</ht:picture>
+			<ht:picture_source>NASA Science (.gov)</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>NASA’s IMAP Reveals New Structures at Solar System’s Edge</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStfMWDSXiNNXjSiuGNKETaP69Quf3woUDsYNPoN4tVI9MSbj93lkF_cKb8agI</ht:news_item_picture>
+				<ht:news_item_source>NASA Science (.gov)</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Astronomers have found something weird at the edge of our solar system</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsAoFWrI_OiyAnXh0uwMU1vVncwZRZJUB6VN_62UeD4eXggApj_KjWrqjT5o0</ht:news_item_picture>
+				<ht:news_item_source>New Scientist</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>NASA&apos;s IMAP Finds New Structures in the Windsock-Shaped Bubble That Helps Shield Our Solar System From Cosmic Rays</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.discovermagazine.com/nasa-s-imap-finds-new-structures-in-the-windsock-shaped-bubble-that-helps-shield-our-solar-system-from-cosmic-rays-50102</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQXjC6qwJkBVv8kN0XyI1F_lc4eC7dEZbK6Gz6vF9M6G2Q1JyD2aSUb3FPUE</ht:news_item_picture>
+				<ht:news_item_source>Discover Magazine</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>hemp</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 11 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIllZT7tAviQWR_l6ceOTVnkfC5DrTTLYmX_6y4iP-S7ui7pY65AgZ44F0PEk</ht:picture>
+			<ht:picture_source>NPR</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>A Federal THC ban is a buzzkill for customers and businesses</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIllZT7tAviQWR_l6ceOTVnkfC5DrTTLYmX_6y4iP-S7ui7pY65AgZ44F0PEk</ht:news_item_picture>
+				<ht:news_item_source>NPR</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>The federal hemp-THC ban is now in effect. Here’s what to know in Minnesota.</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mprnews.org/story/2026/12/11/federal-hemp-thc-ban-now-in-effect-what-to-know</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkLnGy7quJosHwOlTT-DnqPNTq68BZKpuQn9JBWM0eUcp8f0NMOBqnykKkJV0</ht:news_item_picture>
+				<ht:news_item_source>MPR News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Donald Trump reportedly ‘very frustrated’ as he teams up with Joe Rogan over hemp ban</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/news/politics/articles/donald-trump-reportedly-very-frustrated-124010443.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqJ7_SiO3mP-SO1mY-inr0KMKWa3TB6u157nAlcPXI0TH3RoTWFpv3WQTX63M</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>cuba</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 11 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Cuba Warns Trump of ‘Bloodbath’ If US Invades: ‘American Soldiers Will Die’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsweek.com/cuba-trump-bloodbath-us-invades-american-soldiers-die-12803937</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnJxBHCIxI7HXiAJqAIXKzhbW3KJSaJq57Fq7o0lKUNjbm1FK4A9E_Bn0kGVE</ht:news_item_picture>
+				<ht:news_item_source>Newsweek</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Decoding Conflicts: Cuba — Escalation in the Caribbean?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.dw.com/en/decoding-conflicts-cuba-escalation-in-the-caribbean/a-80199347</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJFjpXY0fYi6ZgSjzV1X2B-Z17_UpzrNdJHcFWQGcI5Om4l6eIF5yeGEzEdFE</ht:news_item_picture>
+				<ht:news_item_source>DW.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>voyager 1 resumes earth contact</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Fri, 11 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtnulrxT172_kxJRkKpDCu-ZJwxCntWRr_Fnghj2opSSclEYh8OinkemCbph4</ht:picture>
+			<ht:picture_source>CNN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Voyager 1 is sending data again, but its troubles are not over</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtnulrxT172_kxJRkKpDCu-ZJwxCntWRr_Fnghj2opSSclEYh8OinkemCbph4</ht:news_item_picture>
+				<ht:news_item_source>CNN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>NASA’s Voyager 1 Sending Data to Earth Again</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgdh7_Sa34seJPDObkyedwnkugxrx5ZO5W2zz76ewtf-4khA8SSu78jVzFM2w</ht:news_item_picture>
+				<ht:news_item_source>NASA Science (.gov)</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Voyager 1 glitch cuts off data 16 billion miles from Earth</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJG-uZNFs6QqLCGzyQWEnnr-NSZKIpTcvcVqICKXxl3yyX9OJ8HR7pWpBBOg8</ht:news_item_picture>
+				<ht:news_item_source>The Weather Channel</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
