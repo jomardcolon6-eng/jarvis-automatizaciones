@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-09
+# Música nueva - 2026-12-11
 
 Fuente: https://www.billboard.com/feed/
 
-- [Noah Kahan Gives Away the TV He Bought to Play ‘GTA VI’ on the Road to a Lucky Fan in Paris: ‘It’s Like a Very Okay TV’](https://www.billboard.com/music/pop/noah-kahan-gives-away-tv-gta-vi-fan-paris-1236400016/) - Wed, 09 Dec 2026 14:05:39 +0000
-- [JADE on Going Solo After Little Mix & ‘Angel of My Dreams’ Going Viral | On The Record](https://www.billboard.com/video/jade-solo-after-little-mix-angel-my-dreams-on-the-record/) - Wed, 09 Dec 2026 14:00:00 +0000
-- [Jesse Eisenberg Frets About Most Things, But He Thinks Golden Globe Best Original Song Rival Taylor Swift is the One Who’s ‘Worried’](https://www.billboard.com/music/awards/jesse-eisenberg-taylor-swift-worried-golden-globe-song-1236400002/) - Wed, 09 Dec 2026 13:38:47 +0000
-- [Fleetwood Mac Can’t Believe They’re All Back in Their Studio Together in First Look at ‘The Chain’ Documentary: Watch](https://www.billboard.com/music/rock/fleetwood-mac-reunite-studio-the-chain-documentary-watch-1236399983/) - Wed, 09 Dec 2026 12:58:29 +0000
-- [Australians Searched For a Taylor Swift Song More Than Any Other In 2026](https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975/) - Wed, 09 Dec 2026 11:05:11 +0000
-- [BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online](https://www.billboard.com/culture/product-recommendations/bts-suga-loop-limited-edition-earplugs-2026-shop-online-1236399403/) - Wed, 09 Dec 2026 11:00:00 +0000
-- [‘9 to 5,’ ‘Aladdin,’ ‘Moulin Rouge!’ & More Films Selected for the National Film Registry: Full List of 2026 Additions](https://www.billboard.com/lists/national-film-registry-2026-additions-full-list/) - Wed, 09 Dec 2026 10:00:00 +0000
-- [Backstreet Boys Add 20th Residency Date to The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup](https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/) - Wed, 09 Dec 2026 09:58:00 +0000
-- [The Tullamarines Sign Global Deal With Dew Process](https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/) - Wed, 09 Dec 2026 07:36:02 +0000
-- [Michael Harrison Appointed President of Asia Touring For AEG Presents](https://www.billboard.com/pro/michael-harrison-president-asia-touring-aeg-presents/) - Wed, 09 Dec 2026 05:30:59 +0000
+- [A&R Exec Derrick Aroh to Lead Creative Strategy at Def Jam: Sources](https://www.billboard.com/pro/def-jam-hires-ar-exec-derrick-aroh-lead-creative-strategy/) - Fri, 11 Dec 2026 14:00:00 +0000
+- [JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’](https://www.billboard.com/culture/lifestyle/jojo-siwa-timeline-talks-chris-hughes-break-up-first-time-1236403379/) - Fri, 11 Dec 2026 13:56:34 +0000
+- [Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc](https://www.billboard.com/culture/tv-film/colin-farrell-praise-taylor-swift-did-solid-licensing-song-1236403319/) - Fri, 11 Dec 2026 13:05:14 +0000
+- [2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade](https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/) - Fri, 11 Dec 2026 08:00:00 +0000
+- [Glastonbury Festival’s Michael Eavis Honored by U.K.’s Music Publishers Association](https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/) - Fri, 11 Dec 2026 07:26:21 +0000
+- [John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’](https://www.billboard.com/music/music-news/john-mayer-mourns-death-father-richard-mayer-1236403010/) - Fri, 11 Dec 2026 07:21:06 +0000
+- [Olivia Rodrigo Extends Chart Reign In Australia With ‘You Seem Pretty Sad’](https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/) - Fri, 11 Dec 2026 06:30:02 +0000
+- [Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide](https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/) - Fri, 11 Dec 2026 06:11:38 +0000
+- [‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List](https://www.billboard.com/music/awards/2026-game-awards-full-nominations-list-winners-list-1236402883/) - Fri, 11 Dec 2026 06:09:41 +0000
+- [Lady Gaga Wants to ‘Change The World’ In ‘The Witcher 4’ Game Trailer: Watch](https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/) - Fri, 11 Dec 2026 05:38:44 +0000
