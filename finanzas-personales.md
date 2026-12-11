@@ -1,9 +1,15 @@
 # Finanzas personales
 
-Actualizado: 2026-12-10 13:07 UTC (7:30 AM AST)
+Actualizado: 2026-12-11 12:57 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [Buy Now, Pay Later for Healthcare: How to Choose the Right Pay-Over-Time Option For You](https://www.nerdwallet.com/credit-cards/learn/bnpl-healthcare-how-to-choose)
+  - Publicado: Fri, 11 Dec 2026 02:42:42 +0000
+- [Here’s How to Sidestep Common Holiday Scams](https://www.nerdwallet.com/finance/news/common-holiday-scams)
+  - Publicado: Thu, 10 Dec 2026 15:00:19 +0000
+- [Mortgage Rates Today, Thursday, December 10: Noticeably Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-10-2026)
+  - Publicado: Thu, 10 Dec 2026 14:46:24 +0000
 - [New eBay Credit Card Earns Up to 5% Back on Purchases, With No Annual Fee](https://www.nerdwallet.com/credit-cards/news/ebay-launches-new-credit-card)
   - Publicado: Thu, 10 Dec 2026 01:58:02 +0000
 - [What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?](https://www.nerdwallet.com/mortgages/news/fed-hike-mortgage-rates-12-09-26)
@@ -18,9 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Tue, 08 Dec 2026 22:46:00 +0000
 - [Should You Shift Your Bill Due Dates? Plus, More December Money Questions](https://www.nerdwallet.com/finance/news/december-money-questions)
   - Publicado: Tue, 08 Dec 2026 22:32:18 +0000
-- [These Centurion Lounges Have Standout Amenities](https://www.nerdwallet.com/travel/learn/centurion-lounge-amenities)
-  - Publicado: Tue, 08 Dec 2026 18:09:34 +0000
-- [What Is Airbnb Luxe?](https://www.nerdwallet.com/travel/learn/airbnb-luxe)
-  - Publicado: Tue, 08 Dec 2026 18:07:30 +0000
-- [Mortgage Rates Today, Tuesday, December 8: Moving Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-tuesday-december-8-2026)
-  - Publicado: Tue, 08 Dec 2026 14:29:29 +0000
