@@ -1,6 +1,6 @@
 # Postres para vender diario
 
-Actualizado: 2026-12-11 13:00 UTC (7:45 AM AST)
+Actualizado: 2026-12-12 12:38 UTC (7:45 AM AST)
 
 Fuente: Sally's Baking Addiction — https://sallysbakingaddiction.com/feed/
 
