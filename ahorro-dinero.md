@@ -1,7 +1,8 @@
-# Ahorro dinero - 2026-12-11
+# Ahorro dinero - 2026-12-12
 
 Fuente: https://www.nerdwallet.com/blog/feed/
 
+- [These 15 Restaurants Are Offering Delicious December Deals](https://www.nerdwallet.com/finance/news/december-restaurant-deals) - Fri, 11 Dec 2026 21:37:57 +0000
 - [Mortgage Rates Today, Friday, December 11: Heading Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-11-2026) - Fri, 11 Dec 2026 14:53:12 +0000
 - [Buy Now, Pay Later for Healthcare: How to Choose the Right Pay-Over-Time Option For You](https://www.nerdwallet.com/credit-cards/learn/bnpl-healthcare-how-to-choose) - Fri, 11 Dec 2026 02:42:42 +0000
 - [Here’s How to Sidestep Common Holiday Scams](https://www.nerdwallet.com/finance/news/common-holiday-scams) - Thu, 10 Dec 2026 15:00:19 +0000
@@ -11,4 +12,3 @@ Fuente: https://www.nerdwallet.com/blog/feed/
 - [Capital One, Discover Student Credit Cards Launch New Bonus Offers](https://www.nerdwallet.com/credit-cards/news/capital-one-discover-student-credit-cards-bonus-offers-december-2026) - Wed, 09 Dec 2026 17:17:47 +0000
 - [USAA Savings Interest Rate](https://www.nerdwallet.com/banking/learn/usaa-savings-account-interest-rate) - Wed, 09 Dec 2026 16:07:56 +0000
 - [Mortgage Rates Today, Wednesday, December 9: A Little Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-9-2026) - Wed, 09 Dec 2026 14:17:18 +0000
-- [My First Flight With My Baby: What Worked (and What Didn’t)](https://www.nerdwallet.com/travel/learn/flying-baby-first-time) - Tue, 08 Dec 2026 22:46:00 +0000
