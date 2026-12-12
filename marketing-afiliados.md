@@ -1,4 +1,4 @@
-# Marketing y afiliados - 2026-12-11 12:27 AST
+# Marketing y afiliados - 2026-12-12 11:54 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
