@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-11 14:56 UTC (9:15 AM AST)
+Actualizado: 2026-12-12 14:36 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [The Most Disgusting Character Will Ferrell Ever Played (According To His Wife)](https://www.slashfilm.com/2336899/will-ferrell-most-disgusting-character-wife-eastbound-and-down/)
+  - Publicado: Sat, 12 Dec 2026 14:00:00 +0000
+- [Mark Wahlberg's Crime Thriller Flop Is Officially Paramount+'s Biggest Streaming Hit](https://www.slashfilm.com/2343894/mark-wahlberg-crime-thriller-flop-by-any-means-streaming-paramount-plus/)
+  - Publicado: Sat, 12 Dec 2026 13:00:00 +0000
+- [Two Star Trek Veterans Were Behind A Forgotten Stephen King Remake That Critics Hated](https://www.slashfilm.com/2344128/star-trek-veterans-stephen-king-remake-critics-hated-carrie-2002-movie/)
+  - Publicado: Sat, 12 Dec 2026 12:45:00 +0000
+- [15 Best Movies Of 2026, Ranked](https://www.slashfilm.com/2343145/best-movies-2026-ranked/)
+  - Publicado: Sat, 12 Dec 2026 12:00:00 +0000
+- [39 Years Later, Gordon Gekko's Wall Street Line Is Still The Greatest Quote On Money](https://www.slashfilm.com/2337705/gordon-gekko-wall-street-line-greatest-quote-money/)
+  - Publicado: Sat, 12 Dec 2026 09:10:00 +0000
+- [Danny Boyle's Ink Makes A Controversial AI Decision That Could Overshadow The Movie](https://www.slashfilm.com/2344237/danny-boyle-ink-controversial-ai-decision-margaret-thatcher/)
+  - Publicado: Sat, 12 Dec 2026 02:40:11 +0000
+- [5 Best New Movies And Shows To Stream This Weekend On Netflix, Prime Video, HBO Max, And More (December 11-13)](https://www.slashfilm.com/2343201/best-movies-tv-shows-streaming-netflix-prime-video-hbo-max-december-11-13-weekend/)
+  - Publicado: Fri, 11 Dec 2026 23:00:00 +0000
+- [Anson Mount's R-Rated Batman Movie Is Officially HBO Max's Biggest Streaming Hit](https://www.slashfilm.com/2344023/anson-mount-r-rated-batman-movie-knightfall-part-1-streaming-hbo-max/)
+  - Publicado: Fri, 11 Dec 2026 20:56:56 +0000
+- [Spider-Man: Brand New Day VFX Supervisor Explains Why Modern CGI Looks Worse](https://www.slashfilm.com/2343922/avengers-doomsday-vfx-supervisor-why-modern-cgi-worse/)
+  - Publicado: Fri, 11 Dec 2026 19:51:25 +0000
+- [Paper Tiger: How To Watch Adam Driver's Crime Thriller At Home](https://www.slashfilm.com/2343813/how-watch-adam-driver-crime-thriller-paper-tiger-home/)
+  - Publicado: Fri, 11 Dec 2026 18:56:32 +0000
+- [James Cameron Officially Confirms Avatar 4's Future (And Fans Won't Be Happy)](https://www.slashfilm.com/2343726/james-cameron-avatar-4-future-official-confirmation/)
+  - Publicado: Fri, 11 Dec 2026 18:19:45 +0000
+- [Fallout Season 3 First Look Video Officially Reveals Liberty Prime](https://www.slashfilm.com/2343657/fallout-season-3-first-look-video-liberty-prime/)
+  - Publicado: Fri, 11 Dec 2026 17:48:20 +0000
 - [In Waves Director Had One Major Fear About Making The Animated Movie [Exclusive]](https://www.slashfilm.com/2341632/in-waves-director-phuong-mai-nguyen-fear-animated-movie/)
   - Publicado: Fri, 11 Dec 2026 13:00:00 +0000
 - [34 Years Later, Jack Nicholson's A Few Good Men Line Remains The Greatest Courtroom Quote](https://www.slashfilm.com/2342683/jack-nicholson-a-few-good-men-line-greatest-courtroom-quote/)
   - Publicado: Fri, 11 Dec 2026 09:10:00 +0000
 - [The Land Of Nod Trailer Reveals What Might Be The Scariest Movie Of 2027](https://www.slashfilm.com/2342938/the-land-of-nod-trailer-2027-scariest-movie/)
   - Publicado: Thu, 10 Dec 2026 23:22:26 +0000
-- [RDJ's Rumored Avengers: Doomsday Feud With Simu Liu And Ryan Reynolds, Explained](https://www.slashfilm.com/2342609/robert-downey-jr-avengers-doomsday-feud-simu-liu-ryan-reynolds-explained/)
-  - Publicado: Thu, 10 Dec 2026 19:49:57 +0000
-- [Everything New On Netflix In January 2027: Full List Of Movies & TV Shows](https://www.slashfilm.com/2342557/new-netflix-movies-tv-shows-january-2027/)
-  - Publicado: Thu, 10 Dec 2026 19:22:26 +0000
-- [Dune: Part Three's Rotten Tomatoes Score Is The Lowest In The Series](https://www.slashfilm.com/2342286/dune-part-three-rotten-tomatoes-score-lowest-series/)
-  - Publicado: Thu, 10 Dec 2026 17:10:19 +0000
-- [Last-Minute Avengers: Doomsday Casting Seemingly Confirms New Young Avengers Team](https://www.slashfilm.com/2342229/avengers-doomsday-cast-iman-vellani-ms-marvel-new-avengers-team/)
-  - Publicado: Thu, 10 Dec 2026 16:44:09 +0000
-- [Avengers: Doomsday Soundtrack Titles May Have Revealed Major Spoilers](https://www.slashfilm.com/2342153/avengers-doomsday-soundtrack-titles-spoilers/)
-  - Publicado: Thu, 10 Dec 2026 16:12:41 +0000
-- [How To Train Your Dragon 2 Trailer: The Live-Action Trilogy Reaches The Middle Chapter](https://www.slashfilm.com/2342151/how-to-train-your-dragon-2-trailer/)
-  - Publicado: Thu, 10 Dec 2026 16:12:06 +0000
-- [Fangoria's New Horror Movie Leads The Titles We're Most Excited To See At Sundance 2027](https://www.slashfilm.com/2342141/fangoria-horror-movie-sitora-most-exciting-sundance-2027-titles/)
-  - Publicado: Thu, 10 Dec 2026 16:06:32 +0000
-- [A Knight Of The Seven Kingdoms Season 2 Trailer Reveals First Look At Lady Rohanne Webber](https://www.slashfilm.com/2342138/a-knight-of-the-seven-kingdom-season-2-trailer-lady-rohanne-webber/)
-  - Publicado: Thu, 10 Dec 2026 16:05:30 +0000
-- [5 Movies To Watch If You Like The Polar Express](https://www.slashfilm.com/2341921/movies-like-the-polar-express/)
-  - Publicado: Thu, 10 Dec 2026 14:05:53 +0000
-- [A New Canon Mummy Comic From Skybound/Image Reveals What Happened To Rick And Evy Before The Sequel [Exclusive]](https://www.slashfilm.com/2341654/the-mummy-canon-comic-what-happened-rick-evy-before-sequel/)
-  - Publicado: Thu, 10 Dec 2026 14:00:00 +0000
-- [Netflix Adds A Nicolas Cage Horror Movie That's Among The Best Of The Decade](https://www.slashfilm.com/2341850/nicolas-cage-horror-movie-longlegs-streaming-netflix/)
-  - Publicado: Thu, 10 Dec 2026 12:37:48 +0000
-- [39 Years Later, Dirty Dancing's Most Famous Line Is Still The Greatest Romantic Movie Quote](https://www.slashfilm.com/2339868/dirty-dancing-most-famous-line-greatest-romantic-movie-quote/)
-  - Publicado: Thu, 10 Dec 2026 09:10:00 +0000
