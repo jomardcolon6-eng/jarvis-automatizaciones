@@ -1,36 +1,36 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-11 17:45 UTC (12:15 PM AST)
+Actualizado: 2026-12-12 17:19 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [I booked business class on Air France, so how did I end up on an airline you've likely never heard of?](https://thepointsguy.com/reviews/air-baltic-wet-lease/)
+  - Publicado: 2026-12-12T17:00:01.000Z
+- [Your guide to Upside: Get money back on gas, groceries and more](https://thepointsguy.com/loyalty-programs/upside-cashback-app-guide/)
+  - Publicado: 2026-12-12T15:00:22.000Z
+- [United launches historic nonstop Hokkaido service, linking US with Japan's top ski destination](https://thepointsguy.com/news/united-airlines-sapporo-japan-san-francisco-inaugural-flight/)
+  - Publicado: 2026-12-12T14:05:03.000Z
+- [Why I'd get the Amex Platinum before January 1](https://thepointsguy.com/credit-cards/best-time-to-get-amex-platinum/)
+  - Publicado: 2026-12-12T14:00:11.000Z
+- [TPG Exclusive: This new Hilton resort has Hawaii's longest stretch of oceanfront golfing — and an on-site bird expert](https://thepointsguy.com/hotel/reviews/hale-hokuala-kauai-curio-collection-by-hilton/)
+  - Publicado: 2026-12-11T23:30:34.000Z
+- [JetBlue’s new first class is now flying, 39 routes planned by May](https://thepointsguy.com/news/jetblue-bluefirst-first-class-now-flying/)
+  - Publicado: 2026-12-11T23:00:28.000Z
+- [American Express Gold Card review: Best card for foodies](https://thepointsguy.com/credit-cards/reviews/amex-gold-card-review/)
+  - Publicado: 2026-12-11T22:00:25.000Z
+- [Deal alert: Points and miles travel deals for December 2026](https://thepointsguy.com/deals/points-and-miles-travel-deals/)
+  - Publicado: 2026-12-11T21:35:10.000Z
+- [United MileagePlus program: How to redeem miles for flights, hotels and more](https://thepointsguy.com/loyalty-programs/how-to-redeem-miles-united-mileageplus/)
+  - Publicado: 2026-12-11T21:00:05.000Z
+- [Check if you're eligible for as high as 300,000 points with the American Express Business Platinum](https://thepointsguy.com/credit-cards/amex-business-platinum-current-offer/)
+  - Publicado: 2026-12-11T20:00:46.000Z
+- [Check your offer: Save up to $30 on Amazon purchases using just 125 Citi points](https://thepointsguy.com/news/amazon-discount-citi-thankyou-rewards/)
+  - Publicado: 2026-12-11T19:30:15.000Z
+- [JetBlue baggage fees and how to avoid paying them](https://thepointsguy.com/airline/jetblue-baggage-fees/)
+  - Publicado: 2026-12-11T19:00:08.000Z
+- [Best airport lounge access credit cards: 4 picks for frequent flyers](https://thepointsguy.com/credit-cards/best-rewards-credit-cards-for-lounge-access/)
+  - Publicado: 2026-12-11T18:00:32.000Z
+- [Air Canada sets debut date for new business-class suites on Boeing 787-10](https://thepointsguy.com/news/air-canada-boeing-787-10-dreamliner-singnature-suites-business-class-debut/)
+  - Publicado: 2026-12-11T17:21:26.000Z
 - [Earn 75,000 bonus miles with Capital One Venture X's current welcome offer](https://thepointsguy.com/credit-cards/capital-one-venture-x/)
   - Publicado: 2026-12-11T16:00:31.000Z
-- [6 surprisingly good reasons you might want to add an authorized user to your Bilt Card](https://thepointsguy.com/credit-cards/bilt-authorized-user-benefits/)
-  - Publicado: 2026-12-11T14:30:47.000Z
-- [Q4 Amex Platinum credits expire soon — here's how to use them](https://thepointsguy.com/credit-cards/amex-platinum-use-credits-before-end-quarter/)
-  - Publicado: 2026-12-11T14:00:44.000Z
-- [Points and miles sweet spots we’ve lost in recent years — and what to book instead](https://thepointsguy.com/loyalty-programs/points-miles-sweet-spots-lost/)
-  - Publicado: 2026-12-11T13:00:08.000Z
-- [Unlock over $2,000 in value with this Capital One Spark Cash Plus bonus offer](https://thepointsguy.com/credit-cards/capital-one-spark-current-offers/)
-  - Publicado: 2026-12-10T19:00:14.000Z
-- [Why I rebooked almost all my remaining stays this year to reach Hyatt’s 100-night milestone](https://thepointsguy.com/loyalty-programs/hyatt-100-night-milestone/)
-  - Publicado: 2026-12-10T18:00:32.000Z
-- [Chase Sapphire Preferred bonus: Earn 75,000 points with this beginner-friendly travel card](https://thepointsguy.com/credit-cards/chase-sapphire-preferred-current-offer/)
-  - Publicado: 2026-12-10T17:30:56.000Z
-- [Another ocean cruise brand is getting into river cruising](https://thepointsguy.com/cruise/azamara-river-cruises-launch/)
-  - Publicado: 2026-12-10T17:00:53.000Z
-- [Every student studying abroad needs one of these credit cards](https://thepointsguy.com/credit-cards/best-credit-cards-studying-abroad/)
-  - Publicado: 2026-12-10T16:00:49.000Z
-- [How Blacklane can give you the gift of seamless holiday travel this year](https://thepointsguy.com/travel/blacklane-for-holiday-travel/)
-  - Publicado: 2026-12-10T15:30:39.000Z
-- [Which AAdvantage card is right for you? Here are 3 options you should consider](https://thepointsguy.com/credit-cards/which-aadvantage-card-is-right-for-you/)
-  - Publicado: 2026-12-10T15:00:12.000Z
-- [7 of the best airline sweet spots to redeem your points and miles](https://thepointsguy.com/loyalty-programs/airline-award-chart-sweet-spots/)
-  - Publicado: 2026-12-10T14:30:58.000Z
-- [Bilt adds Miles & More transfers, loyalty-eligible hotel rates and more](https://thepointsguy.com/news/bilt-miles-more-transfer-partner-travel-updates/)
-  - Publicado: 2026-12-10T14:30:34.000Z
-- [Hyatt expands another airline partnership, allowing for double-dipping and a potential status shortcut](https://thepointsguy.com/news/hyatt-etihad-partnership/)
-  - Publicado: 2026-12-10T14:00:26.000Z
-- [You can now book this stunning private island resort in the Dominican Republic with Hyatt points](https://thepointsguy.com/news/hyatt-cayo-levantado-private-island-resort/)
-  - Publicado: 2026-12-10T13:30:10.000Z
