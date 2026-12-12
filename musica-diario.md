@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-11
+# Música diaria - 2026-12-12
 
 Fuente: https://www.billboard.com/feed/
 
-- [UTA’s Toni Wallace on Bad Bunny & Karol G’s Biggest Brand Moments & How to Build Longevity](https://www.billboard.com/pro/uta-toni-wallace-brand-partnerships-bad-bunny-karol-g/) - Fri, 11 Dec 2026 16:10:12 +0000
-- [Op-Ed: Why ‘Choosin’ Texas’ May Not Be A Charts Outlier For Long](https://www.billboard.com/pro/ella-langley-choosin-texas-hot-100-megahit-op-ed/) - Fri, 11 Dec 2026 16:06:15 +0000
-- [How Jamie MacDonald Overcame the Odds to Help Lead a New Era of Christian Music: ‘Now Everything Feels Wide-Open’](https://www.billboard.com/music/features/jamie-macdonald-christian-music-tour-background-fans-1236399240/) - Fri, 11 Dec 2026 16:05:50 +0000
-- [Ryan Fitzpatrick Got a Stern Talking to From Tom Hanks About His Unfortunate Sartorial Choice at Taylor Swift/Travis Kelce Wedding](https://www.billboard.com/culture/lifestyle/ryan-fitzpatrick-tom-hanks-hat-taylor-swift-kelce-wedding-1236403458/) - Fri, 11 Dec 2026 15:34:35 +0000
-- [Almost Two Decades After His Death, Michael Jackson’s Brand Is Stronger Than Ever: ‘It’s Been a Concerted Effort’](https://www.billboard.com/music/pop/michael-jackson-biopic-brand-commercial-resurgence-1236398821/) - Fri, 11 Dec 2026 15:13:36 +0000
-- [No Doubt’s ‘Rock Steady’ Turns 25: Every Song Ranked From Worst to Best](https://www.billboard.com/lists/no-doubt-rock-steady-songs-ranked-best/) - Fri, 11 Dec 2026 15:00:00 +0000
-- [A&R Exec Derrick Aroh to Lead Creative Strategy at Def Jam: Sources](https://www.billboard.com/pro/def-jam-hires-ar-exec-derrick-aroh-lead-creative-strategy/) - Fri, 11 Dec 2026 14:00:00 +0000
-- [JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’](https://www.billboard.com/culture/lifestyle/jojo-siwa-timeline-talks-chris-hughes-break-up-first-time-1236403379/) - Fri, 11 Dec 2026 13:56:34 +0000
-- [Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc](https://www.billboard.com/culture/tv-film/colin-farrell-praise-taylor-swift-did-solid-licensing-song-1236403319/) - Fri, 11 Dec 2026 13:05:14 +0000
-- [2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade](https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/) - Fri, 11 Dec 2026 08:00:00 +0000
+- [Here’s Where to Watch WWE Wrestlepalooza 2026 Live Online Free](https://www.billboard.com/culture/product-recommendations/wwe-wrestlepalooza-2026-watch-livestream-online-free-1236403826/) - Sat, 12 Dec 2026 09:00:00 +0000
+- [Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert](https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/) - Sat, 12 Dec 2026 05:58:20 +0000
+- [Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’](https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/) - Sat, 12 Dec 2026 02:29:45 +0000
+- [8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary](https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/) - Sat, 12 Dec 2026 00:18:11 +0000
+- [The 15 Best Last-Minute Holiday Gifts for Kids to Shop Online, Starting at $20](https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-kids-2026-buy-shop-online-1236400415/) - Fri, 11 Dec 2026 23:52:43 +0000
+- [D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It](https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/) - Fri, 11 Dec 2026 23:16:23 +0000
+- [TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event](https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/) - Fri, 11 Dec 2026 22:50:47 +0000
+- [U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online](https://www.billboard.com/culture/product-recommendations/u2-2027-the-greatest-show-on-earth-tour-tickets-shop-online-1236403516/) - Fri, 11 Dec 2026 22:37:25 +0000
+- [UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs](https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/) - Fri, 11 Dec 2026 22:05:30 +0000
+- [What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News](https://www.billboard.com/video/what-is-no-1-song-on-the-billboard-hot-100-year-end-chart/) - Fri, 11 Dec 2026 22:04:47 +0000
