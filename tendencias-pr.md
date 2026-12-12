@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-11 13:58 AST
+# Tendencias en Puerto Rico - 2026-12-12 13:31 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [maldivas ciclon](https://trends.google.com/trending/rss?geo=PR)
-- [gas natural](https://trends.google.com/trending/rss?geo=PR)
-- [cuba](https://trends.google.com/trending/rss?geo=PR)
-- [maldivas](https://trends.google.com/trending/rss?geo=PR)
-- [luma energy](https://trends.google.com/trending/rss?geo=PR)
-- [punch](https://trends.google.com/trending/rss?geo=PR)
-- [jazz - lakers](https://trends.google.com/trending/rss?geo=PR)
-- [nba](https://trends.google.com/trending/rss?geo=PR)
-- [manni l perez](https://trends.google.com/trending/rss?geo=PR)
-- [nuggets - warriors](https://trends.google.com/trending/rss?geo=PR)
+- [málaga vs barcelona](https://trends.google.com/trending/rss?geo=PR)
+- [jubilación](https://trends.google.com/trending/rss?geo=PR)
+- [el vocero](https://trends.google.com/trending/rss?geo=PR)
+- [tyson fury](https://trends.google.com/trending/rss?geo=PR)
+- [fury vs joshua](https://trends.google.com/trending/rss?geo=PR)
+- [spurs - celtics](https://trends.google.com/trending/rss?geo=PR)
+- [ethel caterham](https://trends.google.com/trending/rss?geo=PR)
+- [nolan arenado](https://trends.google.com/trending/rss?geo=PR)
+- [maripily rivera](https://trends.google.com/trending/rss?geo=PR)
+- [bono](https://trends.google.com/trending/rss?geo=PR)
