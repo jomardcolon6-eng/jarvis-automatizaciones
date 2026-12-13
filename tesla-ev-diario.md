@@ -1,9 +1,13 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-12 15:11 UTC (10:15 AM AST)
+Actualizado: 2026-12-13 15:14 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks](https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/)
+  - Publicado: Sat, 12 Dec 2026 17:23:07 +0000
+- [Zeekr celebrates 1 MILLION deliveries as it plans South American expansion](https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/)
+  - Publicado: Sat, 12 Dec 2026 15:18:49 +0000
 - [This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR](https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/)
   - Publicado: Sat, 12 Dec 2026 13:47:24 +0000
 - [Fully electric cars just outsold ICE cars in China over 12 months](https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/)
@@ -30,7 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Fri, 11 Dec 2026 13:50:05 +0000
 - [Nissan invests $1.4 billion in US factories — and not a single EV](https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/)
   - Publicado: Fri, 11 Dec 2026 13:43:06 +0000
-- [CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive](https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/)
-  - Publicado: Fri, 11 Dec 2026 12:38:49 +0000
-- [Where no man has gone before: Sandvik underground drill has a robot captain](https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/)
-  - Publicado: Fri, 11 Dec 2026 12:11:08 +0000
