@@ -1,8 +1,11 @@
-# Cripto noticias - 2026-12-12
+# Cripto noticias - 2026-12-13
 
 Fuente: https://cointelegraph.com/rss
 
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 12 Dec 2026 14:01:44 +0000
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 13 Dec 2026 14:26:05 +0000
+- [Sports betting reportedly linked to increases in US bankruptcy, suicide](https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 13 Dec 2026 12:22:33 +0000
+- [Australian PM to discuss wave of cyberattacks with AI chiefs at G-20](https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 13 Dec 2026 10:19:35 +0000
+- [Hylo offers 10% bounty to recover funds after $9.86M Solana exploit](https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 13 Dec 2026 07:13:02 +0000
 - [Coinbase chief Armstrong says crypto will become preferred currency of AI](https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 12 Dec 2026 12:13:11 +0000
 - [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 12 Dec 2026 09:21:52 +0000
 - [ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says](https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 12 Dec 2026 06:53:22 +0000
@@ -14,6 +17,3 @@ Fuente: https://cointelegraph.com/rss
 - [Robinhood event contracts increase 117% as crypto trading volume nearly halves](https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 20:47:57 +0000
 - [Zcash testnet adds post-quantum addresses, freezes Sapling deposits](https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 20:47:57 +0000
 - [Ledger says Bitcoin Taproot flaw was patched in November](https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 14:13:35 +0000
-- [THORChain proposal offers nodes a way to turn away illicit funds](https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 20:51:04 +0000
-- [Blockchain.com among first crypto exchanges registered by Nigerian SEC](https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 20:51:03 +0000
-- [Washington state judge rules Coinbase staking is not a security](https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 11 Dec 2026 20:48:43 +0000
