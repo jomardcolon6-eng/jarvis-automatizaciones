@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-12
+# Tendencias diarias - 2026-12-13
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-12 (UTC)
+Actualizado: 2026-12-13 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-12 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>jessica lange</title>
+			<title>lions linebacker jack campbell news</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyP46O1Mq05ayfCOGR7CqBndcKf5qqiFJ8O_25bNU6tCkBBagoWOUiuArpm7k</ht:picture>
-			<ht:picture_source>AP News</ht:picture_source>
+			<pubDate>Sun, 13 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkcfJP7H89AlofopssGKBXShyO48X5WJZDv1ESOqruJgpEaTrme-_nuux7EQU</ht:picture>
+			<ht:picture_source>Detroit Free Press</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Inde Navarrette’s fast-track year, from Twitch streams to ‘Obsession’</ht:news_item_title>
+				<ht:news_item_title>What&apos;s the latest on Jack Campbell? Here&apos;s what we know about Detroit Lions linebacker</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://apnews.com/article/inde-navarrette-ap-breakthrough-entertainer-2026-709ea1c9a107cfce4acc5866db37a238</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyP46O1Mq05ayfCOGR7CqBndcKf5qqiFJ8O_25bNU6tCkBBagoWOUiuArpm7k</ht:news_item_picture>
-				<ht:news_item_source>AP News</ht:news_item_source>
+				<ht:news_item_url>https://www.freep.com/story/sports/nfl/lions/2026/12/13/detroit-lions-jack-campbell-injury-update-what-we-know/93192520007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkcfJP7H89AlofopssGKBXShyO48X5WJZDv1ESOqruJgpEaTrme-_nuux7EQU</ht:news_item_picture>
+				<ht:news_item_source>Detroit Free Press</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’</ht:news_item_title>
+				<ht:news_item_title>Lions Coach Shares Emotional Message for Jack Campbell Amid Injury</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KVTl6KqC9SG7fOkPOXPEel9wtTkcIOChVwDpGvbzRyiDqzK1j-RTmo3rtVM</ht:news_item_picture>
-				<ht:news_item_source>Variety</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/nfl/articles/lions-coach-shares-emotional-message-001836391.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUPK4uV_ThWvEsF8uZP7uFzec7QzsDYanFeGzVWshpNzqzEwNrkRYqMUZ7q3E</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jessica Lange Says She Felt ‘Dismissed as a No-Talent Dumb Blonde’ After She Made Movie Debut in ‘70s King Kong</ht:news_item_title>
+				<ht:news_item_title>How DC Kelvin Sheppard uses call sheet to honor injured Lions</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX-MSoN5yzDM2KJhol3OWXQ-Yh7vkRqewSEr28yyDzsUGgBTSSa8NiMjN1I0E</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>2028 ford mustang cobra r</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5BYNIaW3Nsz7KSc5u2mWInyjzID5AgFPyRuNBmaXUKjXrYJrcZGRfKZYs8Pg</ht:picture>
-			<ht:picture_source>Motor1.com</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>The Ford Mustang Cobra Is Back. Here&apos;s Everything We Know</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.motor1.com/features/818103/ford-mustang-cobra-horsepower-price-details/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5BYNIaW3Nsz7KSc5u2mWInyjzID5AgFPyRuNBmaXUKjXrYJrcZGRfKZYs8Pg</ht:news_item_picture>
-				<ht:news_item_source>Motor1.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>The 2028 Ford Mustang America Waited 28 Years For Gets A Vicious Makeover</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hotcars.com/2028-ford-mustang-cobra-r-render/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtQMFjf4GPGtg5fao10erPmVLKtmWwSpF4hOkWhl_3wTMVYKDMfplr0wnFrpk</ht:news_item_picture>
-				<ht:news_item_source>HotCars</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Ford Mustang Cobra Trademark Filings Confirm Merch And Toys On The Way</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://fordauthority.com/2026/12/ford-mustang-cobra-trademark-filings-confirm-merch-and-toys-on-the-way/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRadBFm7HZ-nK239zoJ7k5PBhtcs6wHyZKAum0iu2qPdvryMaTsokWHURUptL4</ht:news_item_picture>
-				<ht:news_item_source>Ford Authority</ht:news_item_source>
+				<ht:news_item_url>https://www.detroitnews.com/story/sports/nfl/lions/2026/12/10/detroit-lions-kelvin-sheppard-call-sheet-injuries-aidan-hutchinson-jack-campbell-skyler-gill-howard/93175631007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQEQqUvmn1sRmmekg8iakIzbdRWAw9E8SwXmfNsANXMmrG0_8HxY0droXXl2c</ht:news_item_picture>
+				<ht:news_item_source>The Detroit News</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>anya taylor-joy</title>
+			<title>kaliningrad tensions russia europe</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwjqEO7hOQD4BYfCpBe4hURWVuiESm2PlWdy6K2LyOH_VJkqxjF4sfJp1ajqY</ht:picture>
-			<ht:picture_source>Collider</ht:picture_source>
+			<pubDate>Sun, 13 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFuus2serBaRBauztGY2p0Ez_ldJOxGQ-hIbjk7suEE4ORzm_pBBaRQnxsYpc</ht:picture>
+			<ht:picture_source>CNN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Netflix Officially Says Goodbye to Anya Taylor-Joy’s Very R-Rated Psychological Thriller</ht:news_item_title>
+				<ht:news_item_title>Tensions are flaring over an isolated patch of Russian territory in eastern Europe. Here’s why</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwjqEO7hOQD4BYfCpBe4hURWVuiESm2PlWdy6K2LyOH_VJkqxjF4sfJp1ajqY</ht:news_item_picture>
-				<ht:news_item_source>Collider</ht:news_item_source>
+				<ht:news_item_url>https://www.cnn.com/2026/12/13/europe/kaliningrad-russia-putin-military-intl</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFuus2serBaRBauztGY2p0Ez_ldJOxGQ-hIbjk7suEE4ORzm_pBBaRQnxsYpc</ht:news_item_picture>
+				<ht:news_item_source>CNN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Anya Taylor-Joy Sheds Her Blood-Splattered Layers for a Sheer, Nude Party Dress to Celebrate “Dune”</ht:news_item_title>
+				<ht:news_item_title>How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.harpersbazaar.com/celebrity/latest/a74639720/anya-taylor-joy-nude-sheer-maison-margiela-dress-dune-paris-premiere-photos/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS--rDzD_3K5Dab7J4E0XlPQeSq3quG9hUHt6-gMC6wZc6egq3-2wR6J_NBxw</ht:news_item_picture>
-				<ht:news_item_source>Harper&apos;s BAZAAR</ht:news_item_source>
+				<ht:news_item_url>https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRls7gL4EmdBfz3clX9ekS28UOQXAmzJ9kEtiMS5nezyNEJLA0JD1E6cKIbdbE</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Anya Taylor-Joy’s best looks styled by Law Roach</ht:news_item_title>
+				<ht:news_item_title>Zelenskyy says Russia is boosting its forces near Poland and Lithuania</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://vogueadria.com/anya-taylor-joy-law-roach-collaboration/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6q7QV2slYyMl3g4AFCeRWuqrYS3FmndHwPtg7f08InsgEoXS4IHuhnc72zLU</ht:news_item_picture>
-				<ht:news_item_source>Vogue Adria</ht:news_item_source>
+				<ht:news_item_url>https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5C0XbKtCm5PJdbUFDTmmag5Rgh2Qamqf2mGdPj1YwdS0pTF9lC9GUfn9GQkg</ht:news_item_picture>
+				<ht:news_item_source>PBS</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>chelsea vs london</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>g20 summit 2026</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX4WbUhtC9lRQ_omT4-k7no5GoiubupQ5xFlv0tnLe7yOHroxTqUEpHFfWeqU</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
+			<pubDate>Sun, 13 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiCWwLNiKpCHJ1NLGVfdzjuRfZaqjrcB4lS5kxO-HLy2BaYX8JjWWTAYnA5M</ht:picture>
+			<ht:picture_source>The Guardian</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Watch WSL: Leaders Chelsea under way against high-flying London City Lionesses</ht:news_item_title>
+				<ht:news_item_title>Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/live/cq8j4kdzkvg3t</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX4WbUhtC9lRQ_omT4-k7no5GoiubupQ5xFlv0tnLe7yOHroxTqUEpHFfWeqU</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Chelsea v London City Lionesses: Women’s Super League – live</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0aA9h_jJojWmmn0jOjX0-rv8ch8uwRL9ScHAHbnsQvESEQf81QPGHKBwg8n0</ht:news_item_picture>
+				<ht:news_item_url>https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiCWwLNiKpCHJ1NLGVfdzjuRfZaqjrcB4lS5kxO-HLy2BaYX8JjWWTAYnA5M</ht:news_item_picture>
 				<ht:news_item_source>The Guardian</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Chelsea vs. London City, Women’s Super League: Confirmed lineups; how to watch</ht:news_item_title>
+				<ht:news_item_title>The G20 Summit is happening this week in South Florida. Here&apos;s how it could impact you.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/womens-college-basketball/articles/chelsea-vs-london-city-women-121909674.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp3tGru1B-907MdHIdx7gxUZuLPdaiBHrl30HCAHgu48mMvhE8h7pS63x8yks</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>preston vs middlesbrough</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Preston North End v Middlesbrough: Championship stats &amp; head-to-head</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/live/cqx2x6z8d30dt</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ</ht:news_item_picture>
-				<ht:news_item_source>BBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Saturday 12.30pm acca tips: Our 13-1 acca for the early action</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.racingpost.com/sport/football-tips/football-acca-tips/saturday-12.30pm-acca-tips-our-13-1-acca-for-the-early-action-aV1tN5W3Ub5E</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRff0PvVvAwQeNpUjazxzg_JsZ2g5pBU61U-Quy7VZWH3qcHIrV-MtIUmRL80s</ht:news_item_picture>
-				<ht:news_item_source>Racing Post</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Middlesbrough eye Championship top spot at Preston; Lankshear scores four in four away</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://m.dongqiudi.com/en/news/397243</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2isclfZakckiITGdRmGACMeLKiKqCga13qdy4ntwO6kNr9XoLGy6w2HYgI1c</ht:news_item_picture>
-				<ht:news_item_source>懂球帝</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>rhea ripley</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH4kFO8DRA8wNsWcnb7hwwdC6Nb3SWSQw1qp4ZZ8eDv5WC9zn5FRsdI0_9uvI</ht:picture>
-			<ht:picture_source>Yahoo Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>WWE’s Rhea Ripley Addresses Rumors of Her Dancing in a Bikini in GTA 6</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/wrestling/articles/wwe-rhea-ripley-addresses-rumors-190416175.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH4kFO8DRA8wNsWcnb7hwwdC6Nb3SWSQw1qp4ZZ8eDv5WC9zn5FRsdI0_9uvI</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>WWE&apos;s Rhea Ripley Reacts to Grand Theft Auto VI Character Resembling Her After Viral Photo from Game</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://bleacherreport.com/articles/25543665-wwes-rhea-ripley-reacts-grand-theft-auto-vi-character-resembling-her-after-viral-photo-game</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2TXqMfQACAM8cYa0JnEtFW5JZI8YswJa_4IRJiPrVYm1nAH_YDP59wtHYbq8</ht:news_item_picture>
-				<ht:news_item_source>Bleacher Report</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Is Rhea Ripley in GTA 6? Rumored WWE Easter Egg Explained</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.vice.com/en/article/is-rhea-ripley-in-gta-6-wwe-easter-egg/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdMboe5NiuHlv-M0OTrz3S6_gVXRb-kC-2S_lxeYNdOXP6ibpDq8PbnZhEItQ</ht:news_item_picture>
-				<ht:news_item_source>VICE</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>amber alert</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQobuTAGbQjGE0EjZa-OdPGK2t5kloMZlLD6OrgB3Tn7hL_1Eg3k2HDC4EjtyE</ht:picture>
-			<ht:picture_source>CBS News</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Search ongoing for reported missing teen in Denton County</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/texas/news/denton-county-missing-teen-12-12-2026/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQobuTAGbQjGE0EjZa-OdPGK2t5kloMZlLD6OrgB3Tn7hL_1Eg3k2HDC4EjtyE</ht:news_item_picture>
+				<ht:news_item_url>https://www.cbsnews.com/miami/news/g20-impacts-south-florida-12-13-2026/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5N27S9dORBFeJnEnf2277V1RSJVKB9yprHgW-0LefGjgi3wwzNALIUuP4r_8</ht:news_item_picture>
 				<ht:news_item_source>CBS News</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Have you seen this child? AMBER Alert: Chloe Aviles</ht:news_item_title>
+				<ht:news_item_title>To influence diplomacy in the Trump era, nothing beats a trip to Florida</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.missingkids.org/poster/AMBER/31743/15753/screen.htmlposter</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcENoPQUpulXIpZUyia6HfIzki2SZkYEJM9bZ9rHk1BusEzyzGeDln8ho3Pw</ht:news_item_picture>
-				<ht:news_item_source>MissingKids.org</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Local Amber Alert: Missing 16-Year-Old Chloe Aviles</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://thekatynews.com/2026/12/12/missing-chloe-aviles-300-block-of-west-main-st-pilot-point-tx-2515/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0rqhYNHnEyNjaAARM7MmpKrX2u17yYWDMVIKsaeDVij2DSrCcyZ0PiR8F2hE</ht:news_item_picture>
-				<ht:news_item_source>The Katy News</ht:news_item_source>
+				<ht:news_item_url>https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSyUny10oizTQY8yrKdOE-ukyKjAqWPb_taIoCJBF7JUIqZyhytMLcPuEJ6Sc</ht:news_item_picture>
+				<ht:news_item_source>The Washington Post</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>levante - alavés</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<title>ishan kishan</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYw9UQgj4H_7-yU9iO2VrJNsyt7ktaoAxyv1g6sNKFIM7zrtSYGpbRX43uFBo</ht:picture>
-			<ht:picture_source>MARCA</ht:picture_source>
+			<pubDate>Sun, 13 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUnfIN09WDOO2l21pBfZRiRZQTzbpNztgKnBiSfTpQzUHFntXr5TvY7SzQc3A</ht:picture>
+			<ht:picture_source>Cricinfo</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Levante - Alavés: horario, dónde ver en TV y canal del partido de LaLiga EA Sports hoy</ht:news_item_title>
+				<ht:news_item_title>Shreyas Iyer dropped for first Sri Lanka ODI; Ishan Kishan to bat at No. 4</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.marca.com/futbol/primera-division/2026/12/12/levante-alaves-horario-donde-ver-tv-canal-partido-laliga-ea-sports-hoy.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYw9UQgj4H_7-yU9iO2VrJNsyt7ktaoAxyv1g6sNKFIM7zrtSYGpbRX43uFBo</ht:news_item_picture>
-				<ht:news_item_source>MARCA</ht:news_item_source>
+				<ht:news_item_url>https://www.cricinfo.com/story/ind-vs-sl-1st-odi-shreyas-iyer-dropped-from-india-xi-for-first-sri-lanka-odi-ishan-kishan-to-bat-at-no-4-1566683</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUnfIN09WDOO2l21pBfZRiRZQTzbpNztgKnBiSfTpQzUHFntXr5TvY7SzQc3A</ht:news_item_picture>
+				<ht:news_item_source>Cricinfo</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Los once elegidos por Luís Castro para enfrentarse al Alavés</ht:news_item_title>
+				<ht:news_item_title>Door not shut on Prasidh, Shreyas or Axar as Gill keeps World Cup race open</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.superdeporte.es/levante-ud/2026/12/12/once-elegidos-luis-castro-enfrentarse-137419378.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_LA3PNEPC3HqzHnLTy-mkp926_eYgpjoUIVopLfd_2OYN18vggqeQAE1nFUk</ht:news_item_picture>
-				<ht:news_item_source>Superdeporte</ht:news_item_source>
+				<ht:news_item_url>https://www.cricbuzz.com/cricket-news/141243/door-not-shut-on-prasidh-krishna-shreyas-iyer-or-axar-patel-as-shubman-gill-keeps-world-cup-race-open-cricbuzzcom</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlV9CVIAoMYq34kdzL25V8SVJtFKcLwlkJuzdMex3dqa453qxDlEkJZKXXYjA</ht:news_item_picture>
+				<ht:news_item_source>Cricbuzz</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>La previa: Levante UD-Deportivo Alavés</ht:news_item_title>
+				<ht:news_item_title>Ishan Kishan over Shreyas Iyer: Why favouring the left-hander in India&apos;s top order ahead of 2027 World Cup is a logical decision</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.levanteud.com/noticias/la-previa-levante-ud-deportivo-alaves</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaXolLFRBt0WMS521SgZJJruSEjmBYyKv0xv1e1fawvd-hIKl25Qo-1F3zjmY</ht:news_item_picture>
-				<ht:news_item_source>Levante UD | Web Oficial</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/cricket/articles/ishan-kishan-over-shreyas-iyer-095549514.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoi3um0A0CJeEr__rZiw4Arg3sIt6E-lsnLweXSBT1bzNOK7TVTEqeFiF-Knc</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>levante vs alavés</title>
+			<title>charlotte weather</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 13 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO2KqiODvRA460JHEb766YMX76UzUMceB9WUYYBC8vuE38yuBtmI9m_CMuxoU</ht:picture>
+			<ht:picture_source>WCNC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>2 tornadoes confirmed in Cleveland, York counties during Thursday storms</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wcnc.com/article/weather/weather-impact/storms-down-trees-in-cleveland-county/275-ee496f58-d82e-4128-9115-4d41f4f9f599</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO2KqiODvRA460JHEb766YMX76UzUMceB9WUYYBC8vuE38yuBtmI9m_CMuxoU</ht:news_item_picture>
+				<ht:news_item_source>WCNC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>A tornado hit near Catawba Nuclear Station. How concerned should Charlotte or Rock Hill be?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.heraldonline.com/news/weather-news/article318512146.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWkCS_gW_Wc_Jw78BK8CHaxssARDHKI1oZJBvuL4eV2PwOWfFJOg2tfFPGWM0</ht:news_item_picture>
+				<ht:news_item_source>Rock Hill Herald</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Tornado sweeps Charlotte area as storm snaps trees, cuts power in North Carolina</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.accuweather.com/en/severe-weather/tornado-sweeps-charlotte-area-as-storm-snaps-trees-cuts-power-in-north-carolina/1973034</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdIkNIOV6O9Q5Pu3Jx87DttW13UvaP2RoSSlCn_vEXerd278Wc4ZA8ToIEDc</ht:news_item_picture>
+				<ht:news_item_source>AccuWeather</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>atlético madrid - valencia c. f.</title>
 			<ht:approx_traffic>5000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfwsfb3oazwyVSn88UZhcxFpuRHyrLU53hNKRygobUkIxc9EDbMy6hrDF_6SA</ht:picture>
+			<pubDate>Sun, 13 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WdjyIXg86ZINH-6b3RmRr8yr5NyQRNe4JcA9bDAqeVjOJGapXMb04xMoVtU</ht:picture>
 			<ht:picture_source>ESPN Deportes</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Pumas y América empatan 2-2 en la semifinal de ida femenil</ht:news_item_title>
+				<ht:news_item_title>Javier Aguirre, confiado contra el Atlético: &quot;Con la idea de ganar&quot;</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630587/pumas-america-femenil-semifinal-ida-empate-2-2</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfwsfb3oazwyVSn88UZhcxFpuRHyrLU53hNKRygobUkIxc9EDbMy6hrDF_6SA</ht:news_item_picture>
+				<ht:news_item_url>https://espndeportes.espn.com/futbol/espana/nota/_/id/17631608/javier-aguirre-confiado-atletico-la-idea-de-ganar</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WdjyIXg86ZINH-6b3RmRr8yr5NyQRNe4JcA9bDAqeVjOJGapXMb04xMoVtU</ht:news_item_picture>
 				<ht:news_item_source>ESPN Deportes</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>&quot;Son factores que pesan, pero nada de excusas&quot;: Villacampa tras el empate en CU</ht:news_item_title>
+				<ht:news_item_title>Atlético - Valencia, en directo | Última hora de LaLiga EA Sports hoy en vivo</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/mx/futbol/son-factores-que-pesan-pero-nada-de-excusas-villacampa-tras-el-empate-en-cu</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV26Mn6B7nSPiXE39AbsCRqykIG9uC7-gzgSuGKd3n6EV7J_odkKf6g1LTl9g</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+				<ht:news_item_url>https://www.marca.com/futbol/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-directo.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0wAaohNAB5Mm-J78E4IWbxu70W0zpqwsMi56-mmhy8cL51NOBSGam0zVOhZk</ht:news_item_picture>
+				<ht:news_item_source>MARCA</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Cagliari - Venezia EN VIVO. Últimas actualizaciones de Serie A en directo</ht:news_item_title>
+				<ht:news_item_title>El &apos;efecto Aguirre&apos; lleva al Valencia al Metropolitano con 10 puntos de 12 como visitante: &quot;Los jugadores se han liberado&quot;</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://us.marca.com/soccer/serie-a/cagliari-venezia/2026/12/12/01_0107_20261212_124_137-directo.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2DqPLNLTishJmM9iP_mC7A8oSrxsfI_ImPnFQ478RHqyR0QjmNxVhLVk6NUE</ht:news_item_picture>
-				<ht:news_item_source>marca usa</ht:news_item_source>
+				<ht:news_item_url>https://www.elmundo.es/deportes/futbol/2026/12/12/6b1da057e85eceab498b4581.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ48r2qvRyo9EjvhgC3WNFBNxSKa0Yr39hxQUO5EgT3T__k0RKXvFXC5wG9OSg</ht:news_item_picture>
+				<ht:news_item_source>El Mundo</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>criminal attorney</title>
+			<title>lee majors</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 13 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDh4kO8Cmu2fmYtPvrGKm1BG58xXUKu_PEvtfjJah714NZ_20e9tzwPTvIuq8</ht:picture>
+			<ht:picture_source>People.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Lee Majors, Star of ‘The Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at Age 87</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://people.com/lee-majors-dead-the-six-million-dollar-man-actor-was-87-7557695</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDh4kO8Cmu2fmYtPvrGKm1BG58xXUKu_PEvtfjJah714NZ_20e9tzwPTvIuq8</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Lee Majors Cause of Death at 87: What We Know So Far</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://parade.com/news/lee-majors-cause-of-death-at-87-what-we-know-so-far</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHLIhbqCjDfTnrvOQWGnkMN9AW3cOilC-_Mr40tBOYdmFSZqCVbNEWhlVd-Ao</ht:news_item_picture>
+				<ht:news_item_source>Parade Magazine</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>‘The Big Valley’ Star Lee Majors, 87, Was Raised By Relatives In Kentucky, And He Only Learned Why As A Teenager</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsbreak.com/doyouremember--500253/5048268530668-the-big-valley-star-lee-majors-87-was-raised-by-relatives-in-kentucky-and-he-only-learned-why-as-a-teenager</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDat8VmBshKSeWPS7MoEuLTz_zz9w-ulNAmEWmpmp3tJjzRJ7tZktNp_YaBxA</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>the morning show</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Sat, 12 Dec 2026 04:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTtsSltaAEviyBFW6O8JJjn8b7Ag8Cvnby8EA8dDuKiUCEh79LA1Uac2klTLA</ht:picture>
-			<ht:picture_source>Springfield Daily Citizen</ht:picture_source>
+			<pubDate>Sun, 13 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNGVSwpYUb4Bb52jAnj9SKrIfmOmQAv9IxB2eErXoAaBtudmZoVL19Knua3U</ht:picture>
+			<ht:picture_source>Collider</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Attorney Thomas Carver honored as 2026 Distinguished Attorney</ht:news_item_title>
+				<ht:news_item_title>Apple TV’s Longest-Running Series Officially Sets Final Season Premiere Date</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sgfcitizen.org/economy-growth/leaders/thomas-carver-distinguished-attorney/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTtsSltaAEviyBFW6O8JJjn8b7Ag8Cvnby8EA8dDuKiUCEh79LA1Uac2klTLA</ht:news_item_picture>
-				<ht:news_item_source>Springfield Daily Citizen</ht:news_item_source>
+				<ht:news_item_url>https://collider.com/the-morning-show-season-5-apple-tv-release-date-march-2027/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNGVSwpYUb4Bb52jAnj9SKrIfmOmQAv9IxB2eErXoAaBtudmZoVL19Knua3U</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Missouri neighborhood loses grocery store after chain offered every worker another job</ht:news_item_title>
+				<ht:news_item_title>The Morning Show Sets Final Season Premiere for March 2027</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsbreak.com/the-coconut-mama-317784482/5062903212146-missouri-neighborhood-loses-grocery-store-after-chain-offered-every-worker-another-job</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU_5HhgHxpv79u9REv0RHXB-FhQObb7EulagEV5TQUMjCQTiQ1zoYkfY_SMXE</ht:news_item_picture>
-				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+				<ht:news_item_url>https://demokratis.co.id/en/morning-show-final-season-premiere</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2JGrd9utSP2H198clPF3w54jN1E446-GvlMUR5l2nAF8lLmYqjeODpJhChls</ht:news_item_picture>
+				<ht:news_item_source>Demokratis.co.id</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Springfield grocer and taco stand both announce pending closures</ht:news_item_title>
+				<ht:news_item_title>Apple TV’s Longest-Running Series Officially Sets Final Season Premiere Date</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.usatoday.com/videos/entertainment/dining/2026/12/07/springfield-grocer-and-taco-stand-both-announce-pending-closures/93134955007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtl929EiMRflcrw_NtkbWL93gUIq5AfnVK8-6LiqCxB98LWNUgtsrvj6gwv0k</ht:news_item_picture>
-				<ht:news_item_source>USA Today</ht:news_item_source>
+				<ht:news_item_url>https://collider.com/the-morning-show-season-5-apple-tv-release-date-march-2027/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNGVSwpYUb4Bb52jAnj9SKrIfmOmQAv9IxB2eErXoAaBtudmZoVL19Knua3U</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>canyon national park</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 13 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMLOQ_AC9XqYziLSA2Xui_A3bDNEK_CZPdc2OB4U8QU72DrE_IeQIdfdjXNzs</ht:picture>
+			<ht:picture_source>WorldAtlas</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>How Few Grand Canyon Visitors Ever Reach The Bottom</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.worldatlas.com/national-parks/how-few-grand-canyon-visitors-ever-reach-the-bottom.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMLOQ_AC9XqYziLSA2Xui_A3bDNEK_CZPdc2OB4U8QU72DrE_IeQIdfdjXNzs</ht:news_item_picture>
+				<ht:news_item_source>WorldAtlas</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Grand Canyon Draws Few Visitors to the Colorado River</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://demokratis.co.id/en/grand-canyon-river-visitors</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSppDmWfmV9s-IF8kI5KkO8BVj_IBEMLanehOYNepbW4fRfqdQf2VwtPwhPyS8</ht:news_item_picture>
+				<ht:news_item_source>Demokratis.co.id</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Only 1 Percent of Grand Canyon Visitors Reach the River</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://cwibc.co.id/en/grand-canyon-river-access</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9NOQh7agd2Q1e1mL9IOmFToh4TvVEJk1AV79CtsBDVbwtcCtwahzSNriMzW8</ht:news_item_picture>
+				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>julian sayin</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Sun, 13 Dec 2026 04:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRxCys11yOwFUdTQo1k2qXeN0JVlndIIXe1z9tMWZcCIyLfYHmI2LNdWETr_0</ht:picture>
+			<ht:picture_source>247Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>What Ohio State&apos;s quarterback room looks like in 2027</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://247sports.com/college/ohio-state/article/what-ohio-state-football-quarterback-room-look-like-in-2027-294244342/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRxCys11yOwFUdTQo1k2qXeN0JVlndIIXe1z9tMWZcCIyLfYHmI2LNdWETr_0</ht:news_item_picture>
+				<ht:news_item_source>247Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Julian Sayin decision leads key roster questions for Ohio State during December layoff</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-buckeyes-football-julian-sayin-decision-december-questions-2027-offseason/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3pVOCf8iNBs4YnCYIo4lL-dYNOh11bsla4XhrYAcgJYuXGMGy2OrmQ7XY15U</ht:news_item_picture>
+				<ht:news_item_source>On3</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ohio State doesn’t have a quarterback problem — it has a backup problem</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cleveland.com/buckeye-talk-podcast/2026/12/ohio-state-doesnt-have-a-quarterback-problem-it-has-a-backup-problem.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwtC8OUsSeWBF1U7DghhTLaZZ40BfSaK2JDqFjeUrFfn28cOGE7GWefXLk2WY</ht:news_item_picture>
+				<ht:news_item_source>Cleveland.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
