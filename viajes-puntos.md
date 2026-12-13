@@ -1,9 +1,17 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-12 17:19 UTC (12:15 PM AST)
+Actualizado: 2026-12-13 17:21 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [4 reasons to hold both the American Express Gold and Platinum](https://thepointsguy.com/credit-cards/amex-platinum-and-amex-gold-card/)
+  - Publicado: 2026-12-13T17:00:26.000Z
+- [Why my husband and I will pay $1,598 in annual fees for 8 IHG cards in 2027](https://thepointsguy.com/credit-cards/multiple-ihg-cards/)
+  - Publicado: 2026-12-13T15:00:27.000Z
+- [American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
+  - Publicado: 2026-12-13T13:00:59.000Z
+- [10 credit cards that offer Priority Pass airport lounge access](https://thepointsguy.com/credit-cards/best-credit-cards-priority-pass-lounge-access/)
+  - Publicado: 2026-12-12T19:00:12.000Z
 - [I booked business class on Air France, so how did I end up on an airline you've likely never heard of?](https://thepointsguy.com/reviews/air-baltic-wet-lease/)
   - Publicado: 2026-12-12T17:00:01.000Z
 - [Your guide to Upside: Get money back on gas, groceries and more](https://thepointsguy.com/loyalty-programs/upside-cashback-app-guide/)
@@ -26,11 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-11T20:00:46.000Z
 - [Check your offer: Save up to $30 on Amazon purchases using just 125 Citi points](https://thepointsguy.com/news/amazon-discount-citi-thankyou-rewards/)
   - Publicado: 2026-12-11T19:30:15.000Z
-- [JetBlue baggage fees and how to avoid paying them](https://thepointsguy.com/airline/jetblue-baggage-fees/)
-  - Publicado: 2026-12-11T19:00:08.000Z
-- [Best airport lounge access credit cards: 4 picks for frequent flyers](https://thepointsguy.com/credit-cards/best-rewards-credit-cards-for-lounge-access/)
-  - Publicado: 2026-12-11T18:00:32.000Z
-- [Air Canada sets debut date for new business-class suites on Boeing 787-10](https://thepointsguy.com/news/air-canada-boeing-787-10-dreamliner-singnature-suites-business-class-debut/)
-  - Publicado: 2026-12-11T17:21:26.000Z
-- [Earn 75,000 bonus miles with Capital One Venture X's current welcome offer](https://thepointsguy.com/credit-cards/capital-one-venture-x/)
-  - Publicado: 2026-12-11T16:00:31.000Z
