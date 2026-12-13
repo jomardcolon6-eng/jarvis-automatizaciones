@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-12
+# Música nueva - 2026-12-13
 
 Fuente: https://www.billboard.com/feed/
 
-- [Here’s Where to Watch WWE Wrestlepalooza 2026 Live Online Free](https://www.billboard.com/culture/product-recommendations/wwe-wrestlepalooza-2026-watch-livestream-online-free-1236403826/) - Sat, 12 Dec 2026 09:00:00 +0000
-- [Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert](https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/) - Sat, 12 Dec 2026 05:58:20 +0000
-- [Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’](https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/) - Sat, 12 Dec 2026 02:29:45 +0000
-- [8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary](https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/) - Sat, 12 Dec 2026 00:18:11 +0000
-- [The 15 Best Last-Minute Holiday Gifts for Kids to Shop Online, Starting at $20](https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-kids-2026-buy-shop-online-1236400415/) - Fri, 11 Dec 2026 23:52:43 +0000
-- [D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It](https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/) - Fri, 11 Dec 2026 23:16:23 +0000
-- [TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event](https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/) - Fri, 11 Dec 2026 22:50:47 +0000
-- [U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online](https://www.billboard.com/culture/product-recommendations/u2-2027-the-greatest-show-on-earth-tour-tickets-shop-online-1236403516/) - Fri, 11 Dec 2026 22:37:25 +0000
-- [UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs](https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/) - Fri, 11 Dec 2026 22:05:30 +0000
-- [What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News](https://www.billboard.com/video/what-is-no-1-song-on-the-billboard-hot-100-year-end-chart/) - Fri, 11 Dec 2026 22:04:47 +0000
+- [Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro](https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/) - Sun, 13 Dec 2026 13:24:41 +0000
+- [As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months](https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/) - Sun, 13 Dec 2026 13:00:00 +0000
+- [Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’](https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/) - Sun, 13 Dec 2026 10:05:00 +0000
+- [‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar](https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/) - Sun, 13 Dec 2026 07:16:50 +0000
+- [Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free](https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/) - Sun, 13 Dec 2026 02:30:00 +0000
+- [The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside](https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/) - Sat, 12 Dec 2026 21:13:45 +0000
+- [Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments](https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/) - Sat, 12 Dec 2026 19:47:15 +0000
+- [Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free](https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090/) - Sat, 12 Dec 2026 19:00:00 +0000
+- [Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback](https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/) - Sat, 12 Dec 2026 18:07:33 +0000
+- [Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/) - Sat, 12 Dec 2026 16:38:34 +0000
