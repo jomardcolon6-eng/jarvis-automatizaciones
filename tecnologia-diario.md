@@ -1,9 +1,25 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-12 14:42 UTC (9:30 AM AST)
+Actualizado: 2026-12-13 14:41 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+  - Publicado: Sat, 12 Dec 2026 22:10:44 +0000
+- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+  - Publicado: Sat, 12 Dec 2026 20:50:56 +0000
+- [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+  - Publicado: Sat, 12 Dec 2026 20:00:00 +0000
+- [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+  - Publicado: Sat, 12 Dec 2026 18:06:17 +0000
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+  - Publicado: Sat, 12 Dec 2026 18:00:00 +0000
+- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+  - Publicado: Sat, 12 Dec 2026 17:27:55 +0000
+- [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
+  - Publicado: Sat, 12 Dec 2026 16:35:55 +0000
+- [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
+  - Publicado: Sat, 12 Dec 2026 16:12:00 +0000
 - [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
   - Publicado: Sat, 12 Dec 2026 00:11:21 +0000
 - [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
@@ -18,19 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Fri, 11 Dec 2026 16:05:06 +0000
 - [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
   - Publicado: Fri, 11 Dec 2026 15:59:27 +0000
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-  - Publicado: Fri, 11 Dec 2026 07:41:20 +0000
-- [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
-  - Publicado: Fri, 11 Dec 2026 06:13:00 +0000
-- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-  - Publicado: Fri, 11 Dec 2026 00:55:42 +0000
-- [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
-  - Publicado: Thu, 10 Dec 2026 23:08:36 +0000
-- [StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/)
-  - Publicado: Thu, 10 Dec 2026 22:56:36 +0000
-- [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
-  - Publicado: Thu, 10 Dec 2026 22:26:15 +0000
-- [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
-  - Publicado: Thu, 10 Dec 2026 21:58:08 +0000
-- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-  - Publicado: Thu, 10 Dec 2026 21:20:03 +0000
