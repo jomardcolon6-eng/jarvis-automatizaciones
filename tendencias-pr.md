@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-13 13:31 AST
+# Tendencias en Puerto Rico - 2026-12-14 13:57 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [viento](https://trends.google.com/trending/rss?geo=PR)
-- [comercio](https://trends.google.com/trending/rss?geo=PR)
-- [lee majors](https://trends.google.com/trending/rss?geo=PR)
-- [estatus de protección temporal](https://trends.google.com/trending/rss?geo=PR)
-- [atlético madrid - valencia c. f.](https://trends.google.com/trending/rss?geo=PR)
-- [terremoto](https://trends.google.com/trending/rss?geo=PR)
-- [lotería](https://trends.google.com/trending/rss?geo=PR)
+- [huevo](https://trends.google.com/trending/rss?geo=PR)
+- [fbi](https://trends.google.com/trending/rss?geo=PR)
+- [tornado](https://trends.google.com/trending/rss?geo=PR)
+- [bono](https://trends.google.com/trending/rss?geo=PR)
+- [tribunal de justicia](https://trends.google.com/trending/rss?geo=PR)
 - [weather](https://trends.google.com/trending/rss?geo=PR)
-- [ponce](https://trends.google.com/trending/rss?geo=PR)
 - [clima](https://trends.google.com/trending/rss?geo=PR)
+- [quien gano la mansion vip 2](https://trends.google.com/trending/rss?geo=PR)
+- [estafa](https://trends.google.com/trending/rss?geo=PR)
+- [instagram](https://trends.google.com/trending/rss?geo=PR)
