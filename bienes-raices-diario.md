@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-13 16:22 UTC (11:15 AM AST)
+Actualizado: 2026-12-14 16:54 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)](https://www.biggerpockets.com/blog/rookie-809)
+  - Publicado: Mon, 14 Dec 2026 12:00:42 +0000
+- [68 Rental Units in Just 4 Years, Starting with Almost No Money & Experience](https://www.biggerpockets.com/blog/real-estate-1369)
+  - Publicado: Mon, 14 Dec 2026 12:00:29 +0000
 - [Why You Need Rental Properties in Retirement (Not Just Stocks)](https://www.biggerpockets.com/blog/real-estate-1368)
   - Publicado: Fri, 11 Dec 2026 12:00:57 +0000
 - [Mid-Term vs. Long-Term Rentals: Which (Actually) Makes More Money (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-808)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 04 Dec 2026 12:00:36 +0000
 - [She Sold Everything, Then Bought Duplexes in a City She’s Never Visited: How Violeta Sandoval Built 10 Doors](https://www.biggerpockets.com/blog/deal-diary-violeta-sandoval)
   - Publicado: Thu, 03 Dec 2026 18:10:32 +0000
-- [Jeff Bezos Thinks He Can Fix the Housing Market](https://www.biggerpockets.com/blog/on-the-market-483)
-  - Publicado: Thu, 03 Dec 2026 12:00:13 +0000
-- [Should a Multifamily Property Be Your First Deal?](https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal)
-  - Publicado: Thu, 03 Dec 2026 02:17:00 +0000
