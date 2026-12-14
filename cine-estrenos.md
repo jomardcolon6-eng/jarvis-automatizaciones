@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-13 14:34 UTC (9:15 AM AST)
+Actualizado: 2026-12-14 15:07 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [One Of Top Gun's Stunt Pilots Went On To Become A Real-Life Astronaut](https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/)
-  - Publicado: Sun, 13 Dec 2026 01:45:00 +0000
-- [5 TV Shows Like Off Campus To Watch Next](https://www.slashfilm.com/2343834/tv-shows-like-off-campus/)
-  - Publicado: Sun, 13 Dec 2026 01:00:00 +0000
-- [Matthew McConaughey Starred In An Acclaimed R-Rated Neo-Western Just Before His Big Break](https://www.slashfilm.com/2336467/matthew-mcconaughey-r-rated-neo-western-lone-star/)
-  - Publicado: Sun, 13 Dec 2026 00:00:00 +0000
-- [The Forgotten It's A Wonderful Life Spin-Off Movie Is Streaming For Free](https://www.slashfilm.com/2339310/its-a-wonderful-life-spin-off-streaming-free-clarence/)
-  - Publicado: Sat, 12 Dec 2026 23:00:00 +0000
-- [Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight](https://www.slashfilm.com/2336255/naomi-watts-90s-sci-fi-series-the-dark-knight-writer-sleepwalkers/)
-  - Publicado: Sat, 12 Dec 2026 22:45:00 +0000
-- [Gilligan's Island Actor Jim Backus Starred In An Unaired TV Pilot Based On A Classic '50s Movie](https://www.slashfilm.com/2339106/gilligans-island-jim-backus-unaired-pilot-50s-movie-father-of-the-bride/)
-  - Publicado: Sat, 12 Dec 2026 22:00:00 +0000
-- [Why Timothy Dalton Originally Turned Down The Role Of James Bond](https://www.slashfilm.com/2335989/why-timothy-dalton-turned-down-james-bond/)
-  - Publicado: Sat, 12 Dec 2026 21:00:00 +0000
-- [The Downfall Of The Pirates Of The Caribbean Franchise Can Be Traced Back To One Moment](https://www.slashfilm.com/2338433/pirates-of-the-caribbean-franchise-downfall-moment/)
-  - Publicado: Sat, 12 Dec 2026 20:00:00 +0000
-- [James Garner's Final Role Saw The Western Legend Voice An Iconic DC Comics Character](https://www.slashfilm.com/2330832/western-legend-james-garner-final-role-dc-comics-character-shazam/)
-  - Publicado: Sat, 12 Dec 2026 19:00:00 +0000
-- [Fran Drescher Confirmed The Nanny And A Classic Mockumentary Share A Cinematic Universe](https://www.slashfilm.com/2335314/fran-drescher-confirms-nanny-spinal-tap-same-universe/)
-  - Publicado: Sat, 12 Dec 2026 18:00:00 +0000
-- [Skyler Gisondo's Overlooked Romantic Comedy Is The Perfect Christmas Watch](https://www.slashfilm.com/2344059/skyler-gisondo-romantic-comedy-christmas-feast-of-the-seven-fishes/)
-  - Publicado: Sat, 12 Dec 2026 17:00:00 +0000
-- [10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday](https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/)
-  - Publicado: Sat, 12 Dec 2026 16:10:00 +0000
-- [Roger Ebert Greatly Admired John Malkovich In This 2002 Crime Thriller Flop](https://www.slashfilm.com/2336739/roger-ebert-admired-john-malkovich-crime-thriller-flop-ripleys-game/)
-  - Publicado: Sat, 12 Dec 2026 16:00:00 +0000
-- [Mads Mikkelsen's Historical Movie With 97% On Rotten Tomatoes Deserves More Attention](https://www.slashfilm.com/2337790/mads-mikkelsen-historical-movie-the-promised-land-deserve-more-attention/)
-  - Publicado: Sat, 12 Dec 2026 15:00:00 +0000
-- [The Most Disgusting Character Will Ferrell Ever Played (According To His Wife)](https://www.slashfilm.com/2336899/will-ferrell-most-disgusting-character-wife-eastbound-and-down/)
-  - Publicado: Sat, 12 Dec 2026 14:00:00 +0000
+- [5 Biggest Lessons Hollywood Learned From The 2026 Box Office](https://www.slashfilm.com/2342196/hollywood-2026-box-office-lessons/)
+  - Publicado: Mon, 14 Dec 2026 15:00:00 +0000
+- [Cameron Diaz's 103-Minute Action Comedy Is Officially Netflix's Biggest Streaming Hit](https://www.slashfilm.com/2344846/cameron-diaz-action-comedy-bad-day-streaming-netflix/)
+  - Publicado: Mon, 14 Dec 2026 13:30:30 +0000
+- [Melissa McCarthy's True Crime Miniseries Is Officially Netflix's Biggest Streaming Hit](https://www.slashfilm.com/2344821/melissa-mccarthy-true-crime-miniseries-the-murder-of-jonbenet-ramsey-streaming-netflix/)
+  - Publicado: Mon, 14 Dec 2026 13:07:46 +0000
+- [The Best Format To Watch Dune: Part Three In If You Can't See It In IMAX](https://www.slashfilm.com/2337701/dune-part-three-best-format-watch-not-imax/)
+  - Publicado: Mon, 14 Dec 2026 13:00:00 +0000
+- [Doctor Doom & Iron Man Are Way More Connected Than You Think](https://www.slashfilm.com/2341375/doctor-doom-iron-man-connection-explained/)
+  - Publicado: Mon, 14 Dec 2026 12:30:00 +0000
+- [48 Years Later, Lois Lane's Best Superman Line Is Still The Greatest Superhero Movie Quote](https://www.slashfilm.com/2330960/lois-lane-best-superman-line-greatest-superhero-movie-quote/)
+  - Publicado: Mon, 14 Dec 2026 09:10:00 +0000
+- [Harry Dean Stanton And David Lynch's Acclaimed Neo-Western Movie Is Streaming For Free](https://www.slashfilm.com/2339658/harry-dean-stanton-david-lynch-neo-western-movie-streaming-free-lucky/)
+  - Publicado: Mon, 14 Dec 2026 01:45:00 +0000
+- [Jim Backus Based His Gilligan's Island Character On A Forgotten Earlier Role](https://www.slashfilm.com/2340996/jim-backus-based-gilligans-island-character-earlier-role-hubert-updike-iii/)
+  - Publicado: Mon, 14 Dec 2026 00:30:00 +0000
+- [Ben Affleck And Matt Damon Auditioned For The Same Role In Tim Burton's Batman](https://www.slashfilm.com/2343708/ben-affleck-matt-damon-audition-robin-role-tim-burton-batman/)
+  - Publicado: Mon, 14 Dec 2026 00:00:00 +0000
+- [Stephen King's Gothic Horror Series With A Two-Time Oscar Winner Never Got A Second Season](https://www.slashfilm.com/2343667/stephen-king-gothic-horror-series-oscar-winner-adrien-brody-chapelwaite/)
+  - Publicado: Sun, 13 Dec 2026 23:00:00 +0000
+- [Project Hail Mary Author Andy Weir Created A Sci-Fi TV Pilot That Never Became A Series](https://www.slashfilm.com/2338506/project-hail-mary-author-sci-fi-tv-pilot-mission-control/)
+  - Publicado: Sun, 13 Dec 2026 22:00:00 +0000
+- [Top Gun's Most Iconic Scene Nearly Got Director Tony Scott Fired](https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/)
+  - Publicado: Sun, 13 Dec 2026 21:00:00 +0000
+- [Ian McKellen's Forgotten Stephen King Movie Flopped At The Box Office Right Before X-Men](https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/)
+  - Publicado: Sun, 13 Dec 2026 20:45:00 +0000
+- [The Walking Dead's Downfall Can Be Traced Back To One Moment](https://www.slashfilm.com/2342423/the-walking-dead-downfall-moment/)
+  - Publicado: Sun, 13 Dec 2026 20:00:00 +0000
+- [After Gilligan's Island, Jim Backus Guest Starred On A Sci-Fi Detective Show That Inspired The X-Files](https://www.slashfilm.com/2342396/gilligans-island-jim-backus-sci-fi-detective-show-x-files-inspiration-kolchak/)
+  - Publicado: Sun, 13 Dec 2026 19:00:00 +0000
