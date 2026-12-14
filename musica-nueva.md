@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-13
+# Música nueva - 2026-12-14
 
 Fuente: https://www.billboard.com/feed/
 
-- [Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro](https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/) - Sun, 13 Dec 2026 13:24:41 +0000
-- [As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months](https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/) - Sun, 13 Dec 2026 13:00:00 +0000
-- [Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’](https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/) - Sun, 13 Dec 2026 10:05:00 +0000
-- [‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar](https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/) - Sun, 13 Dec 2026 07:16:50 +0000
-- [Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free](https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/) - Sun, 13 Dec 2026 02:30:00 +0000
-- [The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside](https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/) - Sat, 12 Dec 2026 21:13:45 +0000
-- [Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments](https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/) - Sat, 12 Dec 2026 19:47:15 +0000
-- [Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free](https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090/) - Sat, 12 Dec 2026 19:00:00 +0000
-- [Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback](https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/) - Sat, 12 Dec 2026 18:07:33 +0000
-- [Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/) - Sat, 12 Dec 2026 16:38:34 +0000
+- [Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday](https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/) - Mon, 14 Dec 2026 14:09:11 +0000
+- [Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act](https://www.billboard.com/pro/olivia-rodrigo-billie-eilish-massachusetts-ticket-reform/) - Mon, 14 Dec 2026 14:00:00 +0000
+- [Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’](https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/) - Mon, 14 Dec 2026 13:30:26 +0000
+- [2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’](https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/) - Mon, 14 Dec 2026 13:00:00 +0000
+- [Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame](https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/) - Mon, 14 Dec 2026 13:00:00 +0000
+- [Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video](https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/) - Mon, 14 Dec 2026 12:00:00 +0000
+- [Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’](https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/) - Mon, 14 Dec 2026 06:00:13 +0000
+- [Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show](https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/) - Mon, 14 Dec 2026 04:58:04 +0000
+- [Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music](https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/) - Mon, 14 Dec 2026 04:47:38 +0000
+- [Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death](https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/) - Sun, 13 Dec 2026 20:34:49 +0000
