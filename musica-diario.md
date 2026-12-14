@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-13
+# Música diaria - 2026-12-14
 
 Fuente: https://www.billboard.com/feed/
 
-- [Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro](https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/) - Sun, 13 Dec 2026 13:24:41 +0000
-- [As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months](https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/) - Sun, 13 Dec 2026 13:00:00 +0000
-- [Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’](https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/) - Sun, 13 Dec 2026 10:05:00 +0000
-- [‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar](https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/) - Sun, 13 Dec 2026 07:16:50 +0000
-- [Robert De Niro & Slayyyter on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free](https://www.billboard.com/culture/product-recommendations/watch-snl-2026-robert-de-niro-slayyyter-live-online-free-1236402200/) - Sun, 13 Dec 2026 02:30:00 +0000
-- [The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside](https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/) - Sat, 12 Dec 2026 21:13:45 +0000
-- [Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments](https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/) - Sat, 12 Dec 2026 19:47:15 +0000
-- [Here’s How to Watch UFC 335: Oliveira vs. Lopes Live Online for Free](https://www.billboard.com/culture/product-recommendations/ufc-335-oliveira-vs-lopes-dec-2026-watch-live-online-free-1236402090/) - Sat, 12 Dec 2026 19:00:00 +0000
-- [Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback](https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/) - Sat, 12 Dec 2026 18:07:33 +0000
-- [Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/) - Sat, 12 Dec 2026 16:38:34 +0000
+- [‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models](https://www.billboard.com/culture/tv-film/the-voice-celebrity-edition-eclectic-cast-1236405833/) - Mon, 14 Dec 2026 16:06:38 +0000
+- [Olivia Rodrigo On Why Her 2026 Was ‘Defined By Daisy Chain Fields’](https://www.billboard.com/music/pop/olivia-rodrigo-daisy-chain-fields-festival-interview-1236402152/) - Mon, 14 Dec 2026 16:05:30 +0000
+- [Don Toliver, 2Pac, Jay-Z & More Rappers With Two or More No. 1 Billboard 200 Albums in a Calendar Year](https://www.billboard.com/lists/rappers-multiple-number-one-albums-calendar-year-billboard/) - Mon, 14 Dec 2026 16:02:35 +0000
+- [Top 10 Highest Grossing Rap Tours of the Year](https://www.billboard.com/lists/top-10-rap-tours-2026/) - Mon, 14 Dec 2026 15:55:13 +0000
+- [‘We Can’t Leave’: Sin Bandera Reflects on 25 Years of Music and Connection](https://www.billboard.com/music/latin/sin-bandera-25-aniversary-escenas-tour-interview-1236405789/) - Mon, 14 Dec 2026 15:45:53 +0000
+- [The 10 Biggest Latin Music Stories of 2026](https://www.billboard.com/lists/biggest-latin-music-stories-2026/) - Mon, 14 Dec 2026 15:00:00 +0000
+- [Camilo on Coffee Rituals, Family & Touring | Cafecito Con](https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/) - Mon, 14 Dec 2026 15:00:00 +0000
+- [Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record](https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/) - Mon, 14 Dec 2026 14:41:43 +0000
+- [Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday](https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/) - Mon, 14 Dec 2026 14:09:11 +0000
+- [Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act](https://www.billboard.com/pro/olivia-rodrigo-billie-eilish-massachusetts-ticket-reform/) - Mon, 14 Dec 2026 14:00:00 +0000
