@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-13 10:18 AST
+# Cine diario - 2026-12-14 10:45 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87](https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/)
-- [Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch](https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/)
-- [Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue](https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/)
-- [J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”](https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-not-attending-harry-potter-premiere-family-stuff-1236775504/)
-- [Jamie Newton, Former ‘Survivor’ Player, Dies at 45](https://www.hollywoodreporter.com/tv/tv-news/jamie-newton-dead-survivor-guatemala-season-11-1236775499/)
-- [UFC to Start Main Cards an Hour Earlier Next Year as Skydance Pushes for Growth (Exclusive)](https://www.hollywoodreporter.com/business/business-news/ufc-moves-main-event-start-times-hour-earlier-2027-1236774795/)
-- [Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World](https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/)
-- [‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”](https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/)
-- [James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal](https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/)
-- [The Year ‘Alien’ Made Oscar Horror History](https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/)
+- [Bobby Darrin Musical ‘Just In Time’ to End Its Broadway Run in January](https://www.hollywoodreporter.com/lifestyle/arts/bobby-darrin-musical-just-in-time-broadway-january-1236775886/)
+- [Doomsday Island Coming to ‘Fortnite’ in ‘Avengers: Doomsday’ Push (Exclusive)](https://www.hollywoodreporter.com/business/digital/doomsday-island-coming-fortnite-reload-avengers-1236774941/)
+- [Berlin’s European Film Market Adds Book IP Market, Queer Pavilion and Doc Series Pitch Events](https://www.hollywoodreporter.com/movies/movie-news/berlin-efm-book-ip-queer-cinema-documentary-african-cinema-1236775832/)
+- [Godzilla Is Ready to Take a Bite Out of London and Beyond as Toho Unveils European Headquarters](https://www.hollywoodreporter.com/business/business-news/godzilla-toho-london-headquarters-uk-europe-growth-1236775825/)
+- [Global Streaming Revenue Hits $175B, Overtaking Pay TV for the First Time](https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/)
+- [A Power Manager on Every Film and TV Set! Film London Unveils New Recommendations](https://www.hollywoodreporter.com/news/general-news/power-manager-on-every-film-tv-set-film-london-fuel-project-1236775801/)
+- [Thunderbirds Are Go on Roblox! Iconic U.K. TV Show Becomes Immersive Experience](https://www.hollywoodreporter.com/business/digital/thunderbirds-are-go-roblox-tv-show-as-immersive-experience-1236775812/)
+- [Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026](https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806/)
+- [Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration](https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774/)
+- [Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month](https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761/)
