@@ -1,36 +1,36 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-14 17:46 UTC (12:15 PM AST)
+Actualizado: 2026-12-15 17:40 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Austrian Airlines will return the Lufthansa Group to Australia in 2027](https://thepointsguy.com/news/austrian-airlines-will-return-lufthansa-group-australia-2027/)
+  - Publicado: 2026-12-15T17:30:27.000Z
+- [Deal alert: Fly lie-flat to Europe for just 45,000 miles](https://thepointsguy.com/deals/europe-business-class-45000-miles-flying-blue/)
+  - Publicado: 2026-12-15T16:40:57.000Z
+- [American Airlines AAdvantage members can now earn miles on DoorDash orders](https://thepointsguy.com/news/american-airlines-aadvantage-doordash-partnership/)
+  - Publicado: 2026-12-15T16:30:11.000Z
+- [Road-warrior picks: The airport lounges where you can actually get work done](https://thepointsguy.com/guide/airport-lounges-where-you-can-get-work-done/)
+  - Publicado: 2026-12-15T16:15:51.000Z
+- [The best credit card welcome bonuses of December 2026](https://thepointsguy.com/credit-cards/limited-time-card-offers/)
+  - Publicado: 2026-12-15T16:00:21.000Z
+- [First look: Cathay Pacific's chic new lounge at New York's JFK Airport](https://thepointsguy.com/airline/cathay-pacific-lounge-jfk/)
+  - Publicado: 2026-12-15T15:10:38.000Z
+- [Disney+ Perks: How subscribers can get discounts, freebies and exclusive Disney vacation offers](https://thepointsguy.com/loyalty-programs/disney-plus-perks/)
+  - Publicado: 2026-12-15T15:00:12.000Z
+- [A guide to Capital One Business Venture cards](https://thepointsguy.com/credit-cards/capital-one-venture-business-cards/)
+  - Publicado: 2026-12-15T14:00:15.000Z
+- [- Chase Freedom Q1 2027 categories: Earn 5% cash back on groceries and streaming, plus a sneak peek at Q2](https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/)
+  - Publicado: 2026-12-15T13:12:59.000Z
+- [United unveils gorgeous new SFO lounge featuring its biggest outdoor terrace yet](https://thepointsguy.com/news/united-airlines-club-san-francisco-outdoor-terrace/)
+  - Publicado: 2026-12-14T23:21:00.000Z
+- [Amex Business Platinum vs. Sapphire Reserve for Business: Let your spending decide](https://thepointsguy.com/credit-cards/amex-business-platinum-vs-chase-sapphire-reserve-for-business/)
+  - Publicado: 2026-12-14T21:00:21.000Z
+- [My new favorite hotel in Austin: A first look inside 1 Hotel Austin](https://thepointsguy.com/hotel/reviews/1-hotel-austin/)
+  - Publicado: 2026-12-14T20:00:46.000Z
+- [How a trip to see Doja Cat helped me offset my Citi Strata Elite’s $595 annual fee](https://thepointsguy.com/credit-cards/citi-strata-elite-concert-trip-benefits/)
+  - Publicado: 2026-12-14T19:00:51.000Z
 - [Capital One Venture X Business offers up to 300,000 bonus miles and a $1,000 travel credit](https://thepointsguy.com/credit-cards/capital-one-venture-x-business-card-current-offer/)
   - Publicado: 2026-12-14T16:00:48.000Z
 - [The 8 best ways to redeem 80,000 American Airlines AAdvantage miles](https://thepointsguy.com/airline/redeem-80k-american-airlines-aadvantage-miles/)
   - Publicado: 2026-12-14T15:00:25.000Z
-- [Still have your Amex Platinum $200 airline fee credit? Here's how to use it before the year ends](https://thepointsguy.com/credit-cards/choosing-your-amex-platinum-200-airline-fee-credit/)
-  - Publicado: 2026-12-14T14:00:02.000Z
-- [My new favorite hotel for Munich's Christmas markets is one you may have never heard of](https://thepointsguy.com/hotel/reviews/koenigshof-hotel-munich-christmas-markets/)
-  - Publicado: 2026-12-13T19:00:58.000Z
-- [4 reasons to hold both the American Express Gold and Platinum](https://thepointsguy.com/credit-cards/amex-platinum-and-amex-gold-card/)
-  - Publicado: 2026-12-13T17:00:26.000Z
-- [Why my husband and I will pay $1,598 in annual fees for 8 IHG cards in 2027](https://thepointsguy.com/credit-cards/multiple-ihg-cards/)
-  - Publicado: 2026-12-13T15:00:27.000Z
-- [American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
-  - Publicado: 2026-12-13T13:00:59.000Z
-- [10 credit cards that offer Priority Pass airport lounge access](https://thepointsguy.com/credit-cards/best-credit-cards-priority-pass-lounge-access/)
-  - Publicado: 2026-12-12T19:00:12.000Z
-- [I booked business class on Air France, so how did I end up on an airline you've likely never heard of?](https://thepointsguy.com/reviews/air-baltic-wet-lease/)
-  - Publicado: 2026-12-12T17:00:01.000Z
-- [Your guide to Upside: Get money back on gas, groceries and more](https://thepointsguy.com/loyalty-programs/upside-cashback-app-guide/)
-  - Publicado: 2026-12-12T15:00:22.000Z
-- [United launches historic nonstop Hokkaido service, linking US with Japan's top ski destination](https://thepointsguy.com/news/united-airlines-sapporo-japan-san-francisco-inaugural-flight/)
-  - Publicado: 2026-12-12T14:05:03.000Z
-- [Why I'd get the Amex Platinum before January 1](https://thepointsguy.com/credit-cards/best-time-to-get-amex-platinum/)
-  - Publicado: 2026-12-12T14:00:11.000Z
-- [TPG Exclusive: This new Hilton resort has Hawaii's longest stretch of oceanfront golfing — and an on-site bird expert](https://thepointsguy.com/hotel/reviews/hale-hokuala-kauai-curio-collection-by-hilton/)
-  - Publicado: 2026-12-11T23:30:34.000Z
-- [JetBlue’s new first class is now flying, 39 routes planned by May](https://thepointsguy.com/news/jetblue-bluefirst-first-class-now-flying/)
-  - Publicado: 2026-12-11T23:00:28.000Z
-- [American Express Gold Card review: Best card for foodies](https://thepointsguy.com/credit-cards/reviews/amex-gold-card-review/)
-  - Publicado: 2026-12-11T22:00:25.000Z
