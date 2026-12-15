@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-14 13:57 AST
+# Tendencias en Puerto Rico - 2026-12-15 13:53 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [huevo](https://trends.google.com/trending/rss?geo=PR)
-- [fbi](https://trends.google.com/trending/rss?geo=PR)
-- [tornado](https://trends.google.com/trending/rss?geo=PR)
-- [bono](https://trends.google.com/trending/rss?geo=PR)
-- [tribunal de justicia](https://trends.google.com/trending/rss?geo=PR)
-- [weather](https://trends.google.com/trending/rss?geo=PR)
-- [clima](https://trends.google.com/trending/rss?geo=PR)
-- [quien gano la mansion vip 2](https://trends.google.com/trending/rss?geo=PR)
-- [estafa](https://trends.google.com/trending/rss?geo=PR)
-- [instagram](https://trends.google.com/trending/rss?geo=PR)
+- [fiestas de la calle san sebastián](https://trends.google.com/trending/rss?geo=PR)
+- [querella](https://trends.google.com/trending/rss?geo=PR)
+- [aeropuerto internacional john f. kennedy](https://trends.google.com/trending/rss?geo=PR)
+- [vega baja](https://trends.google.com/trending/rss?geo=PR)
+- [golf](https://trends.google.com/trending/rss?geo=PR)
+- [pelicans - lakers](https://trends.google.com/trending/rss?geo=PR)
+- [knicks vs rockets](https://trends.google.com/trending/rss?geo=PR)
+- [warriors - grizzlies](https://trends.google.com/trending/rss?geo=PR)
+- [nicolás maduro](https://trends.google.com/trending/rss?geo=PR)
+- [weather tomorrow](https://trends.google.com/trending/rss?geo=PR)
