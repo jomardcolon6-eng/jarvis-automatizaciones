@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-14
+# Deportes diario - 2026-12-15
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in](https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers) - 2026-12-14T12:24:51Z
-- [State of NL East: Best move, biggest need, who's on the rise and more](https://www.espn.com/mlb/story/_/id/50753616/nl-east-state-mets-phillies-braves-marlins-nationals) - 2026-12-14T12:24:49Z
-- [ESPN fantasy baseball rankings: 2027 category and roto leagues](https://www.espn.com/fantasy/baseball/story/_/id/35438162/fantasy-baseball-rankings-head-head-rotisserie-2027) - 2026-12-14T12:08:45Z
-- [How an NBA Cup run turned around the Boston Celtics' season](https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around) - 2026-12-14T11:53:37Z
-- [January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?](https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee) - 2026-12-14T11:17:38Z
-- [2026 NFL playoff picture: Chances to make it, risers and fallers in Week 14](https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl) - 2026-12-14T11:00:13Z
-- [Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?](https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen) - 2026-12-14T11:00:07Z
-- [2027 NFL draft order projections for Round 1, chances for top pick in Week 14](https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks) - 2026-12-14T11:00:07Z
-- [Quiet by nature, loud in impact: How Patrick Graham is energizing Steelers' defense](https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense) - 2026-12-14T11:00:03Z
-- [NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate](https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-14T10:57:16Z
-- [Enzo Maresca: Thinking about Man City appeal is a 'waste of energy'](https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches) - 2026-12-14T10:51:42Z
-- [Man City lawyer 'confident' as appeal against guilty verdict begins in London](https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict) - 2026-12-14T10:30:06Z
-- [Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa](https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa) - 2026-12-14T10:27:58Z
-- [Penguins host the Lightning after shootout win](http://www.espn.com/nhl/preview?gameId=401892935) - 2026-12-14T09:11:41Z
-- [Nashville takes on Seattle following overtime win](http://www.espn.com/nhl/preview?gameId=401892938) - 2026-12-14T09:11:40Z
+- [Hull in the Champions League? No possession, no problem -- how they're defying odds](https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie) - 2026-12-15T11:57:24Z
+- [Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs](https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs) - 2026-12-15T11:54:16Z
+- [2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances](https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks) - 2026-12-15T11:49:42Z
+- [NBA trade season preview: Key decisions and deals to watch for all 30 teams](https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities) - 2026-12-15T11:48:06Z
+- [Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL](https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu) - 2026-12-15T11:33:55Z
+- ['An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'](https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes) - 2026-12-15T11:28:31Z
+- [NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings](https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats) - 2026-12-15T11:27:10Z
+- [Gerrard on Slot's comments about Liverpool departure: 'Respectfully, don't speak'](https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league) - 2026-12-15T11:02:28Z
+- [The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?](https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky) - 2026-12-15T11:02:05Z
+- [Is Quinnen Williams having a DPOY season for Cowboys?](https://www.espn.com/nfl/story/_/id/50781282/dallas-cowboys-quinnen-williams-dpoy) - 2026-12-15T11:00:03Z
+- [He's not WR1, but Bengals star Tee Higgins is a vital X factor](https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense) - 2026-12-15T11:00:02Z
+- [NHL Tonight: Rangers-Devils highlights a massive Tuesday of hockey](https://www.espn.com/nhl/story/_/id/50781797/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting) - 2026-12-15T10:54:02Z
+- [Transfer rumors, news: Bayern Munich eye Arsenal's Kai Havertz as Harry Kane backup](https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane) - 2026-12-15T10:51:53Z
+- [Keller: USMNT's Adams needs to forget about his performance vs. Arsenal](https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal) - 2026-12-15T09:21:31Z
+- [Sharks play the Golden Knights after Smith's 2-goal showing](http://www.espn.com/nhl/preview?gameId=401892945) - 2026-12-15T09:11:32Z
