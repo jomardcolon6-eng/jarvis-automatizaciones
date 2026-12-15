@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-14
+# Música diaria - 2026-12-15
 
 Fuente: https://www.billboard.com/feed/
 
-- [‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models](https://www.billboard.com/culture/tv-film/the-voice-celebrity-edition-eclectic-cast-1236405833/) - Mon, 14 Dec 2026 16:06:38 +0000
-- [Olivia Rodrigo On Why Her 2026 Was ‘Defined By Daisy Chain Fields’](https://www.billboard.com/music/pop/olivia-rodrigo-daisy-chain-fields-festival-interview-1236402152/) - Mon, 14 Dec 2026 16:05:30 +0000
-- [Don Toliver, 2Pac, Jay-Z & More Rappers With Two or More No. 1 Billboard 200 Albums in a Calendar Year](https://www.billboard.com/lists/rappers-multiple-number-one-albums-calendar-year-billboard/) - Mon, 14 Dec 2026 16:02:35 +0000
-- [Top 10 Highest Grossing Rap Tours of the Year](https://www.billboard.com/lists/top-10-rap-tours-2026/) - Mon, 14 Dec 2026 15:55:13 +0000
-- [‘We Can’t Leave’: Sin Bandera Reflects on 25 Years of Music and Connection](https://www.billboard.com/music/latin/sin-bandera-25-aniversary-escenas-tour-interview-1236405789/) - Mon, 14 Dec 2026 15:45:53 +0000
-- [The 10 Biggest Latin Music Stories of 2026](https://www.billboard.com/lists/biggest-latin-music-stories-2026/) - Mon, 14 Dec 2026 15:00:00 +0000
-- [Camilo on Coffee Rituals, Family & Touring | Cafecito Con](https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/) - Mon, 14 Dec 2026 15:00:00 +0000
-- [Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record](https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/) - Mon, 14 Dec 2026 14:41:43 +0000
-- [Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday](https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/) - Mon, 14 Dec 2026 14:09:11 +0000
-- [Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act](https://www.billboard.com/pro/olivia-rodrigo-billie-eilish-massachusetts-ticket-reform/) - Mon, 14 Dec 2026 14:00:00 +0000
+- [Andrea Bocelli Defends Performing at Gala For Pres. Trump and G20 Leaders in Florida: ‘Donald Trump Was Also Elected by the Americans’](https://www.billboard.com/music/music-news/andrea-bocelli-defends-performance-gala-trump-g20-leaders-1236406824/) - Tue, 15 Dec 2026 16:20:21 +0000
+- [Meet the Superfans Who Attended All 30 Nights of Harry Styles’ Madison Square Garden Residency](https://www.billboard.com/music/pop/harry-styles-madison-square-garden-residency-fans-30-nights-1236402783/) - Tue, 15 Dec 2026 16:06:02 +0000
+- [Harry Styles’ ‘Together, Together’ MSG Residency: Photos of the Exclusive Merch](https://www.billboard.com/photos/harry-styles-together-together-msg-residency-merch-photos-1236399286/) - Tue, 15 Dec 2026 16:05:27 +0000
+- [Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA](https://www.billboard.com/music/awards/keke-palmer-host-2027-actor-awards-sag-aftra-1236406816/) - Tue, 15 Dec 2026 16:02:52 +0000
+- [Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award](https://www.billboard.com/music/awards/melissa-mccarthy-golden-globes-carol-burnett-award-2027-1236399521/) - Tue, 15 Dec 2026 15:49:46 +0000
+- [Top 10 Highest Grossing R&B Tours of the Year](https://www.billboard.com/lists/top-10-rb-tours-2026/) - Tue, 15 Dec 2026 15:44:43 +0000
+- [Don Toliver, Mariah Carey, Wham! & More: Highlights of This Week’s Billboard Charts](https://www.billboard.com/lists/don-toliver-mariah-carey-wham-chart-highlights-dec-19-2026/) - Tue, 15 Dec 2026 15:38:44 +0000
+- [Slayyyter’s ‘Wor$t Girl in America’ Returns to No. 1 on Top Dance Albums Chart After Deluxe ‘Wor$t Man in America’ Release](https://www.billboard.com/music/chart-beat/slayyyter-worst-girl-in-america-number-1-top-dance-albums-2-1236406801/) - Tue, 15 Dec 2026 15:22:03 +0000
+- [Vydia Founder/CEO Roy LaManna Announces Exit](https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/) - Tue, 15 Dec 2026 15:00:00 +0000
+- [FKA Twigs, Roy Blair & SAILORR Earn Their First Hot 100 Hits Thanks to Don Toliver Collabs](https://www.billboard.com/music/chart-beat/don-toliver-fka-twigs-roy-blair-sailorr-first-hot-100-hits-1236406799/) - Tue, 15 Dec 2026 14:56:58 +0000
