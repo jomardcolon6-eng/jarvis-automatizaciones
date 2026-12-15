@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-14 15:07 UTC (9:15 AM AST)
+Actualizado: 2026-12-15 14:59 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [5 Biggest Lessons Hollywood Learned From The 2026 Box Office](https://www.slashfilm.com/2342196/hollywood-2026-box-office-lessons/)
-  - Publicado: Mon, 14 Dec 2026 15:00:00 +0000
-- [Cameron Diaz's 103-Minute Action Comedy Is Officially Netflix's Biggest Streaming Hit](https://www.slashfilm.com/2344846/cameron-diaz-action-comedy-bad-day-streaming-netflix/)
-  - Publicado: Mon, 14 Dec 2026 13:30:30 +0000
-- [Melissa McCarthy's True Crime Miniseries Is Officially Netflix's Biggest Streaming Hit](https://www.slashfilm.com/2344821/melissa-mccarthy-true-crime-miniseries-the-murder-of-jonbenet-ramsey-streaming-netflix/)
-  - Publicado: Mon, 14 Dec 2026 13:07:46 +0000
-- [The Best Format To Watch Dune: Part Three In If You Can't See It In IMAX](https://www.slashfilm.com/2337701/dune-part-three-best-format-watch-not-imax/)
-  - Publicado: Mon, 14 Dec 2026 13:00:00 +0000
-- [Doctor Doom & Iron Man Are Way More Connected Than You Think](https://www.slashfilm.com/2341375/doctor-doom-iron-man-connection-explained/)
-  - Publicado: Mon, 14 Dec 2026 12:30:00 +0000
-- [48 Years Later, Lois Lane's Best Superman Line Is Still The Greatest Superhero Movie Quote](https://www.slashfilm.com/2330960/lois-lane-best-superman-line-greatest-superhero-movie-quote/)
-  - Publicado: Mon, 14 Dec 2026 09:10:00 +0000
-- [Harry Dean Stanton And David Lynch's Acclaimed Neo-Western Movie Is Streaming For Free](https://www.slashfilm.com/2339658/harry-dean-stanton-david-lynch-neo-western-movie-streaming-free-lucky/)
-  - Publicado: Mon, 14 Dec 2026 01:45:00 +0000
-- [Jim Backus Based His Gilligan's Island Character On A Forgotten Earlier Role](https://www.slashfilm.com/2340996/jim-backus-based-gilligans-island-character-earlier-role-hubert-updike-iii/)
-  - Publicado: Mon, 14 Dec 2026 00:30:00 +0000
-- [Ben Affleck And Matt Damon Auditioned For The Same Role In Tim Burton's Batman](https://www.slashfilm.com/2343708/ben-affleck-matt-damon-audition-robin-role-tim-burton-batman/)
-  - Publicado: Mon, 14 Dec 2026 00:00:00 +0000
-- [Stephen King's Gothic Horror Series With A Two-Time Oscar Winner Never Got A Second Season](https://www.slashfilm.com/2343667/stephen-king-gothic-horror-series-oscar-winner-adrien-brody-chapelwaite/)
-  - Publicado: Sun, 13 Dec 2026 23:00:00 +0000
-- [Project Hail Mary Author Andy Weir Created A Sci-Fi TV Pilot That Never Became A Series](https://www.slashfilm.com/2338506/project-hail-mary-author-sci-fi-tv-pilot-mission-control/)
-  - Publicado: Sun, 13 Dec 2026 22:00:00 +0000
-- [Top Gun's Most Iconic Scene Nearly Got Director Tony Scott Fired](https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/)
-  - Publicado: Sun, 13 Dec 2026 21:00:00 +0000
-- [Ian McKellen's Forgotten Stephen King Movie Flopped At The Box Office Right Before X-Men](https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/)
-  - Publicado: Sun, 13 Dec 2026 20:45:00 +0000
-- [The Walking Dead's Downfall Can Be Traced Back To One Moment](https://www.slashfilm.com/2342423/the-walking-dead-downfall-moment/)
-  - Publicado: Sun, 13 Dec 2026 20:00:00 +0000
-- [After Gilligan's Island, Jim Backus Guest Starred On A Sci-Fi Detective Show That Inspired The X-Files](https://www.slashfilm.com/2342396/gilligans-island-jim-backus-sci-fi-detective-show-x-files-inspiration-kolchak/)
-  - Publicado: Sun, 13 Dec 2026 19:00:00 +0000
+- [Narnia: The Magician's Nephew Trailer: Greta Gerwig's Netflix Fantasy Movie Reveals Meryl Streep's Aslan Voice](https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/)
+  - Publicado: Tue, 15 Dec 2026 13:03:07 +0000
+- [How To Watch I Play Rocky At Home](https://www.slashfilm.com/2346340/how-watch-i-play-rocky-home/)
+  - Publicado: Tue, 15 Dec 2026 12:50:09 +0000
+- [5 Best Documentaries Of 2026, Ranked](https://www.slashfilm.com/2342626/best-documentaries-2026-ranked/)
+  - Publicado: Tue, 15 Dec 2026 12:45:00 +0000
+- [First Avengers: Doomsday Reactions Paint A Grim Picture Despite A Few Highlights](https://www.slashfilm.com/2346324/avengers-doomsday-first-reactions/)
+  - Publicado: Tue, 15 Dec 2026 12:18:42 +0000
+- [87 Years Later, Scarlett O'Hara's Final Line Remains The Greatest Closing Quote In Movie History](https://www.slashfilm.com/2338357/scarlett-ohara-final-line-greatest-closing-quote-movie-history/)
+  - Publicado: Tue, 15 Dec 2026 09:10:00 +0000
+- [Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close](https://www.slashfilm.com/2343885/star-trek-creator-gene-roddenberry-theory-cast-stay-close/)
+  - Publicado: Tue, 15 Dec 2026 01:45:00 +0000
+- [Scarlett Johansson's Early Career Included A Role In A Christmas Movie Sequel](https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/)
+  - Publicado: Mon, 14 Dec 2026 23:00:00 +0000
+- [Star Trek Boss Alex Kurtzman To Exit Franchise In Major Shake-Up At CBS Studios](https://www.slashfilm.com/2346055/star-trek-boss-alex-kurtzman-exit-franchise-cbs-studios/)
+  - Publicado: Mon, 14 Dec 2026 22:35:39 +0000
+- [John Travolta Starred In A Comedy Flop With 0% On Rotten Tomatoes Right Before Pulp Fiction](https://www.slashfilm.com/2343851/john-travolta-comedy-flop-look-whos-talking-now-before-pulp-fiction/)
+  - Publicado: Mon, 14 Dec 2026 21:00:00 +0000
+- [Chris Evans And Mckenna Grace's Emotional Drama Is One Of Netflix's Biggest Streaming Hits](https://www.slashfilm.com/2345763/chris-evans-mckenna-grace-drama-gifted-streaming-netflix/)
+  - Publicado: Mon, 14 Dec 2026 19:49:25 +0000
+- [After Top Gun, Glen Powell Starred In Another Fighter Pilot Movie With A Fired Marvel Actor](https://www.slashfilm.com/2337949/top-gun-glen-powell-fighter-pilot-movie-marvel-actor-jonathan-majors-devotion/)
+  - Publicado: Mon, 14 Dec 2026 19:45:00 +0000
+- [Avengers: Doomsday Directors Officially Confirm Whether Cillian Murphy Is Doctor Doom](https://www.slashfilm.com/2345756/avengers-doomsday-directors-cillian-murphy-doctor-doom/)
+  - Publicado: Mon, 14 Dec 2026 19:43:29 +0000
+- [Why Steve Rogers Doesn't Wear A Superhero Suit In Avengers: Doomsday](https://www.slashfilm.com/2345500/steve-rogers-no-superhero-suit-avengers-doomsday-explained/)
+  - Publicado: Mon, 14 Dec 2026 17:42:09 +0000
+- [An Unexpected Movie Stole The Top Spot At The Box Office From The Hunger Games](https://www.slashfilm.com/2345493/zero-ad-the-birth-of-christ-top-box-office-spot-the-hunger-games/)
+  - Publicado: Mon, 14 Dec 2026 17:35:55 +0000
+- [The Lord Of The Rings: The Hunt For Gollum Trailer Reveals Jamie Dornan As Aragorn](https://www.slashfilm.com/2345453/the-lord-of-the-rings-the-hunt-for-gollum-trailer-jamie-dornan-aragorn/)
+  - Publicado: Mon, 14 Dec 2026 17:18:51 +0000
