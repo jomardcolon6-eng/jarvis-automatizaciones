@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-14 16:54 UTC (11:15 AM AST)
+Actualizado: 2026-12-15 16:53 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Redfin’s Optimistic 2027 Housing Market Prediction](https://www.biggerpockets.com/blog/on-the-market-486)
+  - Publicado: Tue, 15 Dec 2026 12:00:33 +0000
 - [He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)](https://www.biggerpockets.com/blog/rookie-809)
   - Publicado: Mon, 14 Dec 2026 12:00:42 +0000
 - [68 Rental Units in Just 4 Years, Starting with Almost No Money & Experience](https://www.biggerpockets.com/blog/real-estate-1369)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 04 Dec 2026 12:00:50 +0000
 - [The Worst Housing Market in 3 Decades | 2027 Predictions](https://www.biggerpockets.com/blog/real-estate-1365)
   - Publicado: Fri, 04 Dec 2026 12:00:36 +0000
-- [She Sold Everything, Then Bought Duplexes in a City She’s Never Visited: How Violeta Sandoval Built 10 Doors](https://www.biggerpockets.com/blog/deal-diary-violeta-sandoval)
-  - Publicado: Thu, 03 Dec 2026 18:10:32 +0000
