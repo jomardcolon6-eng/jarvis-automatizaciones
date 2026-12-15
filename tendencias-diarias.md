@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-14
+# Tendencias diarias - 2026-12-15
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-14 (UTC)
+Actualizado: 2026-12-15 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-14 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>drew carey price is right</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_Fo1th-K3Q6S4aaTVnAyg8QOcEb5ze8zezR5qSNNX5XCgQN_wUZ1jJLStPys</ht:picture>
-			<ht:picture_source>WUSA9</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>&apos;The Price Is Right&apos; is airing a live holiday special. Here&apos;s how to watch and stream</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wusa9.com/article/news/nation-world/the-price-is-right-drew-carey-20-years-holiday-special/507-289025a7-3a12-4556-aa7a-47c5ccdfda26</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_Fo1th-K3Q6S4aaTVnAyg8QOcEb5ze8zezR5qSNNX5XCgQN_wUZ1jJLStPys</ht:news_item_picture>
-				<ht:news_item_source>WUSA9</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘The Price Is Right’ live show: What you didn’t see on TV, from the model who almost vomited to the ‘Big Brother’ and ‘Survivor’ cameos</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.goldderby.com/tv/2026/the-price-is-right-live-show-backstage-drew-carey-big-wheel/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRpDKDUcMKCozYj-8N9D-L12Lt491ZUiuQE81Pvui0V4UJQT9oS8_f8IvdT0Q</ht:news_item_picture>
-				<ht:news_item_source>Gold Derby</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>&apos;Price Is Right&apos; Goes Live, Charlie Brown Streams for Free, &apos;Gilded Age&apos; Wages War, Finding &apos;Happiness&apos; on PBS</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tvinsider.com/1325878/the-price-is-right-at-night-live-holiday-special-a-charlie-brown-christmas-the-gilded-age-happiness/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrI0Ju1DPADTNOFpf5RbAREfLn1yphkcysTIjTBq3xbTlf7Kmf1NJd-SKTiSY</ht:news_item_picture>
-				<ht:news_item_source>TV Insider</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>angel reese</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlFhlj3-QQ87FmsvjG_ANlfSQGwg-UWnOdDCInf2vwlmupXnCMv1eXZ8hGKck</ht:picture>
-			<ht:picture_source>Yahoo Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Atlanta Dream’s Angel Reese Announces Foundation Update</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/wnba/articles/atlanta-dream-angel-reese-announces-235031927.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlFhlj3-QQ87FmsvjG_ANlfSQGwg-UWnOdDCInf2vwlmupXnCMv1eXZ8hGKck</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Atlanta Dream’s Angel Reese Reveals Exciting News About Her Foundation</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://twaslnews1.twaslnews.com/9522289/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6piK6ceh61mJSWcz8Wb9NvTjtxVmkToXj6cJ4zl68wYH_VlSRcaqzZSn_6pk</ht:news_item_picture>
-				<ht:news_item_source>شبكة تواصل الإخبارية</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Angel Reese&apos;s $60,000 Hermès Birkin Bag Scores a Slam Dunk at Her Boyfriend&apos;s NBA Game</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/fashion/articles/angel-reeses-60-000-herm-110000921.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK9QFxhKkdrFEjyCjZuAqN0qw6ldMAgxoHpFREGIdLnUnf-ijc69WIemw3PKU</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>elizabeth holmes</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjyhhktPOgpFcU9shpuVeXvcCMW8k-kIEtvcyqmYZ2X7zkNVHEfYABbZ1p33E</ht:picture>
-			<ht:picture_source>People.com</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Amanda Seyfried on Joining the Elizabeth Holmes Doc</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/amanda-seyfried-says-a-lot-of-people-in-her-life-were-not-super-supportive-of-her-participating-in-elizabeth-holmes-doc-12357894</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjyhhktPOgpFcU9shpuVeXvcCMW8k-kIEtvcyqmYZ2X7zkNVHEfYABbZ1p33E</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>&apos;You Can See Everything&apos; Cinematographer on Capturing Tense Dinner Scene</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://variety.com/2026/artisans/news/you-can-see-everything-dinner-elizabeth-holmes-1236969371/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGCnkYzjv62w8zNKrsom2gC76wI5E4084OoHwfVobuGAD7WQxu3o8zJpwE4JY</ht:news_item_picture>
-				<ht:news_item_source>Variety</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Video: How Amanda Seyfried Decided to Play Elizabeth Holmes Again</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/video/magazine/100000011330274/amanda-seyfried-on-you-can-see-everything.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRart9V2Q8ywkNDvzydPUXE5FBUyjWLZBYLX1AK_PN2Gt8GObPs4nI-SVe0Lpo</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>kim chiu</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkwUFLFPi9IznFtODfdbR9nOSogvvC-t9dD286enYU9A0nH8QjYrYELZrgR8E</ht:picture>
-			<ht:picture_source>ABS-CBN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Kim Chiu announces pregnancy</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/14/kim-chiu-announces-pregnancy-2027</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkwUFLFPi9IznFtODfdbR9nOSogvvC-t9dD286enYU9A0nH8QjYrYELZrgR8E</ht:news_item_picture>
-				<ht:news_item_source>ABS-CBN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Kim Chiu confirms she’s expecting her first child</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://cebudailynews.inquirer.net/794173/kim-chiu-confirms-shes-expecting-her-first-child</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsMN1q1RRZHWX4_a9t4N9bJtbOxs9KKAc1Z9AHLLsncETL1KpLU-QaHyMFdQ</ht:news_item_picture>
-				<ht:news_item_source>Cebu Daily News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Kim Chiu announces pregnancy in latest vlog</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.dzrh.com.ph/post/kim-chiu-announces-pregnancy-in-latest-vlog</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgNstCfu6Zt80aatphSR8jDI_K2HxZLXcF7sesDRloNVWNBUq0XEnYYGQ3W18</ht:news_item_picture>
-				<ht:news_item_source>DZRH News</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>the walking dead: daryl dixon</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv2nktjqh89uglCaWOFYziVaDUAshSREVq24EiD_oAZPPNz7H0BIOmjnki_fM</ht:picture>
-			<ht:picture_source>Yahoo</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>It’s Officially the End of an Era for ‘The Walking Dead: Daryl Dixon’</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/officially-end-era-walking-dead-230012660.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv2nktjqh89uglCaWOFYziVaDUAshSREVq24EiD_oAZPPNz7H0BIOmjnki_fM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>AMC finally gives Walking Dead fans what they want, but it&apos;s a bittersweet announcement</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://undeadwalking.com/amc-the-walking-dead-fans-want-bittersweet-announcement-explained</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSu3KrYLPRqpFjRGv3Vx3FWwjQkLNTpdvTApBmNUQfY3YrhE41jTLyCzLEBnc</ht:news_item_picture>
-				<ht:news_item_source>Undead Walking</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Save The Dates: Daryl Dixon&apos;s Final Season, Criminal Trailer, And More</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tvline.com/2341465/the-walking-dead-daryl-dixon-season-4-release-date-criminal-trailer-prime-video/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ4-M1LYzrl85oTzmwM0axrUF_jItxJc_A0jP3wcnftnqd91lUDm36IKuSMlI</ht:news_item_picture>
-				<ht:news_item_source>TVLine</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>waymo empty robotaxi miles</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV30MKpgoPfw0CmD1cprChXyH3XdTDQkTnGnMSipp0mUV4CSsRRUjYb_09NlM</ht:picture>
-			<ht:picture_source>SFGATE</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Waymo is increasingly driving around with no passengers</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sfgate.com/tech/article/waymo-september-report-22569532.php</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV30MKpgoPfw0CmD1cprChXyH3XdTDQkTnGnMSipp0mUV4CSsRRUjYb_09NlM</ht:news_item_picture>
-				<ht:news_item_source>SFGATE</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://futurism.com/advanced-transport/half-miles-waymo-empty</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY_U6LA3abQOQjmQ5JJ_afPeUGdT4k_9hE9l7osTOU9UnhVhVzNzUXIC9yp3o</ht:news_item_picture>
-				<ht:news_item_source>Futurism</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://urbanmilwaukee.com/2026/12/13/urban-reads-waymo-robotaxis-rack-up-miles-with-no-one-on-board/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn6Tfj-KeAVi87qDH1p7RpT6A7aWJ3RUpcrrGJUJIB53EXjNcxpmTU6CIh0ZY</ht:news_item_picture>
-				<ht:news_item_source>Urban Milwaukee</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>severe thunderstorm warning</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 05:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQatAN1ZzhfGRD1g5mmlNl4OYMqBodRUDnlLVADgALcZkOsAiGgpphWnDcHH7A</ht:picture>
-			<ht:picture_source>The State</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>UPDATE: Thunderstorms with damaging winds in Lowcountry Monday, says the NWS</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thestate.com/news/weather-news/article318544390.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQatAN1ZzhfGRD1g5mmlNl4OYMqBodRUDnlLVADgALcZkOsAiGgpphWnDcHH7A</ht:news_item_picture>
-				<ht:news_item_source>The State</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Severe Thunderstorm Warning Issued in Berkeley, Charleston, Colleton and Dorchester, South Carolina</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://cedarnews.net/newstasks/1282108/severe-thunderstorm-warning-berkeley-charleston-colleton-south-carolina/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtpOlSWIDmNn5lOvC8d3eIR1_0ccjtxxmUJHv4BRDCYk0RCAfEjmMeH3J1XA8</ht:news_item_picture>
-				<ht:news_item_source>cedarnews.net</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Weather alert issued for Union County Thursday evening - gusts up to 40 mph</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsobserver.com/news/weather-news/article318499946.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ySOMC5jf_NYnF8MSeDZLDUs6SN8_S97n8-F4gxsOJJPXiC8Hu0PRiHeZ-ws</ht:news_item_picture>
-				<ht:news_item_source>Raleigh News &amp; Observer</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>mtg commander update</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYlEBylodjWy8bfN0YQW-1m7Lcvqg8VjlLZkWHK2FKEXKC59uhpRxKpDSvw-k</ht:picture>
-			<ht:picture_source>Limapagi</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Wizards Prepares 9000 Word Commander Update for December 14</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.limapagi.id/en/wizards-commander-update-december-14</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYlEBylodjWy8bfN0YQW-1m7Lcvqg8VjlLZkWHK2FKEXKC59uhpRxKpDSvw-k</ht:news_item_picture>
-				<ht:news_item_source>Limapagi</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>MTG Designer Reveals Upcoming 9000-Word Commander Update Is “A lot”</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://mtgrocks.com/mtg-designer-reveals-9000-word-commander-update/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNr36nYxiRABnFTPdOz-Epp2sLUJg5SBJj4VCNQN25xjMim12M2yLGo5lYWPM</ht:news_item_picture>
-				<ht:news_item_source>MTG Rocks</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Gavin Verhey Just Teased “Over 9,000 Words” For MTG Commander Banned &amp; Restricted Update</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thegamer.com/mtg-december-commander-bans-gavin-verhey-article-tease/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLfqhA7vUFUQlId1f7KEXUisc0FnKKMcgUqCCMHo1zwABvKLsOuIDApMV7j4Y</ht:news_item_picture>
-				<ht:news_item_source>TheGamer</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>bmy stock</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 04:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNjewZZoTrxKtoDGrTpeQrArYe46nY8dvO9Bck-V3yXHxerN6XaT2rEnMM7LE</ht:picture>
-			<ht:picture_source>CNBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Bristol Myers, J&amp;J drug fails to prevent repeat strokes in late-stage trial</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNjewZZoTrxKtoDGrTpeQrArYe46nY8dvO9Bck-V3yXHxerN6XaT2rEnMM7LE</ht:news_item_picture>
-				<ht:news_item_source>CNBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Bristol Myers and J&amp;J’s Stroke Drug Fails in Late-Stage Study</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-14/bristol-myers-and-j-j-s-stroke-drug-fails-in-late-stage-study</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHFvwqZw3PMO8pzzzt9lLByyIV7_m5YGFz5CyxWWfkJomOKHxqnMU_iTS29ro</ht:news_item_picture>
-				<ht:news_item_source>Bloomberg</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Next-generation blood thinner from Bristol Myers Squibb, J&amp;J fails another key trial</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoNMwKEFModc6JtUm7we9d9Sr45vvW_UqfQMpDbDgsUVFVTBCOOgJHH910KGE</ht:news_item_picture>
-				<ht:news_item_source>STAT</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>detroit weather</title>
+			<title>the rock</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 14 Dec 2026 04:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUGkguA4tkuAsqDuZDp9DpT-t4eLKgWSWreXzTlXgvQYca5jHT2nziec38mRw</ht:picture>
-			<ht:picture_source>ClickOnDetroit | WDIV Local 4</ht:picture_source>
+			<pubDate>Tue, 15 Dec 2026 05:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2SmEyRhSUW_w-364MgYTKMdF_TbnfFJ4bH8F8Gco3ftGk45dmfuu5z900T5Y</ht:picture>
+			<ht:picture_source>Yahoo Sports</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>4Warn Weather Alert: Accumulating snow expected across portions of Southeast Michigan</ht:news_item_title>
+				<ht:news_item_title>TNA&apos;s Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.clickondetroit.com/weather/2026/12/14/4warn-weather-alert-accumulating-snow-expected-across-portions-of-southeast-michigan/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUGkguA4tkuAsqDuZDp9DpT-t4eLKgWSWreXzTlXgvQYca5jHT2nziec38mRw</ht:news_item_picture>
-				<ht:news_item_source>ClickOnDetroit | WDIV Local 4</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/wrestling/articles/tnas-matt-jeff-hardy-share-193000298.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2SmEyRhSUW_w-364MgYTKMdF_TbnfFJ4bH8F8Gco3ftGk45dmfuu5z900T5Y</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Metro Detroit prepares for first snowfall of the season</ht:news_item_title>
+				<ht:news_item_title>TNA&apos;s Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/detroit/video/metro-detroit-prepares-for-first-snowfall-of-the-season/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmu4qlPHRGSpQSWEHiouW6LjleqQQtA77hv6vWl-a5PwL5WL_5-M6OatpR_Xw</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
+				<ht:news_item_url>https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSAqpUJ1JJ-nBrkgMFrekgE0SR0jmYe_qTSGN6F7yl9jL1ltWNWnML5-8fo70</ht:news_item_picture>
+				<ht:news_item_source>Wrestling Inc.</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>First snowy roads possible, here’s the timeline</ht:news_item_title>
+				<ht:news_item_title>The Rock&apos;s Returning $2 Billion Franchise Will Be The End Of An Era (&amp; He&apos;s Already Started A New One)</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.mlive.com/weather/2026/12/first-snowy-roads-possible-heres-the-timeline.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO5aK5dviLEKWeTUqEvZzkGdC-nVhJhPOXNsRlRVAdmZpcB942JgUcdtu1S6Y</ht:news_item_picture>
-				<ht:news_item_source>MLive.com</ht:news_item_source>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/movies/articles/rocks-returning-2-billion-franchise-172017472.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtVLfAX7pY_jmJlyjMgnV3eBlJ58pgfrrwMl5Vx_lYvjY_vz91E2kXCbjlag8</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>weather this week</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrEY2wtmH4d4wm4K9slhQoYbf0GTkaUzzWmgD4FATOpaRqyfHZhYxfacYVVE</ht:picture>
+			<ht:picture_source>Yahoo</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Severe winter weather puts more than 10 million under flood watches, with tornado threats in Florida and snow in the Midwest</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/news/weather-news/article/severe-winter-weather-puts-more-than-10-million-under-flood-watches-with-tornado-threats-in-florida-and-snow-in-the-midwest-113311488.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrEY2wtmH4d4wm4K9slhQoYbf0GTkaUzzWmgD4FATOpaRqyfHZhYxfacYVVE</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Powerful storm unleashes heavy rain, damaging winds and snow from Midwest to East Coast</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.foxweather.com/weather-news/powerful-storm-heavy-rain-damaging-winds-midwest-east-coast</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1VoRRigdS5Y3gEWG7PfBhw6OaRqCyffFOvvK7JqP5olWu06O_gmgmifC3fw</ht:news_item_picture>
+				<ht:news_item_source>FOX Weather</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Storm system brings rain, wind and higher temperatures along the East Coast</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://apnews.com/article/winter-storm-east-coast-florida-4e889ffba4adfb0d3ab1b699ef63f796</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYHMHWBD52AgdN1x_8ZAj_y-QkzrZNkteCLDtSURyXd3JAQ0QmY__1ndTTTdc</ht:news_item_picture>
+				<ht:news_item_source>AP News</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>mongolia</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 05:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtA3-JJfBj0FmavBzYABknI9OiUpqIfbH7rfAqr4pnxtSUjHYBqPoLkBg_Fk</ht:picture>
+			<ht:picture_source>Cornell Chronicle</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>How an alum is shaping the next generation of leaders in Mongolia</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://news.cornell.edu/stories/2026/12/how-alum-shaping-next-generation-leaders-mongolia</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLtA3-JJfBj0FmavBzYABknI9OiUpqIfbH7rfAqr4pnxtSUjHYBqPoLkBg_Fk</ht:news_item_picture>
+				<ht:news_item_source>Cornell Chronicle</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>New dinosaur discovery shows bird relatives evolved along different paths</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAwmyEMFHEx-Dwz8MYgUcTc3qHYA8Qjx2ZrjH-znrr0-07h1jIdOVHD4lj0go</ht:news_item_picture>
+				<ht:news_item_source>Phys.org</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ancient predator with tiny arms tears up the rules of dinosaur evolution</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ699wW_MbU8KUhWrC0Pi5bsWAFR-g4En2MTXhwDGfED-nKywdiwJ79UULgaok</ht:news_item_picture>
+				<ht:news_item_source>New Scientist</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kevin o&apos;leary</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYKproF944lSqy4BbKKu-1V80ad5xC4aPa7oOKBzDW8SDWiIrpkLTPuJ1aGj8</ht:picture>
+			<ht:picture_source>Fortune</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Kevin O&apos;Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-square-foot one</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://fortune.com/2026/12/15/kevin-oleary-americans-smaller-homes-mortgage-rates-ai/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYKproF944lSqy4BbKKu-1V80ad5xC4aPa7oOKBzDW8SDWiIrpkLTPuJ1aGj8</ht:news_item_picture>
+				<ht:news_item_source>Fortune</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Mr. Wonderful: AI kill switch could kill the American Dream</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsnationnow.com/prime/mr-wonderful-ai-kill-switch-could-kill-the-american-dream/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQRY0IHuQqhpEfNIdR_59eslXQJ8QOz0FJoH3bA8Muhxyzu1Tbz3vAgOXrp5w</ht:news_item_picture>
+				<ht:news_item_source>NewsNation</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>10 Types of Businesses Expected to Disappear in the Next 10 Years</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.aol.com/articles/10-types-businesses-expected-disappear-163000000.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQwf_F7RwMb8kDXgQG3-qgAkhiXTNwL75vhmLw7eFPtsisf4VhuTMoegmvQLM</ht:news_item_picture>
+				<ht:news_item_source>AOL.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>g20 summit donald trump</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo1PTK26U0WsdOleXrVkY8UfbFPOtxgFShPrNVT4fMWozgFZEt4JkBEkbPZdw</ht:picture>
+			<ht:picture_source>CNN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Trump is showcasing the global system he destroyed at the G20</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnn.com/2026/12/15/politics/g20-trump-world-leaders-america-first</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo1PTK26U0WsdOleXrVkY8UfbFPOtxgFShPrNVT4fMWozgFZEt4JkBEkbPZdw</ht:news_item_picture>
+				<ht:news_item_source>CNN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6pOS3fG2uq1ykomXSWXxgWGxdgDSFy_KcySOqbM7sCGRVPWP5BgM4899Jhkw</ht:news_item_picture>
+				<ht:news_item_source>The Hill</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wsj.com/politics/policy/see-the-heads-of-state-and-tech-titans-who-attended-the-g-20-dinner-at-mar-a-lago-30a9a03d</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKhVBIpH1YEL0QFGwXPK66rwi9tRziMcShNq_rbbI68ojYkwyUBZr0ffCNTk</ht:news_item_picture>
+				<ht:news_item_source>WSJ</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kim raver new podcast venture</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrhpgvRqbH7NQKlLJ055RTeTj_97jA-xkvaUbC1HOPakYAMNH6g1j8s1QBHA</ht:picture>
+			<ht:picture_source>USA Today</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Dr. Teddy left &apos;Grey&apos;s Anatomy,&apos; but Kim Raver&apos;s 2027 gig has her back on call</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/14/kim-raver-health-podcast-greys-anatomy-exit/93229500007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrhpgvRqbH7NQKlLJ055RTeTj_97jA-xkvaUbC1HOPakYAMNH6g1j8s1QBHA</ht:news_item_picture>
+				<ht:news_item_source>USA Today</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Kim Raver on Launching Health Podcast After Playing a Doctor in ‘Grey’s Anatomy’ (Exclusive)</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://people.com/kim-raver-on-launching-health-podcast-after-playing-doctor-on-greys-anatomy-exclusive-12357505</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDSlU07ftCfALF2dkMYz0Jk42WDHzlRzudnoDOKh2OgVITJC9Q2B0tDkTIL8I</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>After Leaving ‘Grey’s Anatomy,’ Kim Raver Reveals Why She’s Launching a Health Podcast</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/interviews/articles/leaving-grey-anatomy-kim-raver-150059080.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jhMsHpZx7rADuiQK1Amq_hs6fMuq3SyAcIcot9LuqNNnuP5HrjOMdXTL4a8</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jumanji open world</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E</ht:picture>
+			<ht:picture_source>Rotten Tomatoes</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E</ht:news_item_picture>
+				<ht:news_item_source>Rotten Tomatoes</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX6SUXekGJcDjcQI1N2Mlm3KgBYrljpTbw90G6bqzwyhyOhqon6lESU2Emt0E</ht:news_item_picture>
+				<ht:news_item_source>The Independent</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Dwayne Johnson&apos;s Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4NVJEP-sBHMLmG3SIzALaVcou7viN0N48J6BUwIof_XAg6O5nRTfFtaab5Xo</ht:news_item_picture>
+				<ht:news_item_source>MovieWeb</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>travel vaccine</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s</ht:picture>
+			<ht:picture_source>WyoFile</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Measles outbreak in eastern Wyoming jumps to 29 infections</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://wyofile.com/measles-outbreak-in-eastern-wyoming-jumps-to-29-infections/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcRYrkmfGxKsEonIkA9s4oUbLv_rwTNwx_zDIQD5CMYWdqiw44qJp7MJdNt2s</ht:news_item_picture>
+				<ht:news_item_source>WyoFile</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Black Hills Pediatrics suspends walk-in visits amid measles outbreak</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.kotatv.com/2026/12/14/black-hills-pediatrics-suspends-walk-in-visits-amid-measles-outbreak/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhYdLgbTr7N9iSf-L3eoafHVQsZquVq4QZIgXD_g5aZHUPv3xoSWhvNv35qQ</ht:news_item_picture>
+				<ht:news_item_source>KOTA Territory News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Sheridan Memorial Hospital identifies measles case in Sheridan County</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.thesheridanpress.com/news/local/sheridan-memorial-hospital-identifies-measles-case-in-sheridan-county/article_06ddc704-79e9-493d-abb1-5af1e6149f41.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSob-3rxwJsxiWKpUqE_66OS2YkYQZTMPBSvTXo-klmSpVLf6pX5TYmdccQjlM</ht:news_item_picture>
+				<ht:news_item_source>The Sheridan Press</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>austin jewell inmate</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHc-wqChnzLkXqE4aHJ2fBORyefB-wIzlvVU9fOD06tAjgyp-0f9gC80IhrhY</ht:picture>
+			<ht:picture_source>WTHR</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>IDOC asking for information that might help in location, apprehension of inmate last seen leaving Edinburgh Correctional Facility</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wthr.com/article/news/crime/idoc-asking-for-information-that-might-help-in-location-apprehension-of-inmate-last-seen-leaving-edinburgh-correctional-facility-indiana/531-e7027ca2-26c0-42ef-977f-b2092de66646</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHc-wqChnzLkXqE4aHJ2fBORyefB-wIzlvVU9fOD06tAjgyp-0f9gC80IhrhY</ht:news_item_picture>
+				<ht:news_item_source>WTHR</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Inmate escapes Edinburgh Correctional, IDOC seeking information</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.indystar.com/story/news/crime/2026/12/15/indiana-inmate-escapes-edinburg-prison-austin-jewell/93242788007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpQnglFPl7O8u-3sT-dEQb-6_KRaUomuwnd488Ad4oKfbgRgry2nGBo_NP-Q</ht:news_item_picture>
+				<ht:news_item_source>IndyStar</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Department of Corrections searches for escaped Edinburgh inmate</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wishtv.com/news/crime-watch-8/department-of-corrections-searches-for-escaped-edinburgh-inmate/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq8jmUUaWn18ykAdizkIOWuOoCMZPr3OOnhPRKM2B3B5FxJ-onIL61YUhP3R8</ht:news_item_picture>
+				<ht:news_item_source>WISH-TV</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>in and out burger expansion</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 15 Dec 2026 04:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSem6uTY5-TSnkCNEBasZItkt4QLKse5-5cg_MAgtwSJfnv5vlCYw8FSMxpF_E</ht:picture>
+			<ht:picture_source>Inc.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>In-N-Out Is Expanding Again. But Its CEO Says 1 Part of America Is Still Off-Limits</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.inc.com/chloe-rosenberg/in-n-out-expanding-again-ceo-says-1-part-of-america-still-off-limits/91451209</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSem6uTY5-TSnkCNEBasZItkt4QLKse5-5cg_MAgtwSJfnv5vlCYw8FSMxpF_E</ht:news_item_picture>
+				<ht:news_item_source>Inc.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.foxbusiness.com/lifestyle/in-n-out-burger-breaks-ground-first-two-new-mexico-restaurants-expansion-continues</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmdrMCrA5gtyCMgPeL4ZJJ6CqdFyGeIyqKNNVM5E-XLSLh37VuSfxIt6ubU6w</ht:news_item_picture>
+				<ht:news_item_source>Fox Business</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>In-N-Out’s next expansion milestone is taking shape</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ktla.com/news/in-n-out-new-mexico-expansion/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbIJfemj7Nqw325VrdjQINJL8dgOixOvJHRNsQw2lHX5y33Wv-CiJqM687w8</ht:news_item_picture>
+				<ht:news_item_source>KTLA</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
