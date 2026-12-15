@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-14
+# Música nueva - 2026-12-15
 
 Fuente: https://www.billboard.com/feed/
 
-- [Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday](https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/) - Mon, 14 Dec 2026 14:09:11 +0000
-- [Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act](https://www.billboard.com/pro/olivia-rodrigo-billie-eilish-massachusetts-ticket-reform/) - Mon, 14 Dec 2026 14:00:00 +0000
-- [Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’](https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/) - Mon, 14 Dec 2026 13:30:26 +0000
-- [2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’](https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/) - Mon, 14 Dec 2026 13:00:00 +0000
-- [Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame](https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/) - Mon, 14 Dec 2026 13:00:00 +0000
-- [Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video](https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/) - Mon, 14 Dec 2026 12:00:00 +0000
-- [Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’](https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/) - Mon, 14 Dec 2026 06:00:13 +0000
-- [Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show](https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/) - Mon, 14 Dec 2026 04:58:04 +0000
-- [Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music](https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/) - Mon, 14 Dec 2026 04:47:38 +0000
-- [Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death](https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/) - Sun, 13 Dec 2026 20:34:49 +0000
+- [Faouzia Explains How ‘Unethical’ Hit the Billboard Hot 100 | Up & Coming](https://www.billboard.com/video/faouzia-explains-how-unethical-hit-the-billboard-hot-100/) - Tue, 15 Dec 2026 14:00:00 +0000
+- [Walt Disney Died 60 Years Ago Today: Here Are 9 Ways He Changed the Entertainment Landscape](https://www.billboard.com/lists/walt-disney-impact-influence-anniversary/) - Tue, 15 Dec 2026 14:00:00 +0000
+- [JC Chasez Pops Out For Surprise Performance of *NSYNC Holiday Classic on ‘The Voice’ Season 30 Finale: Watch](https://www.billboard.com/music/pop/jc-chasez-surprise-performance-nsync-voice-season-30-finale-1236406788/) - Tue, 15 Dec 2026 13:40:49 +0000
+- [Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’](https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/) - Tue, 15 Dec 2026 12:42:33 +0000
+- [Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester](https://www.billboard.com/music/music-news/rod-stewart-ukraine-benefit-concert-songs-of-freedom-lineup-1236405835/) - Tue, 15 Dec 2026 09:00:00 +0000
+- [DMA’S Named Most-Played Artist on Australia’s Triple J in 2026](https://www.billboard.com/music/music-news/dmas-triple-j-most-played-artists-2026-1236406772/) - Tue, 15 Dec 2026 07:42:31 +0000
+- [‘The Voice’ Crowns Its Season 30 Winner](https://www.billboard.com/culture/tv-film/the-voice-season-30-winner-1236406765/) - Tue, 15 Dec 2026 06:04:34 +0000
+- [Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’](https://www.billboard.com/music/rb-hip-hop/usher-chris-brown-kings-rb-tour-ends-tampa-bay-concert-1236406465/) - Tue, 15 Dec 2026 01:47:47 +0000
+- [Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’](https://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/) - Tue, 15 Dec 2026 01:22:43 +0000
+- [Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online](https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/) - Tue, 15 Dec 2026 00:29:52 +0000
