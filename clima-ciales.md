@@ -1,15 +1,15 @@
-# Clima de Ciales - 2026-12-14 08:26 AST
+# Clima de Ciales - 2026-12-15 08:15 AST
 
 Fuente: Open-Meteo (sin clave, datos públicos)
 
-## 2026-12-14
-- Máxima: 30.1°C, mínima: 22.4°C
-- Probabilidad de lluvia: 94%
-
 ## 2026-12-15
-- Máxima: 30.6°C, mínima: 22.7°C
-- Probabilidad de lluvia: 73%
+- Máxima: 30.8°C, mínima: 22.8°C
+- Probabilidad de lluvia: 71%
 
 ## 2026-12-16
-- Máxima: 31.7°C, mínima: 22.1°C
-- Probabilidad de lluvia: 55%
+- Máxima: 30.2°C, mínima: 22.0°C
+- Probabilidad de lluvia: 35%
+
+## 2026-12-17
+- Máxima: 29.0°C, mínima: 21.0°C
+- Probabilidad de lluvia: 7%
