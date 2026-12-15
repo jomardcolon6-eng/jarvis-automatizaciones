@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-14 15:25 UTC (9:30 AM AST)
+Actualizado: 2026-12-15 15:08 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-  - Publicado: Sun, 13 Dec 2026 21:51:05 +0000
-- [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
-  - Publicado: Sun, 13 Dec 2026 20:00:00 +0000
-- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
-  - Publicado: Sun, 13 Dec 2026 19:33:17 +0000
-- [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
-  - Publicado: Sun, 13 Dec 2026 18:46:34 +0000
-- [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
-  - Publicado: Sun, 13 Dec 2026 17:05:00 +0000
-- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
-  - Publicado: Sun, 13 Dec 2026 16:00:00 +0000
-- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
-  - Publicado: Sun, 13 Dec 2026 15:00:00 +0000
-- [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
-  - Publicado: Sat, 12 Dec 2026 22:10:44 +0000
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
-  - Publicado: Sat, 12 Dec 2026 20:50:56 +0000
-- [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
-  - Publicado: Sat, 12 Dec 2026 20:00:00 +0000
-- [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
-  - Publicado: Sat, 12 Dec 2026 18:06:17 +0000
-- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-  - Publicado: Sat, 12 Dec 2026 18:00:00 +0000
-- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
-  - Publicado: Sat, 12 Dec 2026 17:27:55 +0000
-- [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
-  - Publicado: Sat, 12 Dec 2026 16:35:55 +0000
-- [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
-  - Publicado: Sat, 12 Dec 2026 16:12:00 +0000
+- [Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays](https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/)
+  - Publicado: Tue, 15 Dec 2026 15:02:42 +0000
+- [MetLife confirms data breach after November cyberattack](https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/)
+  - Publicado: Tue, 15 Dec 2026 14:28:43 +0000
+- [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+  - Publicado: Tue, 15 Dec 2026 14:00:00 +0000
+- [UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+  - Publicado: Tue, 15 Dec 2026 12:41:58 +0000
+- [Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
+  - Publicado: Tue, 15 Dec 2026 12:24:20 +0000
+- [Neuralwatt says it can double inference capacity without new power plants — here’s how](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+  - Publicado: Tue, 15 Dec 2026 12:00:00 +0000
+- [Shine Fusion raises over $300M for its unorthodox path to fusion power](https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/)
+  - Publicado: Tue, 15 Dec 2026 11:00:00 +0000
+- [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
+  - Publicado: Tue, 15 Dec 2026 01:06:42 +0000
+- [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
+  - Publicado: Tue, 15 Dec 2026 00:46:47 +0000
+- [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
+  - Publicado: Mon, 14 Dec 2026 23:13:28 +0000
+- [Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+  - Publicado: Mon, 14 Dec 2026 20:41:52 +0000
+- [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+  - Publicado: Mon, 14 Dec 2026 19:38:11 +0000
+- [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
+  - Publicado: Mon, 14 Dec 2026 19:32:28 +0000
+- [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
+  - Publicado: Mon, 14 Dec 2026 19:20:57 +0000
+- [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
+  - Publicado: Mon, 14 Dec 2026 19:13:47 +0000
