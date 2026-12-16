@@ -1,9 +1,31 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-15 14:59 UTC (9:15 AM AST)
+Actualizado: 2026-12-16 14:06 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [Dune: Part Three Director Denis Villeneuve Gave Florence Pugh One Crucial Note For Irulan](https://www.slashfilm.com/2345637/florence-pugh-irulan-dune-part-three-director-note/)
+  - Publicado: Wed, 16 Dec 2026 14:00:00 +0000
+- [Absolute Batman: Beyond Ark M Finally Introduces The Absolute Universe's Aquaman](https://www.slashfilm.com/2347711/absolute-batman-beyond-ark-m-aquaman/)
+  - Publicado: Wed, 16 Dec 2026 13:25:51 +0000
+- [55 Years Later, Clint Eastwood's Best Dirty Harry Line Remains The Greatest Cop Movie Quote](https://www.slashfilm.com/2343557/clint-eastwood-best-dirty-harry-line-greatest-cop-movie-quote/)
+  - Publicado: Wed, 16 Dec 2026 09:10:00 +0000
+- [Timothée Chalamet And Florence Pugh Starred In A Must-Watch Movie Before Dune](https://www.slashfilm.com/2344001/dune-timothee-chalamet-florence-pugh-must-watch-2019-movie-little-women/)
+  - Publicado: Wed, 16 Dec 2026 01:45:00 +0000
+- [Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record](https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/)
+  - Publicado: Wed, 16 Dec 2026 00:04:06 +0000
+- [Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide](https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/)
+  - Publicado: Tue, 15 Dec 2026 23:05:00 +0000
+- [Avengers: Doomsday Review: Marvel Hits A New Low With An Uninspired Infinity War Knock-Off](https://www.slashfilm.com/2347173/avengers-doomsday-marvel-movie-review/)
+  - Publicado: Tue, 15 Dec 2026 23:00:00 +0000
+- [Ben Affleck's Buffy The Vampire Slayer Cameo Was So Bad His Voice Was Dubbed](https://www.slashfilm.com/2336800/ben-affleck-buffy-the-vampire-slayer-cameo-dubbed/)
+  - Publicado: Tue, 15 Dec 2026 22:00:00 +0000
+- [2026's Best Comedy Series Finally Gets The Mockumentary Format Right](https://www.slashfilm.com/2344162/the-rise-and-fall-of-reggie-dinkins-2026-best-comedy-series-mockumentary-format/)
+  - Publicado: Tue, 15 Dec 2026 18:00:00 +0000
+- [J.K. Simmons' Netflix Christmas Movie Is A Must-Watch Every Holiday Season](https://www.slashfilm.com/2344017/jk-simmons-netflix-christmas-movie-must-watch-klaus/)
+  - Publicado: Tue, 15 Dec 2026 17:00:00 +0000
+- [Timothée Chalamet's Historical Touchstone For Paul In Dune: Part Three Is Surprising (And Accurate)](https://www.slashfilm.com/2340843/howard-hughes-timothee-chalamet-paul-atreides-dune-part-thre-inspiration/)
+  - Publicado: Tue, 15 Dec 2026 15:00:00 +0000
 - [Narnia: The Magician's Nephew Trailer: Greta Gerwig's Netflix Fantasy Movie Reveals Meryl Streep's Aslan Voice](https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/)
   - Publicado: Tue, 15 Dec 2026 13:03:07 +0000
 - [How To Watch I Play Rocky At Home](https://www.slashfilm.com/2346340/how-watch-i-play-rocky-home/)
@@ -12,25 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Tue, 15 Dec 2026 12:45:00 +0000
 - [First Avengers: Doomsday Reactions Paint A Grim Picture Despite A Few Highlights](https://www.slashfilm.com/2346324/avengers-doomsday-first-reactions/)
   - Publicado: Tue, 15 Dec 2026 12:18:42 +0000
-- [87 Years Later, Scarlett O'Hara's Final Line Remains The Greatest Closing Quote In Movie History](https://www.slashfilm.com/2338357/scarlett-ohara-final-line-greatest-closing-quote-movie-history/)
-  - Publicado: Tue, 15 Dec 2026 09:10:00 +0000
-- [Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close](https://www.slashfilm.com/2343885/star-trek-creator-gene-roddenberry-theory-cast-stay-close/)
-  - Publicado: Tue, 15 Dec 2026 01:45:00 +0000
-- [Scarlett Johansson's Early Career Included A Role In A Christmas Movie Sequel](https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/)
-  - Publicado: Mon, 14 Dec 2026 23:00:00 +0000
-- [Star Trek Boss Alex Kurtzman To Exit Franchise In Major Shake-Up At CBS Studios](https://www.slashfilm.com/2346055/star-trek-boss-alex-kurtzman-exit-franchise-cbs-studios/)
-  - Publicado: Mon, 14 Dec 2026 22:35:39 +0000
-- [John Travolta Starred In A Comedy Flop With 0% On Rotten Tomatoes Right Before Pulp Fiction](https://www.slashfilm.com/2343851/john-travolta-comedy-flop-look-whos-talking-now-before-pulp-fiction/)
-  - Publicado: Mon, 14 Dec 2026 21:00:00 +0000
-- [Chris Evans And Mckenna Grace's Emotional Drama Is One Of Netflix's Biggest Streaming Hits](https://www.slashfilm.com/2345763/chris-evans-mckenna-grace-drama-gifted-streaming-netflix/)
-  - Publicado: Mon, 14 Dec 2026 19:49:25 +0000
-- [After Top Gun, Glen Powell Starred In Another Fighter Pilot Movie With A Fired Marvel Actor](https://www.slashfilm.com/2337949/top-gun-glen-powell-fighter-pilot-movie-marvel-actor-jonathan-majors-devotion/)
-  - Publicado: Mon, 14 Dec 2026 19:45:00 +0000
-- [Avengers: Doomsday Directors Officially Confirm Whether Cillian Murphy Is Doctor Doom](https://www.slashfilm.com/2345756/avengers-doomsday-directors-cillian-murphy-doctor-doom/)
-  - Publicado: Mon, 14 Dec 2026 19:43:29 +0000
-- [Why Steve Rogers Doesn't Wear A Superhero Suit In Avengers: Doomsday](https://www.slashfilm.com/2345500/steve-rogers-no-superhero-suit-avengers-doomsday-explained/)
-  - Publicado: Mon, 14 Dec 2026 17:42:09 +0000
-- [An Unexpected Movie Stole The Top Spot At The Box Office From The Hunger Games](https://www.slashfilm.com/2345493/zero-ad-the-birth-of-christ-top-box-office-spot-the-hunger-games/)
-  - Publicado: Mon, 14 Dec 2026 17:35:55 +0000
-- [The Lord Of The Rings: The Hunt For Gollum Trailer Reveals Jamie Dornan As Aragorn](https://www.slashfilm.com/2345453/the-lord-of-the-rings-the-hunt-for-gollum-trailer-jamie-dornan-aragorn/)
-  - Publicado: Mon, 14 Dec 2026 17:18:51 +0000
