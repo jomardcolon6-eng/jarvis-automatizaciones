@@ -1,9 +1,25 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-15 15:45 UTC (10:15 AM AST)
+Actualizado: 2026-12-16 14:55 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part](https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/)
+  - Publicado: Wed, 16 Dec 2026 12:55:18 +0000
+- [Hyundai’s next Kona could bring back the electric version after all](https://electrek.co/2026/12/15/hyundais-next-kona-electric/)
+  - Publicado: Tue, 15 Dec 2026 22:09:00 +0000
+- [Rivian’s R2 just got $6,000 cheaper – and more range](https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/)
+  - Publicado: Tue, 15 Dec 2026 21:25:56 +0000
+- [Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]](https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/)
+  - Publicado: Tue, 15 Dec 2026 21:02:40 +0000
+- [This adorable new $16k electric mini pickup truck is actually street legal](https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/)
+  - Publicado: Tue, 15 Dec 2026 19:49:57 +0000
+- [BMW’s new i3 Touring leaks in a patent filing](https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/)
+  - Publicado: Tue, 15 Dec 2026 19:06:26 +0000
+- [Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/)
+  - Publicado: Tue, 15 Dec 2026 19:00:00 +0000
+- [BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day](https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/)
+  - Publicado: Tue, 15 Dec 2026 17:28:30 +0000
 - [Does your teenager want an e-moto? Get them this cool (and safer) e-bike instead](https://electrek.co/2026/12/15/does-your-teenager-want-an-e-moto-get-them-this-cool-and-safer-e-bike-instead/)
   - Publicado: Tue, 15 Dec 2026 15:30:00 +0000
 - [Kia is using the EV3 to test some clever ideas for future electric cars](https://electrek.co/2026/12/15/kia-using-ev3-to-test-clever-ideas-for-future-evs/)
@@ -18,19 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Tue, 15 Dec 2026 12:42:18 +0000
 - [Tesla hit with Canada-wide class action over HW3 self-driving promise](https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/)
   - Publicado: Tue, 15 Dec 2026 12:36:36 +0000
-- [San Pedro Bay Ports pony up $31 million to put more electric trucks to work](https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/)
-  - Publicado: Tue, 15 Dec 2026 01:38:13 +0000
-- [Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross](https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/)
-  - Publicado: Tue, 15 Dec 2026 00:35:44 +0000
-- [As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)](https://electrek.co/2026/12/14/ev-sales-oil-costs-and-temperatures-are-spiking-so-uk-govt-pushes-more-gas/)
-  - Publicado: Tue, 15 Dec 2026 00:35:00 +0000
-- [Lambretta’s just-launched electric scooter may be the best-looking e-moped yet](https://electrek.co/2026/12/14/lambrettas-just-launched-electric-scooter-may-be-the-best-looking-e-moped-yet/)
-  - Publicado: Tue, 15 Dec 2026 00:19:09 +0000
-- [BYD’s 5-minute EV chargers are coming to the UK](https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/)
-  - Publicado: Tue, 15 Dec 2026 00:00:56 +0000
-- [New York’s largest offshore wind farm is now online](https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/)
-  - Publicado: Mon, 14 Dec 2026 22:39:27 +0000
-- [Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]](https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/)
-  - Publicado: Mon, 14 Dec 2026 22:08:07 +0000
-- [The next Lexus LFA may not be 100% electric after all](https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/)
-  - Publicado: Mon, 14 Dec 2026 20:36:39 +0000
