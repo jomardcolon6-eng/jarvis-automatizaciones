@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-15 13:53 AST
+# Tendencias en Puerto Rico - 2026-12-16 13:11 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [fiestas de la calle san sebastián](https://trends.google.com/trending/rss?geo=PR)
-- [querella](https://trends.google.com/trending/rss?geo=PR)
-- [aeropuerto internacional john f. kennedy](https://trends.google.com/trending/rss?geo=PR)
-- [vega baja](https://trends.google.com/trending/rss?geo=PR)
-- [golf](https://trends.google.com/trending/rss?geo=PR)
-- [pelicans - lakers](https://trends.google.com/trending/rss?geo=PR)
-- [knicks vs rockets](https://trends.google.com/trending/rss?geo=PR)
-- [warriors - grizzlies](https://trends.google.com/trending/rss?geo=PR)
-- [nicolás maduro](https://trends.google.com/trending/rss?geo=PR)
+- [medicare](https://trends.google.com/trending/rss?geo=PR)
+- [psg - mamelodi sundowns](https://trends.google.com/trending/rss?geo=PR)
+- [kilovatio-hora](https://trends.google.com/trending/rss?geo=PR)
+- [fraude](https://trends.google.com/trending/rss?geo=PR)
+- [jenniffer gonzález](https://trends.google.com/trending/rss?geo=PR)
+- [factura](https://trends.google.com/trending/rss?geo=PR)
+- [spurs - cavaliers](https://trends.google.com/trending/rss?geo=PR)
 - [weather tomorrow](https://trends.google.com/trending/rss?geo=PR)
+- [pago](https://trends.google.com/trending/rss?geo=PR)
+- [avengers doomsday](https://trends.google.com/trending/rss?geo=PR)
