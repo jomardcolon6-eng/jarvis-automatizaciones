@@ -1,7 +1,16 @@
-# Aprender cine - 2026-12-15 11:31 AST
+# Aprender cine - 2026-12-16 10:44 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Is 'The Hunt for Gollum' Trailer "T1.4 Slop"?](https://nofilmschool.com/hunt-for-gollum-teaser-slop)
+- [How Composer Dylann Miller Used Horror Techniques to Score the Myanmar Documentary 'White Tiger Column'](https://nofilmschool.com/composer-dylann-miller)
+- ['You Can See Everything' Ditched Cinema Lenses to Catch... Everything](https://nofilmschool.com/you-can-see-everything-cinematography)
+- [This Nikon NIKKOR Z 28-400mm f/4-8 VR Lens Gets a Hefty Holiday Savings Price Drop](https://nofilmschool.com/nikon-nikkor-z-28-400mm-f-4-8-vr-lens-2678738871)
+- [The Secret of a Great Screenplay Is the Rule of 3 Escalations](https://nofilmschool.com/the-rule-of-three-escalations)
+- [Why This 'Heat' Quote Is the Ultimate Lesson in Writing Antagonists](https://nofilmschool.com/heat-quote)
+- [Lomography is Bringing Its Original Petzval Look to PL-Mount With This New Bokeh Control Cine Lens](https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens)
+- [Here’s Everything Set to Come With the Fujifilm GFX ETERNA 55’s New “Plus” Kit](https://nofilmschool.com/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit)
+- [DaVinci Resolve Gets Support for Blackmagic RAW 6.1 Plus New Scripting API Improvements](https://nofilmschool.com/davinci-resolve-update-21-2-2)
 - [7 DIY Cinematography Hacks Hiding in Your House](https://nofilmschool.com/7-diy-cinematography-hacks-hiding-in-your-house)
 - [Film Quote of the Day: The King Baldwin Line That Explained Why Power Cannot Control Your Conscience](https://nofilmschool.com/king-baldwin-kingdom-of-heaven)
 - [Why Composer Stuart Michael Thomas Believes Scoring is Like Sculpting](https://nofilmschool.com/composer-stuart-michael-thomas)
@@ -13,12 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [Editing narratives from nature in ‘The Biggest Little Farm’ Series](https://nofilmschool.com/editing-narratives-from-nature-in-the-biggest-little-farm-series)
 - [The Second Feature Problem (and How Vivian Kerr Solved It)](https://nofilmschool.com/the-second-feature-problem-and-how-vivian-kerr-solved-it)
 - [100 Words for 'Looking' to Make Your Screenwriting More Expressive](https://nofilmschool.com/100-words-for-looking)
-- [Has The Gap Between Video Game Acting and Movies Been Erased by 'GTA 6'?](https://nofilmschool.com/manni-l-perez-gta-6)
-- [Frame.io Introduces Upload Links to Let Users Share Files Externally With Anyone](https://nofilmschool.com/frame-io-upload-links)
-- [Want to Save up to $2,000 on a Nikon Z9? Consider Going Used With These Huge Discounts](https://nofilmschool.com/nikon-z9-used-deal)
-- [Could OPPO Take on DJI With Its Mysterious New Dual-Lens, Large-Aperture Camera?](https://nofilmschool.com/oppo-teases-new-camera)
-- [Ari Aster Wants His Actors to Fight Him](https://nofilmschool.com/aster-linklater-austin-film-society)
-- [Explore Your Creativity With These Versatile Lenovo IdeaPad Laptops](https://nofilmschool.com/lenovo-ideapad-laptops)
-- [How Son Lux Scored 'Your Mother Your Mother Your Mother'](https://nofilmschool.com/son-lux-interview-your-mother)
-- [Why Color Mode in Premiere Rethinks Lift, Gamma, Gain](https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain)
-- [10 Best Movies of 2026](https://nofilmschool.com/10-best-movies-of-2026)
