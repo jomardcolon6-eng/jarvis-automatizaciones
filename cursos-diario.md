@@ -1,14 +1,14 @@
-# Cursos diario - 2026-12-15
+# Cursos diario - 2026-12-16
 
-Fuente: https://www.classcentral.com/report/feed/ (Class Central)
+Fuente: https://www.freecodecamp.org/news/rss/ (freeCodeCamp (respaldo: el RSS de Class Central falló))
 
-- [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022](https://www.classcentral.com/report/duolingo-animade-acquihire/) - Wed, 02 Dec 2026 14:20:23 +0000
-- [125+ Online Learning Deals for December 2026](https://www.classcentral.com/report/online-learning-deals/) - Wed, 02 Dec 2026 11:10:42 +0000
-- [Scrimba Explain Makes Video Lessons in ChatGPT. We Asked It About Code, Excel, and Floods.](https://www.classcentral.com/report/scrimba-explain/) - Tue, 01 Dec 2026 14:07:29 +0000
-- [2U Quietly Cuts Staff Again, Its Eighth Round Since Buying edX](https://www.classcentral.com/report/2u-layoffs-eighth-round/) - Mon, 30 Nov 2026 12:30:36 +0000
-- [450+ Free Google Courses with Certificates & Badges [2026]](https://www.classcentral.com/report/free-google-certifications/) - Mon, 23 Nov 2026 14:30:36 +0000
-- [The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera](https://www.classcentral.com/report/coursera-pale-fire-poison-pill/) - Tue, 17 Nov 2026 12:14:21 +0000
-- [Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.](https://www.classcentral.com/report/coursera-q3-2026/) - Mon, 16 Nov 2026 16:54:30 +0000
-- [Black Friday 2026: 175+ Online Learning Deals](https://www.classcentral.com/report/online-courses-deals-black-friday-cyber-monday/) - Mon, 16 Nov 2026 08:13:03 +0000
-- [Coursera to Lay Off 10%, Its Second Round Since the Udemy Merger](https://www.classcentral.com/report/coursera-second-post-merger-layoffs/) - Thu, 12 Nov 2026 13:22:26 +0000
-- [How Chegg Makes Money Now That AI Gives the Answers Away](https://www.classcentral.com/report/how-chegg-makes-money/) - Tue, 27 Oct 2026 13:49:30 +0000
+- [How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained](https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/) - Tue, 15 Dec 2026 19:16:43 +0000
+- [How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena](https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/) - Tue, 15 Dec 2026 00:46:47 +0000
+- [How to Build an AI Agent with Encryption and Cryptographic Authorization](https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/) - Mon, 14 Dec 2026 18:33:02 +0000
+- [Weight Space Programming Explained](https://www.freecodecamp.org/news/weight-space-programming-explained/) - Fri, 11 Dec 2026 17:06:20 +0000
+- [Build AI Agents from Scratch with JavaScript](https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/) - Wed, 09 Dec 2026 17:42:07 +0000
+- [How to Manage Context for Long-Running AI Agents](https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/) - Tue, 08 Dec 2026 19:09:42 +0000
+- [Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies](https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/) - Tue, 08 Dec 2026 19:08:25 +0000
+- [How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance](https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/) - Tue, 08 Dec 2026 19:04:15 +0000
+- [How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity](https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/) - Tue, 08 Dec 2026 19:01:44 +0000
+- [How to Build a Job Search Engine with PostgreSQL and pgvector](https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/) - Tue, 08 Dec 2026 17:45:06 +0000
