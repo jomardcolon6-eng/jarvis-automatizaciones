@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-15
+# Música diaria - 2026-12-16
 
 Fuente: https://www.billboard.com/feed/
 
-- [Andrea Bocelli Defends Performing at Gala For Pres. Trump and G20 Leaders in Florida: ‘Donald Trump Was Also Elected by the Americans’](https://www.billboard.com/music/music-news/andrea-bocelli-defends-performance-gala-trump-g20-leaders-1236406824/) - Tue, 15 Dec 2026 16:20:21 +0000
-- [Meet the Superfans Who Attended All 30 Nights of Harry Styles’ Madison Square Garden Residency](https://www.billboard.com/music/pop/harry-styles-madison-square-garden-residency-fans-30-nights-1236402783/) - Tue, 15 Dec 2026 16:06:02 +0000
-- [Harry Styles’ ‘Together, Together’ MSG Residency: Photos of the Exclusive Merch](https://www.billboard.com/photos/harry-styles-together-together-msg-residency-merch-photos-1236399286/) - Tue, 15 Dec 2026 16:05:27 +0000
-- [Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA](https://www.billboard.com/music/awards/keke-palmer-host-2027-actor-awards-sag-aftra-1236406816/) - Tue, 15 Dec 2026 16:02:52 +0000
-- [Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award](https://www.billboard.com/music/awards/melissa-mccarthy-golden-globes-carol-burnett-award-2027-1236399521/) - Tue, 15 Dec 2026 15:49:46 +0000
-- [Top 10 Highest Grossing R&B Tours of the Year](https://www.billboard.com/lists/top-10-rb-tours-2026/) - Tue, 15 Dec 2026 15:44:43 +0000
-- [Don Toliver, Mariah Carey, Wham! & More: Highlights of This Week’s Billboard Charts](https://www.billboard.com/lists/don-toliver-mariah-carey-wham-chart-highlights-dec-19-2026/) - Tue, 15 Dec 2026 15:38:44 +0000
-- [Slayyyter’s ‘Wor$t Girl in America’ Returns to No. 1 on Top Dance Albums Chart After Deluxe ‘Wor$t Man in America’ Release](https://www.billboard.com/music/chart-beat/slayyyter-worst-girl-in-america-number-1-top-dance-albums-2-1236406801/) - Tue, 15 Dec 2026 15:22:03 +0000
-- [Vydia Founder/CEO Roy LaManna Announces Exit](https://www.billboard.com/pro/vydia-founder-ceo-roy-lamanna-exit/) - Tue, 15 Dec 2026 15:00:00 +0000
-- [FKA Twigs, Roy Blair & SAILORR Earn Their First Hot 100 Hits Thanks to Don Toliver Collabs](https://www.billboard.com/music/chart-beat/don-toliver-fka-twigs-roy-blair-sailorr-first-hot-100-hits-1236406799/) - Tue, 15 Dec 2026 14:56:58 +0000
+- [Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid](https://www.billboard.com/pro/doechii-managers-respond-gotye-anxiety-sample-lawsuit/) - Wed, 16 Dec 2026 15:28:28 +0000
+- [Industry Exec Brian Penix Opens Antelope Management With Clients Including AJ Lee & Blue Summit, Jerry Douglas](https://www.billboard.com/pro/brian-penix-antelope-management/) - Wed, 16 Dec 2026 15:22:03 +0000
+- [The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)](https://www.billboard.com/pro/music-industry-ai-asking-right-questions/) - Wed, 16 Dec 2026 15:00:00 +0000
+- [Popcaan’s & Chronixx’s Returns, Bad Bunny’s Super Bowl Halftime Show & Masicka’s Barclays Blowout: 15 Caribbean Music Moments That Defined 2026](https://www.billboard.com/lists/15-caribbean-music-moments-defined-2026-cardi-bad-bunny/) - Wed, 16 Dec 2026 15:00:00 +0000
+- [Sara Bareilles Announces $1 Million Donation to Mental Health Organizations from Good Grief Tour: ‘It Feels Incredible’](https://www.billboard.com/music/pop/sara-bareilles-1-million-donation-mental-health-orgs-1236407789/) - Wed, 16 Dec 2026 14:30:09 +0000
+- [Sheryl Crow, Emmylou Harris and Jason Isbell Ask Tennessee Governor to Commute Death Sentences of Tony Carruthers and Christa Pike](https://www.billboard.com/music/country/sheryl-crow-artists-ask-governor-commute-death-sentences-1236407741/) - Wed, 16 Dec 2026 14:04:45 +0000
+- [Gen Z vs. Gen Alpha: How Teenagers & Young Adults Listen to Music Now | On the Record](https://www.billboard.com/video/gen-z-vs-gen-alpha-how-young-adults-listen-to-music-now/) - Wed, 16 Dec 2026 14:00:00 +0000
+- [Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour](https://www.billboard.com/music/rock/judas-priest-2027-only-strong-survive-north-american-tour-1236407779/) - Wed, 16 Dec 2026 13:44:30 +0000
+- [The 10 Biggest U.K. Music Stories in 2026](https://www.billboard.com/lists/2026-10-biggest-uk-music-stories/) - Wed, 16 Dec 2026 13:15:44 +0000
+- [Phoebe Bridgers Secretly Snuck a 57-Minute ‘Lost Weekend’ Demos Album Into Fans’ Yondr Pouches at European Shows](https://www.billboard.com/music/rock/phoebe-bridgers-57-minute-lost-weekend-demos-album-details-1236407758/) - Wed, 16 Dec 2026 13:13:59 +0000
