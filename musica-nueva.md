@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-15
+# Música nueva - 2026-12-16
 
 Fuente: https://www.billboard.com/feed/
 
-- [Faouzia Explains How ‘Unethical’ Hit the Billboard Hot 100 | Up & Coming](https://www.billboard.com/video/faouzia-explains-how-unethical-hit-the-billboard-hot-100/) - Tue, 15 Dec 2026 14:00:00 +0000
-- [Walt Disney Died 60 Years Ago Today: Here Are 9 Ways He Changed the Entertainment Landscape](https://www.billboard.com/lists/walt-disney-impact-influence-anniversary/) - Tue, 15 Dec 2026 14:00:00 +0000
-- [JC Chasez Pops Out For Surprise Performance of *NSYNC Holiday Classic on ‘The Voice’ Season 30 Finale: Watch](https://www.billboard.com/music/pop/jc-chasez-surprise-performance-nsync-voice-season-30-finale-1236406788/) - Tue, 15 Dec 2026 13:40:49 +0000
-- [Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’](https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/) - Tue, 15 Dec 2026 12:42:33 +0000
-- [Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester](https://www.billboard.com/music/music-news/rod-stewart-ukraine-benefit-concert-songs-of-freedom-lineup-1236405835/) - Tue, 15 Dec 2026 09:00:00 +0000
-- [DMA’S Named Most-Played Artist on Australia’s Triple J in 2026](https://www.billboard.com/music/music-news/dmas-triple-j-most-played-artists-2026-1236406772/) - Tue, 15 Dec 2026 07:42:31 +0000
-- [‘The Voice’ Crowns Its Season 30 Winner](https://www.billboard.com/culture/tv-film/the-voice-season-30-winner-1236406765/) - Tue, 15 Dec 2026 06:04:34 +0000
-- [Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’](https://www.billboard.com/music/rb-hip-hop/usher-chris-brown-kings-rb-tour-ends-tampa-bay-concert-1236406465/) - Tue, 15 Dec 2026 01:47:47 +0000
-- [Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’](https://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/) - Tue, 15 Dec 2026 01:22:43 +0000
-- [Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online](https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/) - Tue, 15 Dec 2026 00:29:52 +0000
+- [The 10 Biggest U.K. Music Stories in 2026](https://www.billboard.com/lists/2026-10-biggest-uk-music-stories/) - Wed, 16 Dec 2026 13:15:44 +0000
+- [Phoebe Bridgers Secretly Snuck a 57-Minute ‘Lost Weekend’ Demos Album Into Fans’ Yondr Pouches at European Shows](https://www.billboard.com/music/rock/phoebe-bridgers-57-minute-lost-weekend-demos-album-details-1236407758/) - Wed, 16 Dec 2026 13:13:59 +0000
+- [A New Sphere May Be Coming to Orlando](https://www.billboard.com/pro/sphere-concert-venue-coming-orlando-florida/) - Wed, 16 Dec 2026 13:00:00 +0000
+- [Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’](https://www.billboard.com/music/rock/superdrag-drummer-don-coffey-jr-exit-1236407683/) - Wed, 16 Dec 2026 02:41:25 +0000
+- [OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’](https://www.billboard.com/music/music-news/official-hige-dandism-interview-pokemon-30th-evergreen-1236407710/) - Wed, 16 Dec 2026 01:39:48 +0000
+- [Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums](https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/) - Wed, 16 Dec 2026 01:27:59 +0000
+- [Nathan Leftenant, Founding Member of Cameo, Dies at 73](https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/) - Wed, 16 Dec 2026 01:24:07 +0000
+- [Billboard’s Music Industry Events Calendar](https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/) - Wed, 16 Dec 2026 01:11:00 +0000
+- [These Bestselling Meta Glasses (Plus ‘Oprah’s Favorite’) Are Up to 25% Off & Ship Before Christmas: Shop Online](https://www.billboard.com/culture/product-recommendations/meta-glasses-discounts-last-minute-christmas-gifts-shop-1236406975/) - Wed, 16 Dec 2026 01:03:18 +0000
+- [‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’](https://www.billboard.com/music/country/voice-winner-joe-henley-interview-coach-riley-green-1236407651/) - Wed, 16 Dec 2026 00:42:15 +0000
