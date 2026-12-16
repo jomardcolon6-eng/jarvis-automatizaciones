@@ -1,7 +1,10 @@
-# Marketing y afiliados - 2026-12-15 12:30 AST
+# Marketing y afiliados - 2026-12-16 11:34 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [Why your brand is invisible in AI-generated answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
+- [How to prioritize your AEO recommendations without guessing](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
+- [Custom AI agents: How to build, test, and deploy them](https://blog.hubspot.com/marketing/custom-ai-agents)
 - [Why AEO requires a holistic marketing approach](https://blog.hubspot.com/marketing/who-owns-aeo)
 - [LLM citation volatility: What it tells marketers](https://blog.hubspot.com/marketing/llm-citation-volatility)
 - [SMS marketing software compared: 9 tools for 2027](https://blog.hubspot.com/marketing/sms-marketing-software)
@@ -14,6 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Lead generation challenges in the age of AI search](https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search)
 - [ChatGPT Ads explained: Targeting, budgeting, and creative](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
 - [What is an AI workflow builder, and how do you use one?](https://blog.hubspot.com/marketing/ai-workflow-builder)
-- [How to repurpose existing content for AEO](https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo)
-- [How to fix negative brand sentiment in AI: A playbook](https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai)
-- [AI agent integrations: How to connect, sync, and monitor](https://blog.hubspot.com/marketing/ai-agent-integrations)
