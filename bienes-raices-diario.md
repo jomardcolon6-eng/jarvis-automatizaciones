@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-15 16:53 UTC (11:15 AM AST)
+Actualizado: 2026-12-16 15:54 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Does a Duplex Beat a Single-Family Rental in 2027?](https://www.biggerpockets.com/blog/real-estate-1370)
+  - Publicado: Wed, 16 Dec 2026 12:00:44 +0000
 - [Redfin’s Optimistic 2027 Housing Market Prediction](https://www.biggerpockets.com/blog/on-the-market-486)
   - Publicado: Tue, 15 Dec 2026 12:00:33 +0000
 - [He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)](https://www.biggerpockets.com/blog/rookie-809)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 04 Dec 2026 18:53:07 +0000
 - [Do You NEED an LLC to Invest in Real Estate? (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-805)
   - Publicado: Fri, 04 Dec 2026 12:00:50 +0000
-- [The Worst Housing Market in 3 Decades | 2027 Predictions](https://www.biggerpockets.com/blog/real-estate-1365)
-  - Publicado: Fri, 04 Dec 2026 12:00:36 +0000
