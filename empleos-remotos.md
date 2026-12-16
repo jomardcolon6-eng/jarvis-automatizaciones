@@ -1,10 +1,11 @@
-# Empleos remotos - 2026-12-15 10:43 AST
+# Empleos remotos - 2026-12-16 09:46 AST
 
 Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 
 - [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Elvoro: AI Creative Engineer (Social Media)](https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [Sanctuary Computer: Head of Technology](https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [Backblaze External Website: Solutions Engineer](https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Go1 Australia: Finance Systems Engineer](https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Mozilla: Staff Software Engineer, OS Integration](https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Armada: AI Factory Customer Engineer](https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
@@ -16,4 +17,3 @@ Fuente: https://weworkremotely.com/categories/remote-programming-jobs.rss
 - [Dremio: Staff Software Engineer - Query Planner & Reflections](https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Airbnb: Engineering Manager, Marketing Technology](https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [Airbnb: Engineering Manager, External Search & AI Optimization](https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [Intelligent Technical Solutions: Network Administrator (Remote)](https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
