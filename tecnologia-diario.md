@@ -1,36 +1,36 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-16 14:16 UTC (9:30 AM AST)
+Actualizado: 2026-12-17 14:15 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
-- [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
-  - Publicado: Wed, 16 Dec 2026 14:00:00 +0000
-- [Vanta lays off 16% of staff, CEO says company got more sluggish as it grew](https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/)
-  - Publicado: Wed, 16 Dec 2026 06:45:18 +0000
-- [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
-  - Publicado: Wed, 16 Dec 2026 03:42:00 +0000
-- [Three former Sequoia investors raise $335M to make 20 bets on Indian founders](https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/)
-  - Publicado: Wed, 16 Dec 2026 00:30:00 +0000
-- [Cash cow? Halter’s smart collars now have it valued at $5.3B](https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/)
-  - Publicado: Wed, 16 Dec 2026 00:28:40 +0000
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-  - Publicado: Tue, 15 Dec 2026 23:48:41 +0000
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-  - Publicado: Tue, 15 Dec 2026 23:35:00 +0000
-- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-  - Publicado: Tue, 15 Dec 2026 21:34:10 +0000
-- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-  - Publicado: Tue, 15 Dec 2026 20:49:47 +0000
-- [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
-  - Publicado: Tue, 15 Dec 2026 20:28:45 +0000
-- [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-  - Publicado: Tue, 15 Dec 2026 19:48:51 +0000
-- [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)
-  - Publicado: Tue, 15 Dec 2026 18:55:14 +0000
-- [As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
-  - Publicado: Tue, 15 Dec 2026 18:44:04 +0000
-- [Tesla gets green light to sell its assisted-driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
-  - Publicado: Tue, 15 Dec 2026 17:25:56 +0000
-- [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
-  - Publicado: Tue, 15 Dec 2026 16:50:53 +0000
+- [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/)
+  - Publicado: Thu, 17 Dec 2026 13:45:00 +0000
+- [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/)
+  - Publicado: Thu, 17 Dec 2026 04:53:24 +0000
+- [Apple’s Vision Pro “feels like a dead product” to its own retail staff](https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/)
+  - Publicado: Thu, 17 Dec 2026 01:25:21 +0000
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
+  - Publicado: Thu, 17 Dec 2026 01:09:22 +0000
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+  - Publicado: Thu, 17 Dec 2026 00:21:58 +0000
+- [Fintech VC Ribbit Capital eyes $1.5B across 3 new funds](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)
+  - Publicado: Wed, 16 Dec 2026 22:40:04 +0000
+- [Tesla kicks off regulatory push to bring robotaxi service to California](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/)
+  - Publicado: Wed, 16 Dec 2026 22:30:49 +0000
+- [Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+  - Publicado: Wed, 16 Dec 2026 22:01:11 +0000
+- [Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X](https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/)
+  - Publicado: Wed, 16 Dec 2026 21:51:20 +0000
+- [State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+  - Publicado: Wed, 16 Dec 2026 20:48:54 +0000
+- [UC Berkeley professor launches platform to help academics protect and publish their work in the AI age](https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/)
+  - Publicado: Wed, 16 Dec 2026 20:40:08 +0000
+- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+  - Publicado: Wed, 16 Dec 2026 20:40:00 +0000
+- [Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)
+  - Publicado: Wed, 16 Dec 2026 20:38:07 +0000
+- [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/)
+  - Publicado: Wed, 16 Dec 2026 20:22:00 +0000
+- [Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
+  - Publicado: Wed, 16 Dec 2026 19:13:34 +0000
