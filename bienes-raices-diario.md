@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-16 15:54 UTC (11:15 AM AST)
+Actualizado: 2026-12-17 15:54 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [The Fed Was Right to Raise Rates.](https://www.biggerpockets.com/blog/on-the-market-487)
+  - Publicado: Thu, 17 Dec 2026 12:00:22 +0000
+- [7 Things I’m Done Doing as a Landlord in 2027 (The First One Cost Me $2,460)](https://www.biggerpockets.com/blog/landlord-mistakes-to-quit)
+  - Publicado: Wed, 16 Dec 2026 17:55:06 +0000
 - [Does a Duplex Beat a Single-Family Rental in 2027?](https://www.biggerpockets.com/blog/real-estate-1370)
   - Publicado: Wed, 16 Dec 2026 12:00:44 +0000
 - [Redfin’s Optimistic 2027 Housing Market Prediction](https://www.biggerpockets.com/blog/on-the-market-486)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 07 Dec 2026 12:00:59 +0000
 - [How I BRRRRed My Way Out of $200K Debt and Into $2.1M in Real Estate](https://www.biggerpockets.com/blog/real-estate-1366)
   - Publicado: Mon, 07 Dec 2026 12:00:21 +0000
-- [The Insurance Market Turned—Here’s How to Win Your Next Landlord Insurance Renewal](https://www.biggerpockets.com/blog/the-insurance-market-turned-heres-how-to-win-your-next-landlord-insurance-renewal)
-  - Publicado: Fri, 04 Dec 2026 18:53:07 +0000
-- [Do You NEED an LLC to Invest in Real Estate? (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-805)
-  - Publicado: Fri, 04 Dec 2026 12:00:50 +0000
