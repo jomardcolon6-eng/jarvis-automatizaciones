@@ -1,7 +1,8 @@
-# Marketing y afiliados - 2026-12-16 11:34 AST
+# Marketing y afiliados - 2026-12-17 11:32 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [The role of unique data and proprietary research in AEO](https://blog.hubspot.com/marketing/original-research-for-aeo)
 - [Why your brand is invisible in AI-generated answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
 - [How to prioritize your AEO recommendations without guessing](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
 - [Custom AI agents: How to build, test, and deploy them](https://blog.hubspot.com/marketing/custom-ai-agents)
@@ -16,4 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Probabilistic vs. deterministic AI: Why AI answers change](https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai)
 - [Lead generation challenges in the age of AI search](https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search)
 - [ChatGPT Ads explained: Targeting, budgeting, and creative](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
-- [What is an AI workflow builder, and how do you use one?](https://blog.hubspot.com/marketing/ai-workflow-builder)
