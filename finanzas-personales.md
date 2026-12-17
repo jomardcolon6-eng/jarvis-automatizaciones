@@ -1,9 +1,13 @@
 # Finanzas personales
 
-Actualizado: 2026-12-16 12:14 UTC (7:30 AM AST)
+Actualizado: 2026-12-17 12:07 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [AAdvantage Cardholders to Get Elite Status, More Miles](https://www.nerdwallet.com/travel/news/american-airlines-cardholder-earning-rates)
+  - Publicado: Wed, 16 Dec 2026 14:00:34 +0000
+- [Mortgage Rates Today, Wednesday, December 16: Pretty Stable](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-16-2026)
+  - Publicado: Wed, 16 Dec 2026 13:38:54 +0000
 - [Mortgage Rates Today, Tuesday, December 15: Lower, But …](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-tuesday-december-15-2026)
   - Publicado: Tue, 15 Dec 2026 14:30:13 +0000
 - [Chase 5% Bonus Categories, Q2 2027: Gas, EV Charging, Transit, Live Entertainment](https://www.nerdwallet.com/credit-cards/news/chase-bonus-categories-q2-2027)
@@ -20,7 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Mon, 14 Dec 2026 15:03:14 +0000
 - [Reviews of Defunct and Discontinued Credit Cards](https://www.nerdwallet.com/credit-cards/learn/defunct-and-discontinued-credit-cards)
   - Publicado: Mon, 14 Dec 2026 14:39:44 +0000
-- [These 15 Restaurants Are Offering Delicious December Deals](https://www.nerdwallet.com/finance/news/december-restaurant-deals)
-  - Publicado: Fri, 11 Dec 2026 21:37:57 +0000
-- [Mortgage Rates Today, Friday, December 11: Heading Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-11-2026)
-  - Publicado: Fri, 11 Dec 2026 14:53:12 +0000
