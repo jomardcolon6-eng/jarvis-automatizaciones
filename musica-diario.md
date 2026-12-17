@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-16
+# Música diaria - 2026-12-17
 
 Fuente: https://www.billboard.com/feed/
 
-- [Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid](https://www.billboard.com/pro/doechii-managers-respond-gotye-anxiety-sample-lawsuit/) - Wed, 16 Dec 2026 15:28:28 +0000
-- [Industry Exec Brian Penix Opens Antelope Management With Clients Including AJ Lee & Blue Summit, Jerry Douglas](https://www.billboard.com/pro/brian-penix-antelope-management/) - Wed, 16 Dec 2026 15:22:03 +0000
-- [The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)](https://www.billboard.com/pro/music-industry-ai-asking-right-questions/) - Wed, 16 Dec 2026 15:00:00 +0000
-- [Popcaan’s & Chronixx’s Returns, Bad Bunny’s Super Bowl Halftime Show & Masicka’s Barclays Blowout: 15 Caribbean Music Moments That Defined 2026](https://www.billboard.com/lists/15-caribbean-music-moments-defined-2026-cardi-bad-bunny/) - Wed, 16 Dec 2026 15:00:00 +0000
-- [Sara Bareilles Announces $1 Million Donation to Mental Health Organizations from Good Grief Tour: ‘It Feels Incredible’](https://www.billboard.com/music/pop/sara-bareilles-1-million-donation-mental-health-orgs-1236407789/) - Wed, 16 Dec 2026 14:30:09 +0000
-- [Sheryl Crow, Emmylou Harris and Jason Isbell Ask Tennessee Governor to Commute Death Sentences of Tony Carruthers and Christa Pike](https://www.billboard.com/music/country/sheryl-crow-artists-ask-governor-commute-death-sentences-1236407741/) - Wed, 16 Dec 2026 14:04:45 +0000
-- [Gen Z vs. Gen Alpha: How Teenagers & Young Adults Listen to Music Now | On the Record](https://www.billboard.com/video/gen-z-vs-gen-alpha-how-young-adults-listen-to-music-now/) - Wed, 16 Dec 2026 14:00:00 +0000
-- [Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour](https://www.billboard.com/music/rock/judas-priest-2027-only-strong-survive-north-american-tour-1236407779/) - Wed, 16 Dec 2026 13:44:30 +0000
-- [The 10 Biggest U.K. Music Stories in 2026](https://www.billboard.com/lists/2026-10-biggest-uk-music-stories/) - Wed, 16 Dec 2026 13:15:44 +0000
-- [Phoebe Bridgers Secretly Snuck a 57-Minute ‘Lost Weekend’ Demos Album Into Fans’ Yondr Pouches at European Shows](https://www.billboard.com/music/rock/phoebe-bridgers-57-minute-lost-weekend-demos-album-details-1236407758/) - Wed, 16 Dec 2026 13:13:59 +0000
+- [RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards](https://www.billboard.com/music/awards/2027-resonator-awards-honorees-presenters-list-raye-1236408402/) - Thu, 17 Dec 2026 15:00:00 +0000
+- [International Dance Music Awards Announce New Categories, Advisory Board & Nomination Process](https://www.billboard.com/music/awards/international-dance-music-awards-2027-new-categories-board-1236408696/) - Thu, 17 Dec 2026 15:00:00 +0000
+- [26 Best Latin Albums of 2026: Staff Picks](https://www.billboard.com/lists/best-latin-albums-2026/) - Thu, 17 Dec 2026 15:00:00 +0000
+- [Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’](https://www.billboard.com/pro/harvey-goldsmith-obituary-live-aid/) - Thu, 17 Dec 2026 14:30:32 +0000
+- [Dolly Parton to Posthumously Receive Tom Hanks Caregiver Champion Award For Her Career-Long Dedication to Military Veterans](https://www.billboard.com/music/music-news/dolly-parton-posthumous-award-dedication-military-veterans-1236408999/) - Thu, 17 Dec 2026 14:22:56 +0000
+- [Jimmy Jam & Terry Lewis to Be Honored by Recording Academy Producers & Engineers Wing](https://www.billboard.com/pro/jimmy-jam-terry-lewis-honored-recording-academy-pe-wing/) - Thu, 17 Dec 2026 14:00:00 +0000
+- [Justin Trudeau Describes How He and Katy Perry ‘Just Sort of Clicked’ When They First Met, Says Their Relationship Is ‘Fabulous’](https://www.billboard.com/music/pop/justin-trudeau-katy-perry-just-clicked-relationship-fabulous-1236408993/) - Thu, 17 Dec 2026 13:42:33 +0000
+- [Hilary Duff Apologizes For Missing Nashville Jingle Ball: ‘My Doctor Has Ordered Rest’](https://www.billboard.com/music/pop/hilary-duff-apologizes-missing-nashville-jingle-ball-sick-1236408986/) - Thu, 17 Dec 2026 12:52:05 +0000
+- [Larissa Lambert Lands Global Publishing Deal With BMG](https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/) - Thu, 17 Dec 2026 10:40:20 +0000
+- [Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club](https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/) - Thu, 17 Dec 2026 07:35:54 +0000
