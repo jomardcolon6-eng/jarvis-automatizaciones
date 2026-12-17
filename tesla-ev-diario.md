@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-16 14:55 UTC (10:15 AM AST)
+Actualizado: 2026-12-17 14:53 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [BYD takes Nürburgring production EV record back from Porsche in 6:50](https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/)
+  - Publicado: Thu, 17 Dec 2026 14:09:34 +0000
+- [Mitsubishi heat pump owners can now get paid to help the grid](https://electrek.co/2026/12/17/mitsubishi-heat-pump-owners-can-now-get-paid-to-help-the-grid/)
+  - Publicado: Thu, 17 Dec 2026 14:00:00 +0000
+- [Candela raises another €25 million to scale its flying electric ferries around the world](https://electrek.co/2026/12/17/candela-raises-another-e25-million-to-scale-its-flying-electric-ferries-around-the-world/)
+  - Publicado: Thu, 17 Dec 2026 13:00:00 +0000
+- [The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times](https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/)
+  - Publicado: Wed, 16 Dec 2026 23:39:07 +0000
+- [Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service](https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/)
+  - Publicado: Wed, 16 Dec 2026 23:10:24 +0000
+- [Octopus Energy snaps up two solar farms in its $2B US clean energy push](https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/)
+  - Publicado: Wed, 16 Dec 2026 22:35:13 +0000
+- [BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000](https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/)
+  - Publicado: Wed, 16 Dec 2026 21:40:25 +0000
+- [GM and Hyundai end EV partnership before it bears fruit](https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/)
+  - Publicado: Wed, 16 Dec 2026 20:24:58 +0000
+- [Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades](https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/)
+  - Publicado: Wed, 16 Dec 2026 19:09:17 +0000
+- [Bluetti 2,009Wh Elite 200 Mini power station first discount, Anker SOLIX E10 whole-home backup exclusive Christmas deals, more](https://electrek.co/2026/12/16/bluetti-2009wh-elite-200-mini-power-station-anker-solix-e10-whole-home-backup-more/)
+  - Publicado: Wed, 16 Dec 2026 19:00:00 +0000
+- [BMW can’t build the new iX3 fast enough after a record start](https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/)
+  - Publicado: Wed, 16 Dec 2026 17:29:14 +0000
+- [Tesla finally has the guts to seek a California driverless testing permit](https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/)
+  - Publicado: Wed, 16 Dec 2026 15:59:07 +0000
+- [Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV](https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/)
+  - Publicado: Wed, 16 Dec 2026 15:45:42 +0000
+- [These are the best e-bike lovers’ stocking stuffers to give this season!](https://electrek.co/2026/12/16/these-are-the-best-e-bike-lovers-stocking-stuffers-to-give-this-season/)
+  - Publicado: Wed, 16 Dec 2026 15:23:13 +0000
 - [4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part](https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/)
   - Publicado: Wed, 16 Dec 2026 12:55:18 +0000
-- [Hyundai’s next Kona could bring back the electric version after all](https://electrek.co/2026/12/15/hyundais-next-kona-electric/)
-  - Publicado: Tue, 15 Dec 2026 22:09:00 +0000
-- [Rivian’s R2 just got $6,000 cheaper – and more range](https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/)
-  - Publicado: Tue, 15 Dec 2026 21:25:56 +0000
-- [Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]](https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/)
-  - Publicado: Tue, 15 Dec 2026 21:02:40 +0000
-- [This adorable new $16k electric mini pickup truck is actually street legal](https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/)
-  - Publicado: Tue, 15 Dec 2026 19:49:57 +0000
-- [BMW’s new i3 Touring leaks in a patent filing](https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/)
-  - Publicado: Tue, 15 Dec 2026 19:06:26 +0000
-- [Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/)
-  - Publicado: Tue, 15 Dec 2026 19:00:00 +0000
-- [BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day](https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/)
-  - Publicado: Tue, 15 Dec 2026 17:28:30 +0000
-- [Does your teenager want an e-moto? Get them this cool (and safer) e-bike instead](https://electrek.co/2026/12/15/does-your-teenager-want-an-e-moto-get-them-this-cool-and-safer-e-bike-instead/)
-  - Publicado: Tue, 15 Dec 2026 15:30:00 +0000
-- [Kia is using the EV3 to test some clever ideas for future electric cars](https://electrek.co/2026/12/15/kia-using-ev3-to-test-clever-ideas-for-future-evs/)
-  - Publicado: Tue, 15 Dec 2026 15:13:12 +0000
-- [Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old](https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/)
-  - Publicado: Tue, 15 Dec 2026 15:10:36 +0000
-- [Bosch just launched a super powerful e-bike charger for seriously fast top-ups](https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/)
-  - Publicado: Tue, 15 Dec 2026 13:13:21 +0000
-- [Buick Electra is going global – but will this Chinese-built EV come to the US?](https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/)
-  - Publicado: Tue, 15 Dec 2026 12:46:18 +0000
-- [Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’](https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/)
-  - Publicado: Tue, 15 Dec 2026 12:42:18 +0000
-- [Tesla hit with Canada-wide class action over HW3 self-driving promise](https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/)
-  - Publicado: Tue, 15 Dec 2026 12:36:36 +0000
