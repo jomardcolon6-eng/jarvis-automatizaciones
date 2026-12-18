@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-17
+# Música nueva - 2026-12-18
 
 Fuente: https://www.billboard.com/feed/
 
-- [Hilary Duff Apologizes For Missing Nashville Jingle Ball: ‘My Doctor Has Ordered Rest’](https://www.billboard.com/music/pop/hilary-duff-apologizes-missing-nashville-jingle-ball-sick-1236408986/) - Thu, 17 Dec 2026 12:52:05 +0000
-- [Larissa Lambert Lands Global Publishing Deal With BMG](https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/) - Thu, 17 Dec 2026 10:40:20 +0000
-- [Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club](https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/) - Thu, 17 Dec 2026 07:35:54 +0000
-- [Ixaras Signs Global Deal With Wise Music Australia](https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/) - Thu, 17 Dec 2026 06:56:30 +0000
-- [The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song](https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/) - Thu, 17 Dec 2026 06:11:19 +0000
-- [Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTube](https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/) - Thu, 17 Dec 2026 04:53:13 +0000
-- [Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’](https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/) - Thu, 17 Dec 2026 01:55:09 +0000
-- [Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More](https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/) - Thu, 17 Dec 2026 01:11:59 +0000
-- [Billboard’s Music Industry Events Calendar](https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/) - Thu, 17 Dec 2026 00:41:00 +0000
-- [hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos](https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/) - Thu, 17 Dec 2026 00:00:55 +0000
+- [Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary](https://www.billboard.com/culture/tv-film/stevie-wonder-hulu-making-of-mlk-day-documentary-1236409977/) - Fri, 18 Dec 2026 13:13:20 +0000
+- [Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’](https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/) - Fri, 18 Dec 2026 07:13:29 +0000
+- [Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause](https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/) - Fri, 18 Dec 2026 06:36:06 +0000
+- [Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide](https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/) - Fri, 18 Dec 2026 05:48:03 +0000
+- [Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut](https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/) - Fri, 18 Dec 2026 04:13:02 +0000
+- [TikTok Is Obsessed With These Spicy Audio Stories Where the Listener Is the Main Character](https://www.billboard.com/culture/product-recommendations/listen-to-romance-audio-stories-online-free-trial-1236408698/) - Fri, 18 Dec 2026 04:11:20 +0000
+- [The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’](https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/) - Fri, 18 Dec 2026 04:08:03 +0000
+- [7 Biggest Revelations From ‘Timberlake’ Episode 3](https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/) - Fri, 18 Dec 2026 02:00:00 +0000
+- [James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’](https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/) - Fri, 18 Dec 2026 00:48:13 +0000
+- [Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights](https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/) - Fri, 18 Dec 2026 00:37:53 +0000
