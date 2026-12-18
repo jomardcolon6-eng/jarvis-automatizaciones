@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-17
+# Deportes diario - 2026-12-18
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Race to the top of the 2027 NFL draft: Sizing up scenarios in the top five picks](https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans) - 2026-12-17T11:10:24Z
-- [Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck](https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund) - 2026-12-17T11:06:18Z
-- [ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?](https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane) - 2026-12-17T11:04:35Z
-- [The Vikings got Kirk Cousins for games like SNF vs. Lions](https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions) - 2026-12-17T11:00:13Z
-- [What is Kyle Shanahan's impact on 49ers? 10 stories from his 10 years as coach](https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes) - 2026-12-17T11:00:09Z
-- [Why Packers want Jordan Love to run -- at least a bit more](https://www.espn.com/nfl/story/_/id/50803260/green-bay-packers-jordan-love-run-miami-dolphins) - 2026-12-17T11:00:08Z
-- [Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?](https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game) - 2026-12-17T11:00:01Z
-- [Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus](https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city) - 2026-12-17T10:25:34Z
-- [Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates](https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league) - 2026-12-17T10:23:21Z
-- [Golden Knights take losing streak into home matchup against the Islanders](http://www.espn.com/nhl/preview?gameId=401892960) - 2026-12-17T10:11:32Z
-- [Rangers host the Predators after Lafreniere's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892955) - 2026-12-17T10:09:37Z
-- [Ottawa hosts Chicago following Stutzle's 2-goal game](http://www.espn.com/nhl/preview?gameId=401891810) - 2026-12-17T10:09:35Z
-- [Wild take on the Ducks following overtime victory](http://www.espn.com/nhl/preview?gameId=401892958) - 2026-12-17T10:08:32Z
-- [Portland takes on Indiana on 4-game losing streak](http://www.espn.com/nba/preview?gameId=401910130) - 2026-12-17T10:05:33Z
-- [Phoenix visits Milwaukee following Booker's 40-point showing](http://www.espn.com/nba/preview?gameId=401910141) - 2026-12-17T10:04:32Z
+- [Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers win](https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win) - 2026-12-18T11:20:19Z
+- [Maresca confident Man City's appeal won't affect January signings](https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings) - 2026-12-18T11:07:23Z
+- [Mauricio Pochettino: Man United transfers not 'the only way to survive'](https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league) - 2026-12-18T11:05:20Z
+- [Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford](https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball) - 2026-12-18T11:00:35Z
+- [Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins](https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins) - 2026-12-18T11:00:22Z
+- [Is Giants vs. Browns the biggest game at MetLife Stadium in a decade?](https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade) - 2026-12-18T11:00:22Z
+- [Pancakes, a broken helmet and the art of being a physical WR](https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp) - 2026-12-18T11:00:10Z
+- [If playoff push falters, Steelers need to test young QBs](https://www.espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs) - 2026-12-18T11:00:10Z
+- [Transfer rumors, news: Arsenal eye five-man winger shortlist after Antonio Nusa blow](https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa) - 2026-12-18T09:28:45Z
+- [Devils and Bruins face off in Eastern Conference play](http://www.espn.com/nhl/preview?gameId=401892961) - 2026-12-18T09:11:42Z
+- [Maple Leafs bring 3-game losing streak into matchup with the Lightning](http://www.espn.com/nhl/preview?gameId=401892964) - 2026-12-18T09:11:40Z
+- [Kings take on the Blue Jackets following overtime win](http://www.espn.com/nhl/preview?gameId=401892966) - 2026-12-18T09:11:39Z
+- [Flames take 3-game losing streak into matchup with the Panthers](http://www.espn.com/nhl/preview?gameId=401892962) - 2026-12-18T09:11:38Z
+- [Jets host the Stars after shootout victory](http://www.espn.com/nhl/preview?gameId=401892968) - 2026-12-18T09:11:37Z
+- [Japanese teen pitcher Shoki Oda heads to NPB's Yomiuri Giants with MLB in sights](https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants) - 2026-12-18T06:33:41Z
