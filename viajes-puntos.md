@@ -1,36 +1,36 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-17 16:53 UTC (12:15 PM AST)
+Actualizado: 2026-12-18 16:47 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Is the Amex Gold worth the annual fee?](https://thepointsguy.com/credit-cards/amex-gold-worth-annual-fee/)
+  - Publicado: 2026-12-18T16:01:14.474Z
+- [Hilton Honors American Express Surpass Card review: High potential for a reasonable fee](https://thepointsguy.com/credit-cards/reviews/hilton-amex-surpass-review/)
+  - Publicado: 2026-12-18T14:00:38.976Z
+- [Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines](https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/)
+  - Publicado: 2026-12-18T11:01:23.950Z
+- [How 2 premium credit cards gave me access to celebrity chef dinners and private performances](https://thepointsguy.com/news/venture-x-citi-strata-elite-exclusive-experiences/)
+  - Publicado: 2026-12-18T00:00:23.000Z
+- [6 credit card welcome offers we're excited about this December](https://thepointsguy.com/credit-cards/best-credit-card-offers-this-month/)
+  - Publicado: 2026-12-17T21:31:07.143Z
+- [Last chance ever: Must have a Bilt card by Dec. 31 to double-dip earning these rewards](https://thepointsguy.com/credit-cards/get-bilt-card-2026/)
+  - Publicado: 2026-12-17T20:00:16.000Z
+- [Copa Airlines expands to Phoenix, which becomes its 18th US destination](https://thepointsguy.com/news/phoenix-adds-copa-airlines-amid-international-flight-boom/)
+  - Publicado: 2026-12-17T19:52:37.000Z
+- [First look: NoMad Singapore brings its brand of boho-chic to Asia](https://thepointsguy.com/hotel/reviews/nomad-singapore/)
+  - Publicado: 2026-12-17T19:00:51.977Z
+- [United Airlines to debut luxe new 'Coastliner' plane just after the holidays](https://thepointsguy.com/news/united-airlines-airbus-a321-coastliner-plane-debut-set/)
+  - Publicado: 2026-12-17T18:02:57.000Z
+- [How to maximize your Capital One Venture Business benefits](https://thepointsguy.com/credit-cards/capital-one-venture-business-benefits/)
+  - Publicado: 2026-12-17T18:00:05.000Z
+- [Park Hyatt's first all-inclusive resort is now open](https://thepointsguy.com/news/park-hyatt-riviera-maya-all-inclusive-reservations/)
+  - Publicado: 2026-12-17T17:30:50.324Z
+- [Capital One Venture X Business vs. Spark Cash Plus cards](https://thepointsguy.com/credit-cards/capital-one-venture-x-business-vs-spark-cash-plus/)
+  - Publicado: 2026-12-17T17:30:49.000Z
+- [Our biggest points and miles mistakes of the year](https://thepointsguy.com/news/points-and-miles-mistakes-2026/)
+  - Publicado: 2026-12-17T17:00:39.000Z
 - [Brex card rewards: Redemption options and the exclusive business perk most miss](https://thepointsguy.com/credit-cards/brex-card-rewards-redemption-options-and-the-exclusive-business-perk-most-miss/)
-  - Publicado: 2026-12-17T16:30:40.311Z
+  - Publicado: 2026-12-17T16:30:13.000Z
 - [Hilton American Express card offers worth up to 200,000 bonus points](https://thepointsguy.com/credit-cards/hilton-honors-amex-current-offers/)
   - Publicado: 2026-12-17T16:01:07.481Z
-- [What is Whimstay? How to save money on last-minute vacation rentals](https://thepointsguy.com/hotel/whimstay-vacation-rental-guide/)
-  - Publicado: 2026-12-17T15:01:06.205Z
-- [The complete guide to using Autopilot to save money on flight and hotel bookings](https://thepointsguy.com/travel/autopilot-travel-savings-tool/)
-  - Publicado: 2026-12-17T14:01:10.528Z
-- [Is the Amex Platinum worth the annual fee?](https://thepointsguy.com/credit-cards/is-amex-platinum-worth-fee/)
-  - Publicado: 2026-12-16T22:00:46.591Z
-- [JetBlue drops plan to move to LaGuardia's historic Marine Air Terminal, will grow from Terminal B](https://thepointsguy.com/news/jetblue-drops-plans-to-move-to-marine-air-terminal-at-laguardia-will-stay-in-terminal-b/)
-  - Publicado: 2026-12-16T21:08:33.000Z
-- [5 lessons TPG parents learned about traveling with kids](https://thepointsguy.com/travel/lessons-learned-travel-with-kids/)
-  - Publicado: 2026-12-16T21:01:10.062Z
-- [United Airlines taps former AA exec Vasu Raja to lead MileagePlus in latest loyalty shakeup](https://thepointsguy.com/news/united-airlines-vasu-raja-jarad-fisher-patrick-quayle/)
-  - Publicado: 2026-12-16T20:55:35.000Z
-- [Amex Graphite offer: See if you're eligible for as high as $2,000 cash back](https://thepointsguy.com/credit-cards/amex-graphite-card-current-offer/)
-  - Publicado: 2026-12-16T20:00:55.557Z
-- [United's new 'private jet-inspired' regional plane set to debut on 2 routes](https://thepointsguy.com/news/united-airlines-crj-450-private-jet-inspired-debut/)
-  - Publicado: 2026-12-16T19:54:05.000Z
-- [9 ways to make the most of the Amex Gold Card's benefits](https://thepointsguy.com/credit-cards/maximizing-amex-gold-card/)
-  - Publicado: 2026-12-16T18:01:09.816Z
-- [Cozumel cruise port guide: How to spend your day ashore](https://thepointsguy.com/cruise/cruise-port-cozumel/)
-  - Publicado: 2026-12-16T17:00:26.000Z
-- [American Airlines AAdvantage: How to earn and redeem rewards, elite status and more](https://thepointsguy.com/loyalty-programs/american-airlines-aadvantage/)
-  - Publicado: 2026-12-16T16:00:35.129Z
-- [Unlock Hilton nights worth $2,000+: Why this may be the best hotel credit card perk](https://thepointsguy.com/credit-cards/hilton-free-night-rewards-most-valuable-perk/)
-  - Publicado: 2026-12-16T14:31:22.834Z
-- [American hikes AAdvantage elite status requirements, reveals new ‘Silverbird’ beginner tier](https://thepointsguy.com/news/american-airlines-aadvantage-status-changes-2027/)
-  - Publicado: 2026-12-16T14:00:30.000Z
