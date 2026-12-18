@@ -1,7 +1,15 @@
-# Cine aprender - 2026-12-17
+# Cine aprender - 2026-12-18
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Build a Look Library You Can Reuse in Premiere](https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere) - Thu, 17 Dec 2026 22:47:08 +0000
+- [All the Character Archetypes in 'The Lord of the Rings: The Return of the King'](https://nofilmschool.com/rotk-character-archetypes) - Thu, 17 Dec 2026 19:00:02 +0000
+- [Check Out Vimeo’s 2026 Best of the Year Staff Picks Selections](https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026) - Thu, 17 Dec 2026 18:30:02 +0000
+- [Hasselblad’s New Flagship E-Series Lens Offers Fast Focusing and Large Aperture Support](https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566) - Thu, 17 Dec 2026 18:00:02 +0000
+- [Blackmagic Camera for Android Adds More Precise Tilta Nucleus Zoom Control and Other Updates](https://nofilmschool.com/blackmagic-camera-for-android-update-3-6) - Thu, 17 Dec 2026 17:30:04 +0000
+- [100 Contained Thriller & Single-Location Writing Prompts](https://nofilmschool.com/contained-single-location-writing-prompts) - Thu, 17 Dec 2026 17:00:03 +0000
+- [How to Shoot Night Exteriors with Two Big Lights](https://nofilmschool.com/spenser-sakurai-night-lighting) - Thu, 17 Dec 2026 16:30:02 +0000
+- [The Ultimate Glossary of Body Language & Micro-Expressions for Screenwriters](https://nofilmschool.com/body-language-micro-expressions) - Thu, 17 Dec 2026 16:00:02 +0000
 - [The Filmmaking Choices That Have Kept 'Lawrence of Arabia' Timeless for 64 Years](https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices) - Thu, 17 Dec 2026 00:00:02 +0000
 - [5 Christmas-Themed Screenwriting Lessons From Shane Black Movies](https://nofilmschool.com/screenwriting-lessons-from-shane-black) - Wed, 16 Dec 2026 23:22:19 +0000
 - [This DJI Flip Drone Bundle Could Be the Perfect Holiday Stocking Stuffer](https://nofilmschool.com/dji-flip-drone-bundle) - Wed, 16 Dec 2026 19:00:02 +0000
@@ -9,11 +17,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [A 4-Step Exercise to Find Your Screenwriting Voice](https://nofilmschool.com/voiceprint-exercise-writers) - Wed, 16 Dec 2026 18:00:02 +0000
 - [Adobe Announces New Options for Working (or Not Working) With AI Across Creative Cloud](https://nofilmschool.com/adobe-generative-ai-choice) - Wed, 16 Dec 2026 17:30:02 +0000
 - [Blackmagic Camera for iOS is Now Ready for Ambisonic Audio and Direct Live Streaming](https://nofilmschool.com/blackmagic-camera-for-ios-update-3-6) - Wed, 16 Dec 2026 17:00:02 +0000
-- [5 Writing Tips to Actually Finish Your Script in the New Year](https://nofilmschool.com/writing-tips-finish-your-script) - Wed, 16 Dec 2026 16:30:03 +0000
-- [This Single Scene Makes ‘The Hobbit’ Worth Revisiting 14 Years Later](https://nofilmschool.com/best-scenes-from-the-hobbit) - Wed, 16 Dec 2026 16:00:03 +0000
-- [Is 'The Hunt for Gollum' Trailer "T1.4 Slop"?](https://nofilmschool.com/hunt-for-gollum-teaser-slop) - Tue, 15 Dec 2026 22:00:03 +0000
-- [How Composer Dylann Miller Used Horror Techniques to Score the Myanmar Documentary 'White Tiger Column'](https://nofilmschool.com/composer-dylann-miller) - Tue, 15 Dec 2026 21:30:03 +0000
-- ['You Can See Everything' Ditched Cinema Lenses to Catch... Everything](https://nofilmschool.com/you-can-see-everything-cinematography) - Tue, 15 Dec 2026 21:00:03 +0000
-- [This Nikon NIKKOR Z 28-400mm f/4-8 VR Lens Gets a Hefty Holiday Savings Price Drop](https://nofilmschool.com/nikon-nikkor-z-28-400mm-f-4-8-vr-lens-2678738871) - Tue, 15 Dec 2026 20:30:04 +0000
-- [The Secret of a Great Screenplay Is the Rule of 3 Escalations](https://nofilmschool.com/the-rule-of-three-escalations) - Tue, 15 Dec 2026 20:00:03 +0000
-- [Why This 'Heat' Quote Is the Ultimate Lesson in Writing Antagonists](https://nofilmschool.com/heat-quote) - Tue, 15 Dec 2026 19:34:56 +0000
