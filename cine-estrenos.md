@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-19 13:48 UTC (9:15 AM AST)
+Actualizado: 2026-12-20 13:59 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [5 Biggest Changes Avengers: Doomsday Makes To The Marvel Comics That Inspired It](https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/)
-  - Publicado: Sat, 19 Dec 2026 13:30:00 +0000
-- [How Dune: Part Three Changes (And Improves) Paul And Chani's Relationship From The Book](https://www.slashfilm.com/2335059/dune-part-three-paul-chani-relationship-book-changes-explained/)
-  - Publicado: Sat, 19 Dec 2026 13:00:00 +0000
-- [One Of Apple's Best Sci-Fi Shows Is Rumored To Be Getting A Spin-Off Series](https://www.slashfilm.com/2348665/silo-apple-best-sci-fi-show-spin-off-series-rumor/)
-  - Publicado: Sat, 19 Dec 2026 12:45:00 +0000
-- [Dune: Part Three's Climax Twist Mirrors Another Denis Villeneuve Sci-Fi Movie](https://www.slashfilm.com/2339635/dune-part-three-climax-twist-mirror-denis-villeneuve-sci-fi-movie-blade-runner/)
-  - Publicado: Sat, 19 Dec 2026 12:00:00 +0000
-- [29 Years Later, Jack's Titanic Line On Life Remains The Greatest Quote In Movie History](https://www.slashfilm.com/2343220/jack-titanic-line-life-greatest-quote-movie-history/)
-  - Publicado: Sat, 19 Dec 2026 09:10:00 +0000
-- [Every Marvel Character Held Captive By Doctor Doom In Avengers: Doomsday](https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/)
-  - Publicado: Sat, 19 Dec 2026 00:00:00 +0000
-- [5 Best New Movies And Shows To Stream This Weekend On Netflix, Prime Video, Paramount Plus, And More (Dec. 18-20)](https://www.slashfilm.com/2350569/best-movies-tv-shows-streaming-netflix-prime-video-paramount-plus-december-18-20-weekend/)
-  - Publicado: Fri, 18 Dec 2026 23:00:00 +0000
-- [Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence](https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/)
-  - Publicado: Fri, 18 Dec 2026 22:12:58 +0000
-- [Avengers: Doomsday Owes Dune A Larger Debt Than Anyone Wants To Admit](https://www.slashfilm.com/2349986/avengers-doomsday-dune-debt-influence/)
-  - Publicado: Fri, 18 Dec 2026 22:00:00 +0000
-- [The Best Social Network Sequel Of 2026 Isn't The Social Reckoning](https://www.slashfilm.com/2349030/artificial-best-social-network-sequel-2026-not-social-reckoning/)
-  - Publicado: Fri, 18 Dec 2026 21:00:00 +0000
-- [Avengers: Doomsday Sets The Stage For Marvel's Most Controversial Love Triangle](https://www.slashfilm.com/2350936/avengers-doomsday-marvel-most-controversial-love-triangle-sue-storm-namor/)
-  - Publicado: Fri, 18 Dec 2026 20:02:17 +0000
-- [The Dune Trilogy Is Getting A Limited Edition Steelbook Release With An Ornithopter Bonus](https://www.slashfilm.com/2350935/dune-trilogy-limited-edition-steelbook-release-ornithopter-bonus/)
-  - Publicado: Fri, 18 Dec 2026 20:01:45 +0000
-- [How Avengers: Doomsday Sets Up Secret Wars](https://www.slashfilm.com/2347883/avengers-doomsday-secret-wars-setup-explained/)
-  - Publicado: Fri, 18 Dec 2026 20:00:00 +0000
-- [Every Surprise Marvel Cameo In Avengers: Doomsday, Ranked](https://www.slashfilm.com/2348592/avengers-doomsday-marvel-cameos-ranked/)
-  - Publicado: Fri, 18 Dec 2026 19:00:00 +0000
-- [Doctor Doom's Backstory In Avengers: Doomsday, Explained](https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/)
-  - Publicado: Fri, 18 Dec 2026 18:51:11 +0000
+- [How Avengers: Doomsday Changes The Ending Of Endgame](https://www.slashfilm.com/2348787/avengers-doomsday-endgame-ending-changes-explained/)
+  - Publicado: Sun, 20 Dec 2026 13:00:00 +0000
+- [Second Contact: Star Trek's California Class Starships Explained](https://www.slashfilm.com/2346064/star-trek-california-class-starships-explained/)
+  - Publicado: Sun, 20 Dec 2026 13:00:00 +0000
+- [Tom Hardy's Scariest MobLand Scene Is The Best TV Moment Of 2026](https://www.slashfilm.com/2343328/tom-hardy-scariest-mobland-scene-2026-best-tv-moment/)
+  - Publicado: Sun, 20 Dec 2026 12:00:00 +0000
+- [Avengers: Doomsday: The True Identities Of The Latverian Witches, Explained](https://www.slashfilm.com/2351492/latverian-witches-identities-avengers-doomsday-explained/)
+  - Publicado: Sun, 20 Dec 2026 11:00:00 +0000
+- [20 Years Later, Rocky Balboa's Best Line Is Still The Greatest Sports Movie Quote Ever](https://www.slashfilm.com/2340829/rocky-balboa-best-line-greatest-sports-movie-quote/)
+  - Publicado: Sun, 20 Dec 2026 09:10:00 +0000
+- [Stephen King's Forgotten '90s Horror Series Was His Answer To A Movie He Disliked](https://www.slashfilm.com/2336163/stephen-king-90s-horror-series-the-shining-answer-movie-disliked/)
+  - Publicado: Sun, 20 Dec 2026 01:45:00 +0000
+- [Benicio Del Toro And Ryan Phillippe Starred In A Neo-Western Movie Worth Revisiting](https://www.slashfilm.com/2344982/benicio-del-toro-ryan-phillippe-neo-western-movie-the-way-of-the-gun/)
+  - Publicado: Sun, 20 Dec 2026 00:00:00 +0000
+- [Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar](https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/)
+  - Publicado: Sat, 19 Dec 2026 23:00:00 +0000
+- [Avengers: Doomsday Star Confirms Deleted Scenes Amid Fan Concerns Over An Extended Cut](https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/)
+  - Publicado: Sat, 19 Dec 2026 22:25:15 +0000
+- [Jeff Goldblum's The Fly Is A Remake Of A '50s Vincent Price Horror Movie](https://www.slashfilm.com/2346552/jeff-goldblum-the-fly-remake-50s-vincent-price-horror-movie/)
+  - Publicado: Sat, 19 Dec 2026 22:00:00 +0000
+- [How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie](https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/)
+  - Publicado: Sat, 19 Dec 2026 21:00:00 +0000
+- [Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake](https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/)
+  - Publicado: Sat, 19 Dec 2026 20:30:00 +0000
+- [Iron Man's Unmade R-Rated '90s Movie Would Have Been Nothing Like The MCU](https://www.slashfilm.com/2345899/iron-man-unmade-r-rated-90s-movie-nothing-like-mcu/)
+  - Publicado: Sat, 19 Dec 2026 20:00:00 +0000
+- [Avengers: Doomsday May Have A Stealthy Reference To The Fate Of Kang The Conqueror](https://www.slashfilm.com/2351044/avengers-doomsday-what-happened-jonathan-majors-kang/)
+  - Publicado: Sat, 19 Dec 2026 19:30:00 +0000
+- [Avengers: Doomsday's Opening Scene Takes Place In A Different Universe Than Marvel Fans Thought](https://www.slashfilm.com/2351419/tobey-maguire-spider-man-avengers-doomsday-opening-scene-version-explained/)
+  - Publicado: Sat, 19 Dec 2026 19:21:05 +0000
