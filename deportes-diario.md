@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-19
+# Deportes diario - 2026-12-20
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'](https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective) - 2026-12-19T11:00:13Z
-- [Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears](https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears) - 2026-12-19T11:00:12Z
-- [Has the Raiders' lack of interior DL improvement haunted them?](https://www.espn.com/nfl/story/_/id/50814600/las-vegas-raiders-interior-defensive-line-struggles) - 2026-12-19T11:00:03Z
-- [The Bears' WR room post-D.J. Moore is deep and thriving](https://www.espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden) - 2026-12-19T11:00:02Z
-- [Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row](https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins) - 2026-12-19T09:55:32Z
-- [Wild bring win streak into matchup with the Canadiens](http://www.espn.com/nhl/preview?gameId=401892967) - 2026-12-19T09:12:32Z
-- [Seattle visits Colorado after Eberle's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892977) - 2026-12-19T09:11:35Z
-- [Blackhawks play the Senators following Moore's 2-goal showing](http://www.espn.com/nhl/preview?gameId=401891811) - 2026-12-19T09:11:33Z
-- [Islanders host the Rangers after overtime victory](http://www.espn.com/nhl/preview?gameId=401892975) - 2026-12-19T09:11:32Z
-- [Cleveland plays Utah on 5-game home skid](http://www.espn.com/nba/preview?gameId=401910152) - 2026-12-19T07:19:46Z
-- [Golden State plays Milwaukee, aims to stop road slide](http://www.espn.com/nba/preview?gameId=401910157) - 2026-12-19T07:19:45Z
-- [Orlando visits Atlanta after Suggs' 45-point showing](http://www.espn.com/nba/preview?gameId=401910146) - 2026-12-19T07:19:44Z
-- [Los Angeles plays Indiana, aims to break home losing streak](http://www.espn.com/nba/preview?gameId=401910158) - 2026-12-19T07:19:43Z
-- [Toronto and Houston set for cross-conference contest](http://www.espn.com/nba/preview?gameId=401910150) - 2026-12-19T07:19:41Z
-- [Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2](http://www.espn.com/nhl/recap?gameId=401892960) - 2026-12-19T06:28:34Z
+- [2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15](https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl) - 2026-12-20T11:00:22Z
+- [Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes](https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes) - 2026-12-20T11:00:21Z
+- [2027 NFL draft order projections for Round 1, chances for top pick in Week 15](https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks) - 2026-12-20T11:00:14Z
+- [Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?](https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future) - 2026-12-20T11:00:11Z
+- [Mikel Arteta: Premier League standard 'best, by far' in last 20 years](https://www.espn.com/soccer/story/_/id/50827556/mikel-arteta-arsenal-premier-league-man-united) - 2026-12-20T10:14:54Z
+- [Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai](https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai) - 2026-12-20T10:06:35Z
+- [Flyers visit the Bruins after Barkey's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892970) - 2026-12-20T09:11:43Z
+- [Tampa Bay visits Detroit after Hedman's 2-goal game](http://www.espn.com/nhl/preview?gameId=401892971) - 2026-12-20T09:11:41Z
+- [Predators take road win streak into matchup with the Devils](http://www.espn.com/nhl/preview?gameId=401892974) - 2026-12-20T09:11:40Z
+- [Canucks host the Mammoth on losing streak](http://www.espn.com/nhl/preview?gameId=401892981) - 2026-12-20T09:11:39Z
+- [Kings visit the Sabres after Laferriere's hat trick](http://www.espn.com/nhl/preview?gameId=401892972) - 2026-12-20T09:11:38Z
+- [Bears' injury woes mount in secondary as Bills snap eight-game winning streak](https://www.espn.com/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills) - 2026-12-20T08:11:02Z
+- [Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'](https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation) - 2026-12-20T08:00:11Z
+- [Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets](https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory) - 2026-12-20T07:30:25Z
+- [Atlanta and Oklahoma City meet in non-conference showdown](http://www.espn.com/nba/preview?gameId=401910154) - 2026-12-20T07:23:33Z
