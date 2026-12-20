@@ -1,9 +1,19 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-19 13:57 UTC (9:30 AM AST)
+Actualizado: 2026-12-20 14:20 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
+  - Publicado: Sat, 19 Dec 2026 21:26:42 +0000
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+  - Publicado: Sat, 19 Dec 2026 20:43:28 +0000
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+  - Publicado: Sat, 19 Dec 2026 20:05:57 +0000
+- [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+  - Publicado: Sat, 19 Dec 2026 18:00:00 +0000
+- [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
+  - Publicado: Sat, 19 Dec 2026 17:23:18 +0000
 - [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
   - Publicado: Sat, 19 Dec 2026 02:45:00 +0000
 - [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
@@ -24,13 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Fri, 18 Dec 2026 16:00:00 +0000
 - [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
   - Publicado: Fri, 18 Dec 2026 01:32:25 +0000
-- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
-  - Publicado: Fri, 18 Dec 2026 01:02:00 +0000
-- [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
-  - Publicado: Thu, 17 Dec 2026 22:55:45 +0000
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-  - Publicado: Thu, 17 Dec 2026 22:16:36 +0000
-- [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/)
-  - Publicado: Thu, 17 Dec 2026 21:03:48 +0000
-- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-  - Publicado: Thu, 17 Dec 2026 20:58:38 +0000
