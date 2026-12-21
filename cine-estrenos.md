@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-20 13:59 UTC (9:15 AM AST)
+Actualizado: 2026-12-21 21:40 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [How Avengers: Doomsday Changes The Ending Of Endgame](https://www.slashfilm.com/2348787/avengers-doomsday-endgame-ending-changes-explained/)
-  - Publicado: Sun, 20 Dec 2026 13:00:00 +0000
-- [Second Contact: Star Trek's California Class Starships Explained](https://www.slashfilm.com/2346064/star-trek-california-class-starships-explained/)
-  - Publicado: Sun, 20 Dec 2026 13:00:00 +0000
-- [Tom Hardy's Scariest MobLand Scene Is The Best TV Moment Of 2026](https://www.slashfilm.com/2343328/tom-hardy-scariest-mobland-scene-2026-best-tv-moment/)
-  - Publicado: Sun, 20 Dec 2026 12:00:00 +0000
-- [Avengers: Doomsday: The True Identities Of The Latverian Witches, Explained](https://www.slashfilm.com/2351492/latverian-witches-identities-avengers-doomsday-explained/)
-  - Publicado: Sun, 20 Dec 2026 11:00:00 +0000
-- [20 Years Later, Rocky Balboa's Best Line Is Still The Greatest Sports Movie Quote Ever](https://www.slashfilm.com/2340829/rocky-balboa-best-line-greatest-sports-movie-quote/)
-  - Publicado: Sun, 20 Dec 2026 09:10:00 +0000
-- [Stephen King's Forgotten '90s Horror Series Was His Answer To A Movie He Disliked](https://www.slashfilm.com/2336163/stephen-king-90s-horror-series-the-shining-answer-movie-disliked/)
-  - Publicado: Sun, 20 Dec 2026 01:45:00 +0000
-- [Benicio Del Toro And Ryan Phillippe Starred In A Neo-Western Movie Worth Revisiting](https://www.slashfilm.com/2344982/benicio-del-toro-ryan-phillippe-neo-western-movie-the-way-of-the-gun/)
-  - Publicado: Sun, 20 Dec 2026 00:00:00 +0000
-- [Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar](https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/)
-  - Publicado: Sat, 19 Dec 2026 23:00:00 +0000
-- [Avengers: Doomsday Star Confirms Deleted Scenes Amid Fan Concerns Over An Extended Cut](https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/)
-  - Publicado: Sat, 19 Dec 2026 22:25:15 +0000
-- [Jeff Goldblum's The Fly Is A Remake Of A '50s Vincent Price Horror Movie](https://www.slashfilm.com/2346552/jeff-goldblum-the-fly-remake-50s-vincent-price-horror-movie/)
-  - Publicado: Sat, 19 Dec 2026 22:00:00 +0000
-- [How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie](https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/)
-  - Publicado: Sat, 19 Dec 2026 21:00:00 +0000
-- [Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake](https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/)
-  - Publicado: Sat, 19 Dec 2026 20:30:00 +0000
-- [Iron Man's Unmade R-Rated '90s Movie Would Have Been Nothing Like The MCU](https://www.slashfilm.com/2345899/iron-man-unmade-r-rated-90s-movie-nothing-like-mcu/)
-  - Publicado: Sat, 19 Dec 2026 20:00:00 +0000
-- [Avengers: Doomsday May Have A Stealthy Reference To The Fate Of Kang The Conqueror](https://www.slashfilm.com/2351044/avengers-doomsday-what-happened-jonathan-majors-kang/)
-  - Publicado: Sat, 19 Dec 2026 19:30:00 +0000
-- [Avengers: Doomsday's Opening Scene Takes Place In A Different Universe Than Marvel Fans Thought](https://www.slashfilm.com/2351419/tobey-maguire-spider-man-avengers-doomsday-opening-scene-version-explained/)
-  - Publicado: Sat, 19 Dec 2026 19:21:05 +0000
+- [5 Reasons Why Dunesday Failed To Become The Next Barbenheimer](https://www.slashfilm.com/2353124/dunesday-fail-become-next-barbenheimer-reasons/)
+  - Publicado: Mon, 21 Dec 2026 21:00:00 +0000
+- [Avengers: Doomsday Gave Marvel A Seemingly Unbreakable Box Office Record](https://www.slashfilm.com/2353149/avengers-doomsday-marvel-unbreakable-box-office-record/)
+  - Publicado: Mon, 21 Dec 2026 20:00:16 +0000
+- [John Cena's Live-Action Looney Tunes Movie Is Officially Paramount+'s Biggest Streaming Hit](https://www.slashfilm.com/2353102/john-cena-looney-tunes-movie-coyote-vs-acme-streaming-paramount-plus/)
+  - Publicado: Mon, 21 Dec 2026 19:33:51 +0000
+- [Dungeon Crawler Carl Movie In The Works From One Of Marvel's Most Divisive Directors](https://www.slashfilm.com/2352997/dungeon-crawler-carl-movie-marvel-director-taika-waititi/)
+  - Publicado: Mon, 21 Dec 2026 19:01:42 +0000
+- [Avengers: Doomsday Directors And Marvel's Kevin Feige React To Opening Weekend](https://www.slashfilm.com/2352971/avengers-doomsday-directors-marvel-kevin-feige-opening-weekend-reaction/)
+  - Publicado: Mon, 21 Dec 2026 18:52:32 +0000
+- [New Harry Potter HBO TV Series Action Figures Are Coming From Hasbro](https://www.slashfilm.com/2352759/harry-potter-hbo-tv-series-figures-hasbro/)
+  - Publicado: Mon, 21 Dec 2026 17:42:36 +0000
+- [Avengers: Doomsday Easter Egg Raises Concerns About Moon Knight's Fate](https://www.slashfilm.com/2352152/avengers-doomsday-easter-egg-what-happened-moon-knight/)
+  - Publicado: Mon, 21 Dec 2026 17:00:00 +0000
+- [The Exorcist: Martyrs Trailer Confirms A Fan Theory And Has Us More Excited Than Ever](https://www.slashfilm.com/2352521/the-exorcist-martyrs-trailer-fan-theory-confirmation/)
+  - Publicado: Mon, 21 Dec 2026 16:27:18 +0000
+- [10 Biggest Questions Avengers: Secret Wars Needs To Answer After Doomsday](https://www.slashfilm.com/2351836/avengers-secret-wars-questions-answer-after-doomsday/)
+  - Publicado: Mon, 21 Dec 2026 16:10:00 +0000
+- [The Pitt Season 3 Trailer: Dr. Robby Is Back For Another Shift Of Medical Misery](https://www.slashfilm.com/2352471/the-pitt-season-3-trailer-hbo-max/)
+  - Publicado: Mon, 21 Dec 2026 16:08:43 +0000
+- [Avengers: Doomsday Exposes The Biggest Flaw In Marvel's Multiverse Saga](https://www.slashfilm.com/2350858/avengers-doomsday-expose-biggest-flaw-marvel-multiverse-saga/)
+  - Publicado: Mon, 21 Dec 2026 15:00:00 +0000
+- [Marvel Fans Have An Intriguing Ant-Man Theory After Avengers: Doomsday, But Is It Plausible?](https://www.slashfilm.com/2352180/marvel-theory-ant-man-survived-avengers-doomsday/)
+  - Publicado: Mon, 21 Dec 2026 14:10:19 +0000
+- [Why Avengers: Doomsday And Secret Wars Could Hurt The MCU's Future](https://www.slashfilm.com/2352129/why-avengers-doomsday-secret-wars-hurt-mcu-future/)
+  - Publicado: Mon, 21 Dec 2026 13:38:32 +0000
+- [Dune: Part Three's Paul Atreides Mirrors One Of Anime's Most Controversial Villains](https://www.slashfilm.com/2352078/dune-part-three-paul-atreides-mirror-anime-villain-eren-yeager-attack-on-titan/)
+  - Publicado: Mon, 21 Dec 2026 13:07:06 +0000
+- [Avengers: Doomsday Is A Franchise Killer, No Matter How Much Money It Makes](https://www.slashfilm.com/2349163/avengers-doomsday-franchise-killer/)
+  - Publicado: Mon, 21 Dec 2026 13:00:00 +0000
