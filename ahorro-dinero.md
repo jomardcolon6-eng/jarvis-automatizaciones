@@ -1,7 +1,8 @@
-# Ahorro dinero - 2026-12-20
+# Ahorro dinero - 2026-12-21
 
 Fuente: https://www.nerdwallet.com/blog/feed/
 
+- [Mortgage Rates Today, Monday, December 21: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026) - Mon, 21 Dec 2026 14:51:05 +0000
 - [Mortgage Rates Today,  Friday, December 18: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026) - Fri, 18 Dec 2026 13:42:46 +0000
 - [Another year, another weird economy. Let’s unpack.](https://www.nerdwallet.com/finance/news/2026-economy) - Thu, 17 Dec 2026 22:32:49 +0000
 - [Mortgage Rates Lower This Week As We Look Ahead to 2027](https://www.nerdwallet.com/mortgages/news/weekly-mortgage-rates-12-17-26) - Thu, 17 Dec 2026 18:01:21 +0000
@@ -11,4 +12,3 @@ Fuente: https://www.nerdwallet.com/blog/feed/
 - [How to Keep Expensive Winter Costs From Following You Into Spring](https://www.nerdwallet.com/finance/studies/winter-credit-reliance) - Thu, 17 Dec 2026 14:00:21 +0000
 - [Mortgage Rates Today, Thursday, December 17: A Little Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-17-2026) - Thu, 17 Dec 2026 13:22:15 +0000
 - [AAdvantage Cardholders to Get Elite Status, More Miles](https://www.nerdwallet.com/travel/news/american-airlines-cardholder-earning-rates) - Wed, 16 Dec 2026 14:00:34 +0000
-- [Mortgage Rates Today, Wednesday, December 16: Pretty Stable](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-16-2026) - Wed, 16 Dec 2026 13:38:54 +0000
