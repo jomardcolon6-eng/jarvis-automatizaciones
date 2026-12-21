@@ -1,9 +1,11 @@
 # Finanzas personales
 
-Actualizado: 2026-12-20 11:59 UTC (7:30 AM AST)
+Actualizado: 2026-12-21 20:24 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [Mortgage Rates Today, Monday, December 21: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026)
+  - Publicado: Mon, 21 Dec 2026 14:51:05 +0000
 - [Mortgage Rates Today,  Friday, December 18: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026)
   - Publicado: Fri, 18 Dec 2026 13:42:46 +0000
 - [Another year, another weird economy. Let’s unpack.](https://www.nerdwallet.com/finance/news/2026-economy)
@@ -22,5 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Thu, 17 Dec 2026 13:22:15 +0000
 - [AAdvantage Cardholders to Get Elite Status, More Miles](https://www.nerdwallet.com/travel/news/american-airlines-cardholder-earning-rates)
   - Publicado: Wed, 16 Dec 2026 14:00:34 +0000
-- [Mortgage Rates Today, Wednesday, December 16: Pretty Stable](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-16-2026)
-  - Publicado: Wed, 16 Dec 2026 13:38:54 +0000
