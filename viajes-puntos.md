@@ -1,9 +1,25 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-20 17:03 UTC (12:15 PM AST)
+Actualizado: 2026-12-21 23:01 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [I got nearly $1,900 in value from my Sapphire Reserve in 6 months — here's why I'd apply before 2027](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-first-six-months/)
+  - Publicado: 2026-12-21T21:00:43.501Z
+- [This gorgeous new luxury lodge is the gateway to India's coffee highlands](https://thepointsguy.com/hotel/reviews/leela-coorg-forest-sanctuary/)
+  - Publicado: 2026-12-21T20:30:36.000Z
+- [Hilton Honors American Express Aspire Card review: A card for all Hilton fans](https://thepointsguy.com/credit-cards/reviews/hilton-amex-aspire-review/)
+  - Publicado: 2026-12-21T19:01:20.453Z
+- [Singapore KrisFlyer: Ultimate guide to earning, redeeming and elite status](https://thepointsguy.com/loyalty-programs/ultimate-guide-singapore-krisflyer/)
+  - Publicado: 2026-12-21T18:00:46.731Z
+- [The best time to apply for these popular Capital One credit cards based on offer history](https://thepointsguy.com/credit-cards/capital-one-best-welcome-offers/)
+  - Publicado: 2026-12-21T17:00:46.144Z
+- [Get complimentary breakfast and room upgrades with the Amex Fine Hotels + Resorts program](https://thepointsguy.com/loyalty-programs/ultimate-guide-amex-fine-hotels-and-resorts/)
+  - Publicado: 2026-12-21T15:01:32.301Z
+- [Elite shortcut? Alaska, Hawaiian roll out Atmos Rewards status match promo](https://thepointsguy.com/news/alaska-airlines-hawaiian-atmos-reward-status-match-promotion/)
+  - Publicado: 2026-12-21T13:06:57.000Z
+- [Credit cards offering their highest-ever welcome offers right now](https://thepointsguy.com/credit-cards/highest-ever-credit-card-welcome-offers/)
+  - Publicado: 2026-12-20T20:00:49.874Z
 - [The smart, simple case for pairing the Capital One Venture X and Amex Gold](https://thepointsguy.com/credit-cards/venture-x-amex-gold-best-combo/)
   - Publicado: 2026-12-20T17:00:54.000Z
 - [Why I donated almost half my points to keep the rest from expiring](https://thepointsguy.com/loyalty-programs/donate-points-prevent-expiration/)
@@ -18,19 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-19T17:00:34.000Z
 - [Grand Hyatt goes all-inclusive in Cabo, Aman is coming to Rome and other hotel news](https://thepointsguy.com/news/hotel-news-grand-hyatt-los-cabos-aman-rome/)
   - Publicado: 2026-12-19T15:00:37.857Z
-- [Delta's Seattle-Narita route is going seasonal. Here's why](https://thepointsguy.com/news/delta-pulls-back-new-tokyo-narita-flight/)
-  - Publicado: 2026-12-19T14:01:07.956Z
-- [How to use Thrifty Traveler to save money, points or miles on your next trip](https://thepointsguy.com/travel/thrifty-traveler/)
-  - Publicado: 2026-12-18T22:00:28.193Z
-- [This one card can get you up to $1,200 in flight, hotel and ride credits if you apply before Jan. 1](https://thepointsguy.com/credit-cards/double-citi-strata-elite-credits/)
-  - Publicado: 2026-12-18T21:01:18.881Z
-- [Deal alert: Points and miles travel deals for December 2026](https://thepointsguy.com/deals/points-and-miles-travel-deals/)
-  - Publicado: 2026-12-18T20:00:33.847Z
-- [Chase Sapphire Preferred vs. Sapphire Reserve: Which card offers more value?](https://thepointsguy.com/credit-cards/chase-sapphire-preferred-vs-chase-sapphire-reserve/)
-  - Publicado: 2026-12-18T19:00:40.000Z
-- [Credit card transfer bonuses (December): Up to 65% bonus to Turkish Airlines and Japan Airlines, 40% bonus to Virgin Atlantic and more](https://thepointsguy.com/loyalty-programs/current-transfer-bonuses/)
-  - Publicado: 2026-12-18T17:31:11.007Z
-- [Is the Amex Gold worth the annual fee?](https://thepointsguy.com/credit-cards/amex-gold-worth-annual-fee/)
-  - Publicado: 2026-12-18T16:01:14.474Z
-- [Hilton Honors American Express Surpass Card review: High potential for a reasonable fee](https://thepointsguy.com/credit-cards/reviews/hilton-amex-surpass-review/)
-  - Publicado: 2026-12-18T14:00:38.976Z
