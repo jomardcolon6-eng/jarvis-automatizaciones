@@ -1,7 +1,10 @@
-# Marketing y afiliados - 2026-12-20 11:29 AST
+# Marketing y afiliados - 2026-12-21 18:24 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [Content chunking explained: Writing for AI and search](https://blog.hubspot.com/marketing/chunking-in-ai)
+- [How to recover “not provided” keywords in Google Analytics](https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics)
+- [The AI search landscape marketers need to understand](https://blog.hubspot.com/marketing/ai-search-landscape)
 - [The role of unique data and proprietary research in AEO](https://blog.hubspot.com/marketing/original-research-for-aeo)
 - [Why your brand is invisible in AI-generated answers](https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers)
 - [How to prioritize your AEO recommendations without guessing](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
@@ -14,6 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [How to measure ChatGPT ads before you scale budget](https://blog.hubspot.com/marketing/chatgpt-ads-measurement)
 - [What is query fan-out? A marketer's guide to how AI search picks sources](https://blog.hubspot.com/marketing/query-fan-out)
 - [SMS marketing strategy: From consent to conversion [2026]](https://blog.hubspot.com/marketing/sms-marketing-strategy)
-- [Probabilistic vs. deterministic AI: Why AI answers change](https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai)
-- [Lead generation challenges in the age of AI search](https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search)
-- [ChatGPT Ads explained: Targeting, budgeting, and creative](https://blog.hubspot.com/marketing/manage-chatgpt-ads)
