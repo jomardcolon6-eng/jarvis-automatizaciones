@@ -1,9 +1,17 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-20 15:51 UTC (11:15 AM AST)
+Actualizado: 2026-12-21 22:39 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [What Is an Accredited Investor? Requirements and How to Become One](https://www.biggerpockets.com/blog/accredited-investor)
+  - Publicado: Mon, 21 Dec 2026 22:22:35 +0000
+- [Deal Diary: How Larry Frank Cut His Remodel Costs by a Third and Grew to 26 Units](https://www.biggerpockets.com/blog/deal-diary-larry-frank)
+  - Publicado: Mon, 21 Dec 2026 19:38:07 +0000
+- [Making $6,000+/Month from Small Multifamily Units (In Only 5 Years)](https://www.biggerpockets.com/blog/real-estate-1372)
+  - Publicado: Mon, 21 Dec 2026 12:00:41 +0000
+- [From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)](https://www.biggerpockets.com/blog/rookie-812)
+  - Publicado: Mon, 21 Dec 2026 12:00:18 +0000
 - [How to Become a Real Estate Developer Without Moving to Memphis](https://www.biggerpockets.com/blog/how-to-become-a-real-estate-developer)
   - Publicado: Fri, 18 Dec 2026 14:19:20 +0000
 - [Deal Diary: How Conner Kinney Used Seller Financing to Buy 68 Units by Age 23](https://www.biggerpockets.com/blog/deal-diary-conner-kinney)
@@ -26,11 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 14 Dec 2026 12:00:42 +0000
 - [68 Rental Units in Just 4 Years, Starting with Almost No Money & Experience](https://www.biggerpockets.com/blog/real-estate-1369)
   - Publicado: Mon, 14 Dec 2026 12:00:29 +0000
-- [Why You Need Rental Properties in Retirement (Not Just Stocks)](https://www.biggerpockets.com/blog/real-estate-1368)
-  - Publicado: Fri, 11 Dec 2026 12:00:57 +0000
-- [Mid-Term vs. Long-Term Rentals: Which (Actually) Makes More Money (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-808)
-  - Publicado: Fri, 11 Dec 2026 12:00:11 +0000
-- [You Have 6 Years Until the U.S. Retirement System Begins to Break](https://www.biggerpockets.com/blog/on-the-market-485)
-  - Publicado: Thu, 10 Dec 2026 12:00:47 +0000
-- [2027 Could Be the Best Time to Start Investing in Real Estate (in Years)](https://www.biggerpockets.com/blog/real-estate-1367)
-  - Publicado: Wed, 09 Dec 2026 12:00:52 +0000
