@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-21 22:02 UTC (10:15 AM AST)
+Actualizado: 2026-12-22 20:23 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [BMW drops another EV, but you’ll like what’s taking its place even better](https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more/)
+  - Publicado: Tue, 22 Dec 2026 19:04:34 +0000
+- [EcoFlow expanded 10kWh TITAN Classic power station $1,834 off at new low, Velotric Discover M mid-drive e-bike low, more](https://electrek.co/2026/12/22/ecoflow-10kwh-titan-classic-power-station/)
+  - Publicado: Tue, 22 Dec 2026 19:00:00 +0000
+- [Geely is shipping 1,000 E5 electric SUVs to Canada without a price](https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/)
+  - Publicado: Tue, 22 Dec 2026 17:35:47 +0000
+- [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/)
+  - Publicado: Tue, 22 Dec 2026 17:29:44 +0000
+- [Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch](https://electrek.co/2026/12/22/powerful-bike-review-the-60-mph-valtinsu-em-5-ultra-storm-e-moto-packs-serious-power/)
+  - Publicado: Tue, 22 Dec 2026 16:47:39 +0000
+- [2026 in EVs: the year the US gave up while the world went electric](https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/)
+  - Publicado: Tue, 22 Dec 2026 16:35:41 +0000
+- [VW is already upgrading its ID.4 replacement, with more range and faster charging](https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/)
+  - Publicado: Tue, 22 Dec 2026 15:29:47 +0000
+- [Rivian R2 becomes a police SUV, with first US department lined up](https://electrek.co/2026/12/22/rivian-r2-police-suv-hedfleet-r2pd/)
+  - Publicado: Tue, 22 Dec 2026 14:26:10 +0000
+- [Made in America: Toyota’s $100 million electric forklift factory](https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/)
+  - Publicado: Tue, 22 Dec 2026 02:02:26 +0000
+- [Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric](https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/)
+  - Publicado: Tue, 22 Dec 2026 01:00:34 +0000
+- [10 states have adopted plug-in solar – New York just said no](https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/)
+  - Publicado: Mon, 21 Dec 2026 23:13:22 +0000
+- [Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi](https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/)
+  - Publicado: Mon, 21 Dec 2026 23:02:44 +0000
 - [Kia takes its electric hatch to the dark side with the new Black Edition](https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/)
   - Publicado: Mon, 21 Dec 2026 21:52:36 +0000
 - [The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range](https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/)
   - Publicado: Mon, 21 Dec 2026 20:15:02 +0000
 - [Denmark is the second country where *nobody* buys gas cars anymore](https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/)
   - Publicado: Mon, 21 Dec 2026 19:29:40 +0000
-- [EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more](https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/)
-  - Publicado: Mon, 21 Dec 2026 19:00:00 +0000
-- [BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior](https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/)
-  - Publicado: Mon, 21 Dec 2026 18:14:50 +0000
-- [Son’s illegal electric motorbike landed his California father in felony charges](https://electrek.co/2026/12/21/sons-illegal-electric-motorbike-landed-his-california-father-in-felony-charges/)
-  - Publicado: Mon, 21 Dec 2026 16:51:22 +0000
-- [Kia’s electric vans are about to get even smarter](https://electrek.co/2026/12/21/kias-electric-vans-smarter/)
-  - Publicado: Mon, 21 Dec 2026 16:49:47 +0000
-- [Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated](https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/)
-  - Publicado: Mon, 21 Dec 2026 15:10:38 +0000
-- [Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther](https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/)
-  - Publicado: Mon, 21 Dec 2026 15:06:01 +0000
-- [EV sales are SURGING in Canada, up nearly 50% through Q3](https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/)
-  - Publicado: Mon, 21 Dec 2026 01:42:29 +0000
-- [Survey Sunday: what are YOU hoping to unwrap this holiday season?](https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/)
-  - Publicado: Sun, 20 Dec 2026 22:30:00 +0000
-- [Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality](https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/)
-  - Publicado: Sun, 20 Dec 2026 14:04:23 +0000
-- [Million pound monster: Cat’s new 2,682 hp mining machine can move mountains](https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/)
-  - Publicado: Sun, 20 Dec 2026 12:59:06 +0000
-- [France’s new 100-mph electric sleeper trains don’t quit when the cables end](https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/)
-  - Publicado: Sun, 20 Dec 2026 04:52:19 +0000
-- [Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival](https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/)
-  - Publicado: Sun, 20 Dec 2026 03:47:11 +0000
