@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-21 22:39 UTC (11:15 AM AST)
+Actualizado: 2026-12-22 20:53 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Were We Right in 2026? (+ Bold 2027 Predictions)](https://www.biggerpockets.com/blog/on-the-market-488)
+  - Publicado: Tue, 22 Dec 2026 12:00:16 +0000
 - [What Is an Accredited Investor? Requirements and How to Become One](https://www.biggerpockets.com/blog/accredited-investor)
   - Publicado: Mon, 21 Dec 2026 22:22:35 +0000
 - [Deal Diary: How Larry Frank Cut His Remodel Costs by a Third and Grew to 26 Units](https://www.biggerpockets.com/blog/deal-diary-larry-frank)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Tue, 15 Dec 2026 12:00:33 +0000
 - [He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)](https://www.biggerpockets.com/blog/rookie-809)
   - Publicado: Mon, 14 Dec 2026 12:00:42 +0000
-- [68 Rental Units in Just 4 Years, Starting with Almost No Money & Experience](https://www.biggerpockets.com/blog/real-estate-1369)
-  - Publicado: Mon, 14 Dec 2026 12:00:29 +0000
