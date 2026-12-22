@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-21
+# Música diaria - 2026-12-22
 
 Fuente: https://www.billboard.com/feed/
 
-- [Frankie Valli’s Cause of Death Revealed](https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/) - Mon, 21 Dec 2026 21:25:21 +0000
-- [Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina](https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/) - Mon, 21 Dec 2026 21:11:25 +0000
-- [Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott](https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/) - Mon, 21 Dec 2026 20:44:59 +0000
-- [The Best Home Saunas To Turn Your Home Into a Relaxing Spa](https://www.billboard.com/culture/product-recommendations/best-home-saunas-to-buy-1235610169/) - Mon, 21 Dec 2026 20:31:54 +0000
-- [12 Kids & Counting: A Full List of Nick Cannon’s Children](https://www.billboard.com/lists/nick-cannon-kids-names-moms/) - Mon, 21 Dec 2026 20:21:04 +0000
-- [7 Notable Revelations From Nick Cannon’s ‘Raising the Cannons’ Series](https://www.billboard.com/lists/nick-cannon-raising-the-cannons-show-revelations/) - Mon, 21 Dec 2026 20:13:17 +0000
-- [12 Celeb-Loved Last-Minute Gifts That Will Deliver Instantly – No Shipping Deadlines Required](https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/) - Mon, 21 Dec 2026 19:53:58 +0000
-- [Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts](https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-six-weeks-1236411343/) - Mon, 21 Dec 2026 19:34:12 +0000
-- [Ricardo Arjona Closes 2026 in Mexico City With Mijares, Los Ángeles Azules & Gaby Moreno as Special Guests](https://www.billboard.com/music/latin/ricardo-arjona-mexico-city-performances-2026-recap-1236411396/) - Mon, 21 Dec 2026 19:26:54 +0000
-- [The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More](https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/) - Mon, 21 Dec 2026 19:14:39 +0000
+- [Natanael Cano Says Sobriety Has Helped Him Feel ‘More at Ease, Happier, More Self-Aware’](https://www.billboard.com/music/latin/natanael-cano-sobriety-feeling-happier-more-self-aware-video-1236412062/) - Tue, 22 Dec 2026 20:14:17 +0000
+- [Independence Bowl 2026: How to Watch Arizona State vs. Washington Online for Free](https://www.billboard.com/culture/product-recommendations/watch-independence-bowl-washington-arizona-state-livestream-free-1236411982/) - Tue, 22 Dec 2026 19:32:05 +0000
+- [Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance](https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-vow-renewal-ceremony-star-studded-1236411949/) - Tue, 22 Dec 2026 19:26:14 +0000
+- [50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’](https://www.billboard.com/music/rb-hip-hop/50-cent-pardoned-new-york-governor-hochul-pardon-reaction-1236412054/) - Tue, 22 Dec 2026 19:22:47 +0000
+- [The 10 Best Rap Songs of 2026: Staff Picks](https://www.billboard.com/lists/best-rap-songs-2026/) - Tue, 22 Dec 2026 19:09:38 +0000
+- [Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’](https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992/) - Tue, 22 Dec 2026 19:08:20 +0000
+- [How Brooklyn Venue Baby’s All Right Became a Cultural Institution: ‘It’s Magic, Frankly’](https://www.billboard.com/pro/indie-venue-of-the-month-babys-all-right-brooklyn/) - Tue, 22 Dec 2026 18:44:37 +0000
+- [The 5 Mexican Artists Atop the Year-End Top New Latin Artists Chart on What Launched Their Rises: ‘I Always Thought That If They Could Do It, I Could Too’](https://www.billboard.com/music/latin/mexican-top-5-top-new-latin-artists-year-end-chart-interview-1236411978/) - Tue, 22 Dec 2026 18:05:04 +0000
+- [Justin Bieber, Drake, Shania Twain & Every Canadian Artist to Land a Grammy Nod for Best New Artist](https://www.billboard.com/lists/canadian-artists-grammy-nods-best-new-artist-full-list/) - Tue, 22 Dec 2026 17:58:21 +0000
+- [Bernie Taupin Tells Anderson Cooper That ‘AI Has No Heart’ and That’s Why It Will Never Replace Humans: ‘Doesn’t Work in Bernie World’](https://www.billboard.com/music/music-news/bernie-taupin-anderson-cooper-ai-has-no-heart-songwriting-1236411970/) - Tue, 22 Dec 2026 17:53:56 +0000
