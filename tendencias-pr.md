@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-21 19:11 AST
+# Tendencias en Puerto Rico - 2026-12-22 17:37 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [electricidad](https://trends.google.com/trending/rss?geo=PR)
-- [acuerdo](https://trends.google.com/trending/rss?geo=PR)
-- [lance henriksen](https://trends.google.com/trending/rss?geo=PR)
-- [frankie valli](https://trends.google.com/trending/rss?geo=PR)
-- [weather](https://trends.google.com/trending/rss?geo=PR)
-- [clima](https://trends.google.com/trending/rss?geo=PR)
-- [solsticio de invierno](https://trends.google.com/trending/rss?geo=PR)
-- [ley](https://trends.google.com/trending/rss?geo=PR)
-- [jenniffer gonzález](https://trends.google.com/trending/rss?geo=PR)
-- [nolan arenado](https://trends.google.com/trending/rss?geo=PR)
+- [racionamiento](https://trends.google.com/trending/rss?geo=PR)
+- [alcalde de bayamón](https://trends.google.com/trending/rss?geo=PR)
+- [thomas rivera schatz](https://trends.google.com/trending/rss?geo=PR)
+- [miss universo 2026](https://trends.google.com/trending/rss?geo=PR)
+- [hospital](https://trends.google.com/trending/rss?geo=PR)
+- [adamari lópez](https://trends.google.com/trending/rss?geo=PR)
+- [richard portnow](https://trends.google.com/trending/rss?geo=PR)
+- [jetblue airways](https://trends.google.com/trending/rss?geo=PR)
+- [x](https://trends.google.com/trending/rss?geo=PR)
+- [pacers - lakers](https://trends.google.com/trending/rss?geo=PR)
