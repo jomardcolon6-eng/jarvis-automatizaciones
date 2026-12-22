@@ -1,9 +1,17 @@
 # Finanzas personales
 
-Actualizado: 2026-12-21 20:24 UTC (7:30 AM AST)
+Actualizado: 2026-12-22 18:11 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [Grandmacore for Your Money: 6 Old-School Habits That Still Work](https://www.nerdwallet.com/finance/news/grandmacore-for-your-money)
+  - Publicado: Tue, 22 Dec 2026 15:24:11 +0000
+- [Mortgage Rates Today, Tuesday, December 22: Even Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-tuesday-december-22-2026)
+  - Publicado: Tue, 22 Dec 2026 15:19:55 +0000
+- [‘Frugal Chic’ Is in Style: How to Spend Less Without Sacrificing](https://www.nerdwallet.com/finance/news/winter-book-club)
+  - Publicado: Tue, 22 Dec 2026 15:00:13 +0000
+- [Going to Hokkaido? Check Out Japan’s Newest Hyatt in Sapporo](https://www.nerdwallet.com/travel/learn/hyatt-centric-sapporo-review)
+  - Publicado: Tue, 22 Dec 2026 04:29:27 +0000
 - [Mortgage Rates Today, Monday, December 21: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-21-2026)
   - Publicado: Mon, 21 Dec 2026 14:51:05 +0000
 - [Mortgage Rates Today,  Friday, December 18: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026)
@@ -16,11 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Thu, 17 Dec 2026 17:40:57 +0000
 - [Financial Aid for DACA and Undocumented Students: Options Beyond the FAFSA](https://www.nerdwallet.com/student-loans/learn/financial-aid-for-undocumented-students)
   - Publicado: Thu, 17 Dec 2026 16:42:54 +0000
-- [Asked on Reddit: How Should I Prioritize Competing Savings Goals?](https://www.nerdwallet.com/finance/news/prioritize-different-savings-goals)
-  - Publicado: Thu, 17 Dec 2026 15:00:32 +0000
-- [How to Keep Expensive Winter Costs From Following You Into Spring](https://www.nerdwallet.com/finance/studies/winter-credit-reliance)
-  - Publicado: Thu, 17 Dec 2026 14:00:21 +0000
-- [Mortgage Rates Today, Thursday, December 17: A Little Lower](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-17-2026)
-  - Publicado: Thu, 17 Dec 2026 13:22:15 +0000
-- [AAdvantage Cardholders to Get Elite Status, More Miles](https://www.nerdwallet.com/travel/news/american-airlines-cardholder-earning-rates)
-  - Publicado: Wed, 16 Dec 2026 14:00:34 +0000
