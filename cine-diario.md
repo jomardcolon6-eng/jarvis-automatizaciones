@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-21 17:23 AST
+# Cine diario - 2026-12-22 15:45 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next](https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/)
-- [Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”](https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/)
-- [‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad!’ Set February Returns on Fox](https://www.hollywoodreporter.com/tv/tv-news/family-guy-bobs-burgers-american-dad-2027-premiere-dates-1236781500/)
-- [Glenn Leopold, Writer on ‘The Smurfs’ and Scooby-Doo Shows, Dies at 78](https://www.hollywoodreporter.com/tv/tv-news/glenn-leopold-dead-smurfs-scooby-doo-hanna-barbera-prowler-1236781503/)
-- [The 11 Buzziest Reality Shows Premiering in 2027](https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/)
-- [‘Dungeon Crawler Carl’ Movie in the Works With Taika Waititi, Universal to Join Peacock Series](https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/)
-- [Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda](https://www.hollywoodreporter.com/business/business-news/skydance-reorganizes-legal-department-ai-adoption-agenda-1236781442/)
-- [Best and Worst Viral Social Media Moments of 2026](https://www.hollywoodreporter.com/lists/best-worst-viral-social-media-moments-2026/)
-- [‘Nocturne’ Showrunners on Trading the Novels’ Stockholm Setting for Pittsburgh and Why Less Gore Is More](https://www.hollywoodreporter.com/tv/tv-features/nocturne-book-show-apple-tv-adapt-lars-kepler-1236775950/)
-- [Luke Kirby to Lead AMC-Netflix Spy Drama ‘Bannerman’](https://www.hollywoodreporter.com/tv/tv-news/luke-kirby-bannerman-amc-netflix-1236781420/)
+- [Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City’s “Corrupting” Nature](https://www.hollywoodreporter.com/tv/tv-news/taylor-sheridan-interview-premieres-scripts-1236782419/)
+- [Hoon Lee Didn’t Have an Agent or Manager. Then He Got an Audition for ‘East of Eden’](https://www.hollywoodreporter.com/tv/tv-features/hoon-lee-east-of-eden-golden-globes-interview-1236782243/)
+- [‘Nobody Wants This’ Star Tovah Feldshuh Says Hollywood Pro-Israel Supporters Are on “Right Side of History”](https://www.hollywoodreporter.com/news/general-news/nobody-wants-this-tovah-feldshuh-pro-israel-hollywood-1236782267/)
+- [The Year in Sports, Chapter and Verse](https://www.hollywoodreporter.com/news/general-news/the-year-in-sports-in-verse-1236778061/)
+- [The Best Red Carpet Looks of 2026](https://www.hollywoodreporter.com/lifestyle/style/hollywood-best-red-carpet-looks-2026-1236777421/)
+- [Jay-Z’s Daughter Rumi Carter Narrates Super Bowl Halftime Show Trailer](https://www.hollywoodreporter.com/music/music-news/jay-z-super-bowl-show-trailer-daughter-rumi-carter-1236782263/)
+- [The Black Film Critics Circle Names ‘The Odyssey’ Best Film of 2026](https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766/)
+- [‘I Play Rocky’ Star Anthony Ippolito to Receive Breakthrough Performance Award at Palm Springs Film Fest](https://www.hollywoodreporter.com/movies/movie-news/i-play-rocky-anthony-ippolito-palm-springs-award-1236781706/)
+- [The 42 Most Powerful People in Podcasting](https://www.hollywoodreporter.com/lists/most-powerful-people-podcasting-2026/)
+- [How Soccer Legend Gary Lineker Scored a Podcasting Empire](https://www.hollywoodreporter.com/business/digital/the-rest-is-history-goalhanger-podcast-gary-lineker-uk-show-1236757075/)
