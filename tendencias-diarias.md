@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-21
+# Tendencias diarias - 2026-12-22
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-21 (UTC)
+Actualizado: 2026-12-22 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-21 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>payton gendron</title>
+			<title>fire country</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScZOjDNhNO3XhAdo9TBjKLm9ZYXGQLIi-wmZryvd6ZNO8BSJikytVhl8YGFLE</ht:picture>
-			<ht:picture_source>CNN</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLnro_DJCxWFaiIWJaULzjTZUXNPDs0glPRWfscxogdFQpz6QL-Z5p6OOwPoY</ht:picture>
+			<ht:picture_source>Collider</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Jury begins deliberating case that could lead to death penalty for Buffalo supermarket shooter</ht:news_item_title>
+				<ht:news_item_title>CBS Officially Replaces ‘Fire Country’ in Its Friday Time Slot</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnn.com/2026/12/21/us/closing-arguments-buffalo-store-shooting-trial-hnk</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScZOjDNhNO3XhAdo9TBjKLm9ZYXGQLIi-wmZryvd6ZNO8BSJikytVhl8YGFLE</ht:news_item_picture>
+				<ht:news_item_url>https://collider.com/fire-country-season-5-finale-release-date-cbs/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLnro_DJCxWFaiIWJaULzjTZUXNPDs0glPRWfscxogdFQpz6QL-Z5p6OOwPoY</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Where to Watch Fire Country: All Seasons, CBS and Paramount+</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://adigitalboom.com/culture/where-to-watch-fire-country/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNxyL-L-b8A8sQ1-cH10i8sbFkQDaY5_be1DgAFT9VZDOj81GpyS19g3mGqlM</ht:news_item_picture>
+				<ht:news_item_source>Digital Boom</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>‘Sheriff Country,’ ‘Fire Country’ &amp; ‘Boston Blue’ Are Going on Hiatus: Return Dates &amp; Major CBS Schedule Changes Revealed</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.imdb.com/news/ni66160535/?ref_=nwc_art_perm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX4VnhKwUd5C9H7SxdVlIa8htPl5KMSEOxXgbOI81PKw_y3_EUq79KShVdtF8</ht:news_item_picture>
+				<ht:news_item_source>IMDb</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jeremy pruitt</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 22 Dec 2026 10:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT651kDU-GPPYfIZmTTqViBBLo_YczrjrpUuY3oIJ-UAenbLxnXScjBay0_MHE</ht:picture>
+			<ht:picture_source>LouisianaSports.Net</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>SOURCES: LSU identifies Jeremy Pruitt as top defensive coordinator target</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.louisianasports.net/2026/12/22/sources-lsu-identifies-jeremy-pruitt-as-top-defensive-coordinator-target/lsu-sports/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT651kDU-GPPYfIZmTTqViBBLo_YczrjrpUuY3oIJ-UAenbLxnXScjBay0_MHE</ht:news_item_picture>
+				<ht:news_item_source>LouisianaSports.Net</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Lane Kiffin WANTS Jeremy Pruitt! Can LSU Get Him? Dave Aranda &amp; More DC Candidates</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.abc10.com/video/sports/locked-on/lo-new-orleans/lsu-tigers-show/lane-kiffin-wants-jeremy-pruitt-can-lsu-get-him-dave-aranda-more-dc-candidates/535-b5fb951c-7138-4d1d-bd5d-ae820934d628</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRct2w8Prox_XmbjYKcvcvsVTzAC-DY2PxQ567F6prFhG1lvCa822EeD1F-LOQ</ht:news_item_picture>
+				<ht:news_item_source>ABC10</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Report: Jeremy Pruitt could be next LSU defensive coordinator six years after Tennessee football firing</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.on3.com/teams/tennessee-volunteers/news/jeremy-pruitt-lsu-lane-kiffin-tennessee-football-firing-show-cause/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlk0bmB36f0W-n-39RBUL6PvVPIu2CXJhJylZMVbKqwZWzMlEqO9_uy0plXA</ht:news_item_picture>
+				<ht:news_item_source>On3</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>weapons</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 22 Dec 2026 10:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6G5Ak-MIoDTkW_CHI2O_eCt4XUWhFjr4BSvm20jOdscKKX2pMH5D8ezWbsU</ht:picture>
+			<ht:picture_source>Axios</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Assassinated scientist led Iran&apos;s chemical weapons effort, sources say</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6G5Ak-MIoDTkW_CHI2O_eCt4XUWhFjr4BSvm20jOdscKKX2pMH5D8ezWbsU</ht:news_item_picture>
+				<ht:news_item_source>Axios</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmve6AByRrVm0LVaiqZ8BeYyocTHEiuacX37fFjf0c2u7f8Cidysa_zTe2mhQ</ht:news_item_picture>
+				<ht:news_item_source>Al Jazeera</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cnn.com/2026/12/20/middleeast/iran-car-bombing-assassination-intl</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs</ht:news_item_picture>
 				<ht:news_item_source>CNN</ht:news_item_source>
 			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOawg8J_crI59FZtetCMfH1wQ_wqDf7kJBwplAQc0_N-xWqDit51_Q3-ZsR0k</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Closing arguments begin Monday in trial that could get Buffalo supermarket shooter the death penalty</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.wusa9.com/article/news/nation-world/closing-arguments-begin-trial-buffalo-supermarket-shooter-payton-gendron/507-4411f09f-d57e-4dc1-8a00-1adcdb2e705b</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThM5nLHPgkaahp8jsWc-QT-0K4ZBQfbVk-y_wXHofEPAsQfaI87aXF6n1xcHA</ht:news_item_picture>
-				<ht:news_item_source>WUSA9</ht:news_item_source>
-			</ht:news_item>
 		</item>
 		<item>
-			<title>post office closed federal holidays</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>sacred heart basketball</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYdkAFbpqjlDEv6rOmbtnkrQDLK8lXqm1nleI04-D6wFhPgZvR71BNFGMpBdY</ht:picture>
-			<ht:picture_source>AL.com</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 10:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQldK3CL7dWXdGAqdTnH6Fac9Zw21z9nCKDYkNfhyt7Cdebtv1g01iZoUZve4w</ht:picture>
+			<ht:picture_source>UKAthletics</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Plan ahead: All US Post Offices closing for multiple days in coming weeks</ht:news_item_title>
+				<ht:news_item_title>Big Blue Preview: Kentucky vs. Sacred Heart</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.al.com/news/2026/12/plan-ahead-all-us-post-offices-closing-for-multiple-days-in-coming-weeks.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYdkAFbpqjlDEv6rOmbtnkrQDLK8lXqm1nleI04-D6wFhPgZvR71BNFGMpBdY</ht:news_item_picture>
-				<ht:news_item_source>AL.com</ht:news_item_source>
+				<ht:news_item_url>https://ukathletics.com/news/2026/12/21/big-blue-preview-kentucky-vs-sacred-heart/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQldK3CL7dWXdGAqdTnH6Fac9Zw21z9nCKDYkNfhyt7Cdebtv1g01iZoUZve4w</ht:news_item_picture>
+				<ht:news_item_source>UKAthletics</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Post office hours, deadlines and delivery dates as Christmas nears in NC</ht:news_item_title>
+				<ht:news_item_title>Kentucky vs. Sacred Heart game discussion and pregame reading</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsobserver.com/news/local/article318628664.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lQi7zfdWyCc1QcLuYutz2qVCRfbJmXg_ayrcz-WE0TggeHvJVkb-3NO7bAE</ht:news_item_picture>
-				<ht:news_item_source>Raleigh News &amp; Observer</ht:news_item_source>
+				<ht:news_item_url>https://www.aseaofblue.com/kentucky-wildcats-discussion/192267/uk-basketball-vs-sacred-heart-game-chat-pregame-reading</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpiERb4C1qDbpA22s89qhg25UGujJVPkUjIhp4SftiBmXgDfPexfMHkOdgGuM</ht:news_item_picture>
+				<ht:news_item_source>A Sea Of Blue</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nevada post offices to close early on Christmas Eve, New Year’s Eve</ht:news_item_title>
+				<ht:news_item_title>Kentucky vs. Sacred Heart prediction, odds, time: 2026 college basketball picks for Dec. 22 by proven model</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/news/us/articles/nevada-post-offices-close-early-171530994.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8h56P5-4Z_lN-0s2LnfTbYVWtM_VdPmWNLPYDB4hMYMZGDXIvyZ1f4DqnXCQ</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>kanye west</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR75fAnQErCo5HwnFu5O5ccSuOKAM883kSwBGFp8VPyccyJ7eZ44Mu_q40r_oU</ht:picture>
-			<ht:picture_source>TMZ</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Kanye West &amp; Bianca Censori: Inside Lavish Vow Renewal Ceremony</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR75fAnQErCo5HwnFu5O5ccSuOKAM883kSwBGFp8VPyccyJ7eZ44Mu_q40r_oU</ht:news_item_picture>
-				<ht:news_item_source>TMZ</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Kanye West and Bianca Censori renew vows at extravagant LA ceremony</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/articles/kanye-west-bianca-censori-renew-152801216.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShdj1LIZ6s2-9IrCV21j9T2jamNPZfOZAS1_4GAqb96EP5xvhqsM2Bv90mdF4</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Kanye West and Bianca Censori erect giant dome at $35M Beverly Hills mansion ahead of rumored vow renewal</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://pagesix.com/2026/12/14/celebrity-news/kanye-west-bianca-censori-erect-giant-dome-at-35m-beverly-hills-mansion-before-rumored-vow-renewal/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTctiMlKpUW0HOm7zwSZ6JgiSGhJMvOReWfgScWEn-Oz0jpFNsWw_3u5QAUi_I</ht:news_item_picture>
-				<ht:news_item_source>Page Six</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>will howard steelers</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPaDxJNOq49VDPtOqE3oJIg7Uh_CMQueKYdtVxKClP4oUlE2giaWOuxaMeV0</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPaDxJNOq49VDPtOqE3oJIg7Uh_CMQueKYdtVxKClP4oUlE2giaWOuxaMeV0</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Pelissero: Steelers to start Howard vs. Panthers</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/pelissero-steelers-to-start-howard-vs-panthers</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmwdPLd1lKovylZDwfaU0h0R8Ynq856wJsKenO8l1MkkitxEb_oJJ1KxUylN0</ht:news_item_picture>
-				<ht:news_item_source>NBC Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>James Harrison rips Steelers for not playing young QBs following disastrous ending vs. Ravens</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbssports.com/nfl/news/james-harrison-rips-steelers-not-playing-young-qbs-disastrous-ending-ravens/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRU-700DK0-BIxfPHX3XMHJUJrcMkPnBSD_ikh8W1eXvrB2GIQhpN4KIVEf7Jk</ht:news_item_picture>
+				<ht:news_item_url>https://www.cbssports.com/betting/news/kentucky-sacred-heart-prediction-odds-time-2026-college-basketball-picks-december-22/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBgSB3NxV_RJYUX7UHKGkaAus7_aWT7P6fhZPgZdPtUcd85dFUlPe4tsL3hq0</ht:news_item_picture>
 				<ht:news_item_source>CBS Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>49ers chiefs week 16 preview</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>shannon brown</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk</ht:picture>
-			<ht:picture_source>Niners Nation</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 10:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoeThlywCop3DKBTTpZyUGEXiN44irmE92mE7nyMnyvT6-9slTyM_oUOnIJZg</ht:picture>
+			<ht:picture_source>Instagram</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners</ht:news_item_title>
+				<ht:news_item_title>#Monica asked her followers to pray for her ex-husband #ShannonBrown after he shared posts about her and his brother Sterling.🙏🏾 📸:@gettyimages (SWIPE) ✍🏾:#TSRStaffJR</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk</ht:news_item_picture>
-				<ht:news_item_source>Niners Nation</ht:news_item_source>
+				<ht:news_item_url>https://www.instagram.com/p/DhQpdKkgTjt/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoeThlywCop3DKBTTpZyUGEXiN44irmE92mE7nyMnyvT6-9slTyM_oUOnIJZg</ht:news_item_picture>
+				<ht:news_item_source>Instagram</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>49ers’ Betting Odds for Massive Week 16 Matchup Against Chiefs Revealed</ht:news_item_title>
+				<ht:news_item_title>Shannon Brown Calls Out Monica in Heated Instagram Rant</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/betting/articles/49ers-betting-odds-massive-week-164454823.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTadVWu-WXQS2dZnQe67JfzjNdaf7vgrv0P_SstQK7ounjWqKWuD_ijVB9T-ro</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.limapagi.id/en/shannon-brown-monica-instagram-rant</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8aNOT6EL_FbQr0SDuo9k9d4Cbjaj_ZloBdtPgEOx7I4AdAKK3QuN_FJL1N5U</ht:news_item_picture>
+				<ht:news_item_source>Limapagi</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>49ers vs. Chiefs betting line is shocking given recent history</ht:news_item_title>
+				<ht:news_item_title>Monica Says Shannon Brown Has Schizophrenia, Asks for Prayers</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/21/nfl-betting-lines-49ers-chiefs-opening-point-spread/93328925007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ99fg8MotjOPonfvIa_4-2v51fHJ-ZmSKQcNaVnktz40W3nvsYO561Px-YKsY</ht:news_item_picture>
-				<ht:news_item_source>Niners Wire</ht:news_item_source>
+				<ht:news_item_url>https://balleralert.com/monica-responds-shannon-brown-schizophrenia-prayers/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzsmc7nXLUgM1NvlgPGu8xSYxJtMmV7bc7xHPBp5ObjjZQ3F7tH-Yn2G9-g-Y</ht:news_item_picture>
+				<ht:news_item_source>Baller Alert</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>mls draft</title>
+			<title>alabama a&amp;m vs nc state</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDXBCjiOCt-XgO_UyJ__GercYTKaQwQYWGFkvIPAbEA0a5cYzO8Q4IvMo6Efo</ht:picture>
-			<ht:picture_source>MLSsoccer.com</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 10:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk</ht:picture>
+			<ht:picture_source>Sportsgambler</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>2027 MLS SuperDraft eligible players</ht:news_item_title>
+				<ht:news_item_title>Alabama A&amp;M vs NC State Prediction, Picks &amp; Odds | 22 Dec 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.mlssoccer.com/news/2027-mls-superdraft-eligible-players</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDXBCjiOCt-XgO_UyJ__GercYTKaQwQYWGFkvIPAbEA0a5cYzO8Q4IvMo6Efo</ht:news_item_picture>
-				<ht:news_item_source>MLSsoccer.com</ht:news_item_source>
+				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/alabama-a-m-bulldogs-vs-nc-state-wolfpack-prediction-odds-2026-12-22/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk</ht:news_item_picture>
+				<ht:news_item_source>Sportsgambler</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Why the MLS SuperDraft still matters in a changing American soccer landscape</ht:news_item_title>
+				<ht:news_item_title>Pack Hosts Alabama A&amp;M to Close Non-Conference Portion of Schedule</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/athletic/7878565/2026/12/21/mls-superdraft-college-soccer-player-development/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRENSnwhp1ftdRY7_97w67Z_43BMY6nmdLqmXxT6W5R2dNemmxBvHucH91GTaw</ht:news_item_picture>
+				<ht:news_item_url>https://gopack.com/news/2026/12/21/mens-basketball-pack-closes-alabama-am-to-close-non-conference-portion-of-schedule</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDxxGAAnZpr6zVMiEGsgq_Wbi5zj1zCwvvk0ZqooSD2OClH5P9FkikTjSGQ2I</ht:news_item_picture>
+				<ht:news_item_source>NC State University Athletics</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ugly Christmas Sweater Game! NC State Welcomes Alabama A&amp;M</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.backingthepack.com/nc-state-basketball/43144/ugly-christmas-sweater-game-nc-state-welcomes-alabama-am</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi0C-wbtnW7mB5kWiRm0xp5ndX0OTrqhfHJsCsqy6ZIWgTuhPdRDyt-pLlWDw</ht:news_item_picture>
+				<ht:news_item_source>Backing The Pack</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>what did taylor swift&apos;s choreographer say about the pregnancy rumors</title>
+			<ht:approx_traffic>10000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 22 Dec 2026 10:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_pZcthoetVuFYOGNaD2c-47Uw6TLrNsjzO9yDn784OP_XtB59ETsW6WnZ05Y</ht:picture>
+			<ht:picture_source>Yahoo</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Taylor Swift &amp; Travis Kelce Baby Announcement Odds Revealed After Insider Claims She’s ‘Absolutely Pregnant’</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-travis-kelce-baby-032915682.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_pZcthoetVuFYOGNaD2c-47Uw6TLrNsjzO9yDn784OP_XtB59ETsW6WnZ05Y</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Taylor Swift&apos;s Choreographer Breaks Silence on Pregnancy Rumors</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.tmz.com/2026/12/22/taylor-swift-choreographer-addresses-pregnancy-rumors/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRvvRMSGFUD-v0fPprdjYePDpiKSYzex5JdlGv-Qzoei3rfZZZJ6G9zna_rss</ht:news_item_picture>
+				<ht:news_item_source>TMZ</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Travis Kelce Talks About Parenting as He Watches Brother Jason Handle an Issue with Daughter Wyatt, 7</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://people.com/travis-kelce-talks-about-parenting-watches-jason-kelce-handle-issue-with-daughter-wyatt-12385278</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoKoV0Mfe8pBXSGAPEMLy99ihTwq1rzqa1E-udH3VTz_iKBBP3Hsp-thAGgtI</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>kelvin sheppard</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 22 Dec 2026 09:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhJC-sFJWggymd58r-cUEAzeQDDU-N_V0vvUFSCFkamO7OyrnIziaWYY0yRG4</ht:picture>
+			<ht:picture_source>Detroit Lions</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>KEY QUESTIONS: What did Campbell like most about Sunday&apos;s performance after watching the tape?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.detroitlions.com/news/key-questions-what-did-campbell-like-the-most-about-sundays-performance-after-watching-the-tape-goff-hubbard-stbrown</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhJC-sFJWggymd58r-cUEAzeQDDU-N_V0vvUFSCFkamO7OyrnIziaWYY0yRG4</ht:news_item_picture>
+				<ht:news_item_source>Detroit Lions</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>How the Detroit Lions defense has found its mojo: Week 15 NFL film review</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7882383/2026/12/22/nfl-week-15-film-review-lions-defense/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLNtHLJ2sKGZv1orIfzQwMEXVHxD4HUvrHXsabsx82Ckh7yQ_NX_S1zfOV39Y</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>2027 Major League Soccer Mock Draft</ht:news_item_title>
+				<ht:news_item_title>Lions 27-24 Vikings (Dec 20, 2026) Game Recap</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.topdrawersoccer.com/college-soccer-articles/2027-major-league-soccer-mock-draft_aid56791</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ993HUau8PDES1I2QqhUvkSpzfHYyyfCwfODnUCXJxIKO2xLYgE5LM5-Bpa2E</ht:news_item_picture>
-				<ht:news_item_source>Top Drawer Soccer</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/nfl/recap/_/gameId/401873138</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE8gK_jO1y6qufxf3ZrWMuIx5fNilSqOXKvvkQN1T0E3oUQbsI0BOCUeV0Wtc</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>country music</title>
+			<title>irs immigrant tax credit limits</title>
 			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4</ht:picture>
-			<ht:picture_source>Fox News</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 09:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4g54D0HbH4wZg91M0Xx97WGiNC_lGWEY9YfaQ36Tji_Wi9qCtuSIdJwd8nk8</ht:picture>
+			<ht:picture_source>CNBC</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Country music and deer hunting collide as singer HARDY lands a monster buck this season</ht:news_item_title>
+				<ht:news_item_title>IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4</ht:news_item_picture>
-				<ht:news_item_source>Fox News</ht:news_item_source>
+				<ht:news_item_url>https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4g54D0HbH4wZg91M0Xx97WGiNC_lGWEY9YfaQ36Tji_Wi9qCtuSIdJwd8nk8</ht:news_item_picture>
+				<ht:news_item_source>CNBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>HARDY Harvests 180-Inch Buck During Texas Hunting Trip</ht:news_item_title>
+				<ht:news_item_title>IRS Finalizes Rule Restricting Refundable Tax Credits for Certain Foreign Nationals</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://peradaban.id/en/hardy-180-inch-texas-buck</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS7IAPT7dwVcc8WJHIpf_kphIpammZbly0h5KuUtim4WXp0b1lpbq7N1Ejpfs</ht:news_item_picture>
-				<ht:news_item_source>Peradaban.id</ht:news_item_source>
+				<ht:news_item_url>https://eiglaw.com/irs-finalizes-rule-restricting-refundable-tax-credits-for-certain-foreign-nationals/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaA3T5MV7cWGwP3IBfrOLWK_0l_VIeBsgl8lbkJA6UF_fIAazkZdgWa9_vwTM</ht:news_item_picture>
+				<ht:news_item_source>Erickson Immigration Group</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>HARDY Bags 180-Inch Monster Buck During South Texas Hunt</ht:news_item_title>
+				<ht:news_item_title>IRS finalizes rules denying refundable tax credits to undocumented immigrants</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStXw8clnsbWbDcR2WroszCjysrirWK_2aQ_rn5kjD44Z5bGPw3hYoHvVm0oQc</ht:news_item_picture>
-				<ht:news_item_source>Whiskey Riff</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>drew allar</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLviuJEmj5B5eDeFeyK1Klry7JLC6Zn-Ign81rqDznwGBZDWVPo9Xb_NQMWkk</ht:picture>
-			<ht:picture_source>Behind the Steel Curtain</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Steelers WR sees bright future for Drew Allar</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179770/steelers-wr-sees-bright-future-for-drew-allar</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLviuJEmj5B5eDeFeyK1Klry7JLC6Zn-Ign81rqDznwGBZDWVPo9Xb_NQMWkk</ht:news_item_picture>
-				<ht:news_item_source>Behind the Steel Curtain</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘He Can Sling That Thing’: Steelers Players Like Drew Allar ‘A Lot’, James Harrison Says</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://steelersdepot.com/2026/12/he-can-sling-that-thing-steelers-players-like-drew-allar-a-lot-james-harrison-says/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnIjY6b3SGSURkTXoNfNFF-8ljTIX2UAd_V8rbX2d3yBKV7PMjY55Tw8fy3Oo</ht:news_item_picture>
-				<ht:news_item_source>Steelers Depot</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Steelers QB Drew Allar Has Come a Long Way, And Everyone Sees It</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-drew-allar-come-long-way-everyone-sees</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe_itUdINDwVDQlJAl1ufIhH-fU19Ccxg6ncqKRAXsnrW8LnFvgUxWqPc6IHw</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
+				<ht:news_item_url>https://www.accountingtoday.com/news/irs-finalizes-rules-denying-refundable-tax-credits-to-undocumented</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3fv3rcjCWBGIGPbVZMrrtHSN4o9nwNr0msZRgrjwyPYw8w_03ZGgjwnTsRW0</ht:news_item_picture>
+				<ht:news_item_source>Accounting Today</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>mls superdraft</title>
+			<title>lucy guo</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2TSxF-xGdU3exGsoyPpQnzyZxVlSJy-aNQ4PbJLojF33YjuErEfCGcGCh1fQ</ht:picture>
-			<ht:picture_source>Toronto Star</ht:picture_source>
+			<pubDate>Tue, 22 Dec 2026 09:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g</ht:picture>
+			<ht:picture_source>Fortune</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>CF Montréal selects midfielder Osato Enabulele first overall in MLS SuperDraft</ht:news_item_title>
+				<ht:news_item_title>Billionaire Lucy Guo is paying for strangers&apos; Christmas wishes, from rent money to Botox</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thestar.com/sports/soccer/cf-montr-al-selects-midfielder-osato-enabulele-first-overall-in-mls-superdraft/article_38ea6037-2713-5b68-9e6c-63daaefa9003.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2TSxF-xGdU3exGsoyPpQnzyZxVlSJy-aNQ4PbJLojF33YjuErEfCGcGCh1fQ</ht:news_item_picture>
-				<ht:news_item_source>Toronto Star</ht:news_item_source>
+				<ht:news_item_url>https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g</ht:news_item_picture>
+				<ht:news_item_source>Fortune</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>CF Montreal selects Osato Enabulele first overall in MLS SuperDraft</ht:news_item_title>
+				<ht:news_item_title>Scale AI co-founder Lucy Guo grants strangers&apos; Christmas wishes of up to US$10,000</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sportsnet.ca/mls/article/cf-montreal-selects-osato-enabulele-first-overall-in-mls-superdraft/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQdHvq2JXU1805i_4N8c77FzngWRYLOowfJnESrsWpMOVv4T2Hi5jrYrVdRMA</ht:news_item_picture>
-				<ht:news_item_source>Sportsnet.ca</ht:news_item_source>
+				<ht:news_item_url>https://www.thestandard.com.hk/world/article/352015/Scale-AI-co-founder-Lucy-Guo-grants-strangers-Christmas-wishes-of-up-to-US10000</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAdEfWjwvV0B7IkTlgM3iqJjUkfd-kckRtfuf5RJleFboUjy_pXJyw4fysvbA</ht:news_item_picture>
+				<ht:news_item_source>The Standard (HK)</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>CF Montréal select Osato Enabulele No. 1 overall in 2027 MLS SuperDraft</ht:news_item_title>
+				<ht:news_item_title>Lucy Guo Teams Up With Fellow Billionaires to Make Christmas Wishes Come True</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.mlssoccer.com/news/cf-montreal-select-osato-enabulele-no-1-overall-in-2027-mls-superdraft</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShJJ5AEc8kFoKHBNNZOyjPL2K-nYegqHBqZMTEAzHig3gMvMd4P-09Fj8V8fE</ht:news_item_picture>
-				<ht:news_item_source>MLSsoccer.com</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>bryce underwood</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8z_pUiXyr-XPsTXARJxyo34aEmYKIcWI56d2EITN3BhjsGtqJDrYE_KHXwKY</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Michigan QB Bryce Underwood entering transfer portal</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8z_pUiXyr-XPsTXARJxyo34aEmYKIcWI56d2EITN3BhjsGtqJDrYE_KHXwKY</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Michigan QB Bryce Underwood plans to enter NCAA transfer portal</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-football-qb-bryce-underwood-plans-to-enter-ncaa-transfer-portal/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKaQ2vYdton_tFT8E9mlEQd2ct4K3ch9J5kKZehXrCAKpa11RELUtLFbuj6Rc</ht:news_item_picture>
-				<ht:news_item_source>On3</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Michigan Football QB Bryce Underwood to enter the transfer portal</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.maizenbrew.com/football/130071/michigan-football-transfer-portal-bryce-underwood-quarterback-2026-season</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeuN9j7ZTNgF2U0u67RORjO1YocETwsZyZOcBCC4nEMgixy8DpYpf1y6CLm1w</ht:news_item_picture>
-				<ht:news_item_source>Maize n Brew</ht:news_item_source>
+				<ht:news_item_url>https://www.tmz.com/watch/billionaire-shares-how-she-s-giving-back-for-holidays-12-11-2026/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3daWDfE5dlyhmXnHovuNeRd8i-1r30wuVZH34bKvgNUUcef--33V-IKVW2A4</ht:news_item_picture>
+				<ht:news_item_source>TMZ</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
