@@ -1,9 +1,25 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-21 21:45 UTC (9:30 AM AST)
+Actualizado: 2026-12-22 19:58 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
+  - Publicado: Tue, 22 Dec 2026 17:21:13 +0000
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+  - Publicado: Tue, 22 Dec 2026 16:41:50 +0000
+- [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
+  - Publicado: Tue, 22 Dec 2026 16:36:21 +0000
+- [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
+  - Publicado: Tue, 22 Dec 2026 15:45:15 +0000
+- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
+  - Publicado: Tue, 22 Dec 2026 15:00:00 +0000
+- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
+  - Publicado: Tue, 22 Dec 2026 13:33:18 +0000
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+  - Publicado: Mon, 21 Dec 2026 21:55:48 +0000
+- [This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)
+  - Publicado: Mon, 21 Dec 2026 21:46:02 +0000
 - [Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)
   - Publicado: Mon, 21 Dec 2026 21:41:00 +0000
 - [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
@@ -18,19 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Mon, 21 Dec 2026 18:13:37 +0000
 - [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
   - Publicado: Mon, 21 Dec 2026 18:05:35 +0000
-- [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
-  - Publicado: Mon, 21 Dec 2026 17:42:29 +0000
-- [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
-  - Publicado: Mon, 21 Dec 2026 17:00:00 +0000
-- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
-  - Publicado: Mon, 21 Dec 2026 16:42:11 +0000
-- [US states secure $59M from AT&T after dual breaches exposed millions of customers’ data](https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/)
-  - Publicado: Mon, 21 Dec 2026 14:56:40 +0000
-- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
-  - Publicado: Mon, 21 Dec 2026 14:52:36 +0000
-- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-  - Publicado: Mon, 21 Dec 2026 14:34:10 +0000
-- [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
-  - Publicado: Mon, 21 Dec 2026 01:00:00 +0000
-- [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
-  - Publicado: Sun, 20 Dec 2026 21:48:42 +0000
