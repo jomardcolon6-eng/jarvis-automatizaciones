@@ -1,6 +1,6 @@
 # Recetas saludables diario
 
-Actualizado: 2026-12-22 17:57 UTC (7:15 AM AST)
+Actualizado: 2026-12-23 17:53 UTC (7:15 AM AST)
 
 Fuente: Minimalist Baker — https://minimalistbaker.com/feed/
 
