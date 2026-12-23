@@ -1,7 +1,20 @@
-# Aprender cine - 2026-12-22 16:15 AST
+# Aprender cine - 2026-12-23 15:48 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Kofi Yeboah on Shooting Vertiscope, the Lumix SHX1, and Making Your Own Opportunities](https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities)
+- [How Editor Julia Grove, ACE, Turned 'Paradise' Into a Tighter 60-Minute "Graceland" Premiere](https://nofilmschool.com/jullia-grove-paradise-editor)
+- [Atomos Drops a Pretty Major Firmware Update That Boosts a Range of Its Top Monitor-Recorders](https://nofilmschool.com/atomos-firmware-update-12-9-0)
+- [RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO](https://nofilmschool.com/rodecaster-video-firmware-update)
+- [3 Ways to Shoot a One-Person Movie Alone in Your House](https://nofilmschool.com/film-yourself-at-home-cinematic)
+- [Blackmagic Design Introduces a New ATEM Macro Editor to Build Macros Easily](https://nofilmschool.com/blackmagic-atem-macro-editor)
+- [The One Clint Eastwood Quote That Made Him a Great Artist](https://nofilmschool.com/clint-eastwood-filmmaking-quote)
+- [How 'The Bear' Cinematographer Andrew Wehde Reinvented the Show’s Look for Season 5](https://nofilmschool.com/andrew-wehde-the-bear-cinematography)
+- [Clint Eastwood Movie Lines That Became Part of Everyday Language](https://nofilmschool.com/clint-eastwood-everyday-lines)
+- [The Best Movies Clint Eastwood Directed](https://nofilmschool.com/best-movies-clint-eastwood-directed)
+- [15 Best Movies Starring Clint Eastwood, Ranked](https://nofilmschool.com/best-clint-eastwood-movies)
+- [After Effects Has an Assistant, and It Likes Cleaning Up After Other People](https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people)
+- [All the James Bond Theme Songs Ranked](https://nofilmschool.com/james-bond-theme-songs-ranked)
 - [Why Robert Zemeckis Never Revealed What Was Inside the Package in Cast Away](https://nofilmschool.com/what-was-in-the-package-on-cast-away)
 - [This Oscar-Winner Is Scared of the First Screenplay Line, Too](https://nofilmschool.com/alfonso-cuaron-screenwriting-tips)
 - [Panasonic Updates Its LUMIX Flow and LUMIX Lab Apps to Add Support for the LUMIX SH1X](https://nofilmschool.com/lumix-flow-and-lumix-lab-updates)
@@ -9,16 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [A New Blackmagic Camera Update Improves SMPTE-2110 Support With All Studio Camera Pro Models](https://nofilmschool.com/blackmagic-camera-update-10-4)
 - [Inside the Invisible Art of Documentary Music Editing on Capturing Bigfoot](https://nofilmschool.com/jesse-pynigar-capturing-bigfoot)
 - [James Bond Actors Ranked by Their On-Screen Chemistry With Their Bond Girls](https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry)
-- [The 10 Best Hans Zimmer Scores That Changed Modern Cinema](https://nofilmschool.com/best-hans-zimmer-scores)
-- [4 Ways Freelance Producers Land Work](https://nofilmschool.com/how-producers-find-work)
-- [When a Scene Works, Recut It: Editing Lessons from 'La Bola Negra'](https://nofilmschool.com/when-a-scene-works-recut-it-editing-lessons-from-la-bola-negra)
-- [Lance Henriksen Movies to Watch Beyond 'Aliens'](https://nofilmschool.com/lance-henriksen-movies-beyond-aliens)
-- [How to Get a Real 35mm Finish Without Shooting Film](https://nofilmschool.com/unbearable-christmas-film-out)
-- ['It's a Wonderful Life' Became a Christmas Classic After Its Copyright Lapsed](https://nofilmschool.com/its-a-wonderful-life-copyright)
-- ["Dunesday" Just Broke Every Box Office Record—Here’s What the Numbers Actually Mean for Hollywood](https://nofilmschool.com/dunesday-opening-weekend)
-- [The Original 6 Avengers: Where Their Stories Ended, and Where the MCU Goes Next](https://nofilmschool.com/where-the-mcu-is-headed)
-- [NANLITE’s Got a New Rear-Camera Selfie Light for Your Smartphone Content](https://nofilmschool.com/nanlite-mr-1)
-- [This Sleek and Fast Voigtländer SEPTON 40mm F2 is Now Here for Leica M Shooters](https://nofilmschool.com/voigtlander-septon-40mm-f2-for-leica-m)
-- [Act Fast! The Canon R5 C is Currently On Sale for $1,999, Which is Nearly Half Off](https://nofilmschool.com/canon-eos-r5-c-holiday-savings-deal)
-- [The Art of the Poster: How an Indie Illustrator Turns Films Like ‘Licorice Pizza’ Into Key Art](https://nofilmschool.com/how-an-indie-illustrator-turns-films-like-licorice-pizza-into-key-art)
-- [What Lifetime's Holiday Thrillers Can Teach You About Writing](https://nofilmschool.com/lifetime-christmas-thriller-screenwriting-lessons)
