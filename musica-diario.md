@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-22
+# Música diaria - 2026-12-23
 
 Fuente: https://www.billboard.com/feed/
 
-- [Natanael Cano Says Sobriety Has Helped Him Feel ‘More at Ease, Happier, More Self-Aware’](https://www.billboard.com/music/latin/natanael-cano-sobriety-feeling-happier-more-self-aware-video-1236412062/) - Tue, 22 Dec 2026 20:14:17 +0000
-- [Independence Bowl 2026: How to Watch Arizona State vs. Washington Online for Free](https://www.billboard.com/culture/product-recommendations/watch-independence-bowl-washington-arizona-state-livestream-free-1236411982/) - Tue, 22 Dec 2026 19:32:05 +0000
-- [Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance](https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-vow-renewal-ceremony-star-studded-1236411949/) - Tue, 22 Dec 2026 19:26:14 +0000
-- [50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’](https://www.billboard.com/music/rb-hip-hop/50-cent-pardoned-new-york-governor-hochul-pardon-reaction-1236412054/) - Tue, 22 Dec 2026 19:22:47 +0000
-- [The 10 Best Rap Songs of 2026: Staff Picks](https://www.billboard.com/lists/best-rap-songs-2026/) - Tue, 22 Dec 2026 19:09:38 +0000
-- [Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’](https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992/) - Tue, 22 Dec 2026 19:08:20 +0000
-- [How Brooklyn Venue Baby’s All Right Became a Cultural Institution: ‘It’s Magic, Frankly’](https://www.billboard.com/pro/indie-venue-of-the-month-babys-all-right-brooklyn/) - Tue, 22 Dec 2026 18:44:37 +0000
-- [The 5 Mexican Artists Atop the Year-End Top New Latin Artists Chart on What Launched Their Rises: ‘I Always Thought That If They Could Do It, I Could Too’](https://www.billboard.com/music/latin/mexican-top-5-top-new-latin-artists-year-end-chart-interview-1236411978/) - Tue, 22 Dec 2026 18:05:04 +0000
-- [Justin Bieber, Drake, Shania Twain & Every Canadian Artist to Land a Grammy Nod for Best New Artist](https://www.billboard.com/lists/canadian-artists-grammy-nods-best-new-artist-full-list/) - Tue, 22 Dec 2026 17:58:21 +0000
-- [Bernie Taupin Tells Anderson Cooper That ‘AI Has No Heart’ and That’s Why It Will Never Replace Humans: ‘Doesn’t Work in Bernie World’](https://www.billboard.com/music/music-news/bernie-taupin-anderson-cooper-ai-has-no-heart-songwriting-1236411970/) - Tue, 22 Dec 2026 17:53:56 +0000
+- [Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad](https://www.billboard.com/music/latin/rosalia-holiday-video-reaction-rauw-alejandro-fans-think-1236412888/) - Wed, 23 Dec 2026 20:20:22 +0000
+- [God’s Plan: A Timeline of Drake’s Generosity](https://www.billboard.com/lists/drake-generosity-timeline-charity-gifts/) - Wed, 23 Dec 2026 20:20:18 +0000
+- [Alex Warren’s ‘Ordinary’ Is Gabb Music’s Most Played Song for Second Year in a Row](https://www.billboard.com/music/chart-beat/alex-warren-ordinary-gabb-music-most-played-song-2026-1236412883/) - Wed, 23 Dec 2026 20:04:14 +0000
+- [Bullet Train’s ‘Etrance Fever’ Debuts at No. 1 on Japan Hot 100](https://www.billboard.com/music/chart-beat/bullet-train-etrance-fever-number-1-japan-hot-100-1236412892/) - Wed, 23 Dec 2026 19:59:40 +0000
+- [These Limited-Edition Madonna Candles From Boy Smells Are Selling Out: Here’s What’s Left](https://www.billboard.com/culture/product-recommendations/madonna-boy-smells-limited-edition-candles-2026-shop-online-1236412635/) - Wed, 23 Dec 2026 19:30:35 +0000
+- [Billboard Hot Latin Songs Top 10 Countdown for Dec. 26, 2026 | Billboard Latin](https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/) - Wed, 23 Dec 2026 19:15:43 +0000
+- [10 Best R&B Songs of 2026: Staff Picks](https://www.billboard.com/lists/best-rb-songs-2026/) - Wed, 23 Dec 2026 19:13:11 +0000
+- [7 Latin Artists Who Made their Billboard Hot 100 Debut in 2026](https://www.billboard.com/lists/latin-artists-hot-100-debut-2026/) - Wed, 23 Dec 2026 18:50:56 +0000
+- [Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More](https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/) - Wed, 23 Dec 2026 18:47:09 +0000
+- [Cloudy With a Chance of Finneas As Singer Drops in On Weather Adam to Help With Forecast: ‘My Moon, My Man, My Meteorologist’](https://www.billboard.com/music/pop/finneas-weather-adam-forecast-my-moon-my-man-watch-1236412528/) - Wed, 23 Dec 2026 18:14:23 +0000
