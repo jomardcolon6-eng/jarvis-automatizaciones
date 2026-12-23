@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-22 19:55 UTC (9:15 AM AST)
+Actualizado: 2026-12-23 19:36 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [MF DOOM's Widow Reacts To Marvel's Avengers: Doomsday Tribute](https://www.slashfilm.com/2354502/mf-doom-widow-marvel-avengers-doomsday-tribute-reaction/)
-  - Publicado: Tue, 22 Dec 2026 19:36:14 +0000
-- [Robert Pattinson's James Bond Casting Explained By Director Denis Villeneuve](https://www.slashfilm.com/2353569/robert-pattinson-james-bond-casting-explained-director-denis-villeneuve/)
-  - Publicado: Tue, 22 Dec 2026 18:00:00 +0000
-- [A Beloved Canceled Marvel Cartoon Delivers On The Avengers Movie We Never Go To See](https://www.slashfilm.com/2352581/avengers-earths-mightiest-heroes-canceled-marvel-cartoon-the-kang-dynasty/)
-  - Publicado: Tue, 22 Dec 2026 17:00:00 +0000
-- [Marvel Officially Reverses Controversial Avengers: Doomsday Post-Credits Scene Decision](https://www.slashfilm.com/2354187/marvel-avengers-doomsday-post-credits-scene-regular-screenings/)
-  - Publicado: Tue, 22 Dec 2026 16:53:45 +0000
-- [Elizabeth Olsen's 20-Episode Drama Series Is One Of Netflix's Biggest Streaming Hits](https://www.slashfilm.com/2354164/elizabeth-olsen-drama-tv-series-sorry-for-your-loss-streaming-netflix/)
-  - Publicado: Tue, 22 Dec 2026 16:42:00 +0000
-- [Noah Jupe's Avengers: Secret Wars Role Possibly Leaked, With Major Implications For The MCU](https://www.slashfilm.com/2353548/noah-jupe-avengers-secret-wars-role-franklin-richards/)
-  - Publicado: Tue, 22 Dec 2026 16:30:00 +0000
-- [Who Plays Petunia Dursley In HBO's Harry Potter TV Series?](https://www.slashfilm.com/2353096/petunia-dursley-harry-potter-hbo-tv-series-actor-bel-powley/)
-  - Publicado: Tue, 22 Dec 2026 16:00:00 +0000
-- [Ryan Gosling To Make His MCU Debut As Ghost Rider In 2027 (Report)](https://www.slashfilm.com/2353969/ryan-gosling-ghost-rider-mcu-debut-avengers-secret-wars/)
-  - Publicado: Tue, 22 Dec 2026 15:03:39 +0000
-- [Marvel Officially Confirms 14-Year Plan For The MCU Beyond Avengers: Secret Wars](https://www.slashfilm.com/2353524/marvel-mcu-plans-beyond-avengers-secret-wars/)
-  - Publicado: Tue, 22 Dec 2026 15:00:00 +0000
-- [5 Biggest Plot Holes In Marvel's Avengers: Doomsday](https://www.slashfilm.com/2350602/avengers-doomsday-marvel-plot-holes/)
-  - Publicado: Tue, 22 Dec 2026 14:30:00 +0000
-- [How To Watch Focker In-Law At Home](https://www.slashfilm.com/2353886/how-watch-focker-in-law-home/)
-  - Publicado: Tue, 22 Dec 2026 14:17:58 +0000
-- [The Legend Of Zelda Trailer: The Iconic Video Game Franchise Is Now An Epic Movie](https://www.slashfilm.com/2353868/legend-of-zelda-movie-trailer/)
-  - Publicado: Tue, 22 Dec 2026 14:10:27 +0000
-- [Who Plays Vernon Dursley In HBO's Harry Potter TV Series?](https://www.slashfilm.com/2352818/vernon-dursley-harry-potter-hbo-tv-series-actor-daniel-rigby/)
-  - Publicado: Tue, 22 Dec 2026 14:00:00 +0000
-- [Artificial Review: Andrew Garfield Unleashes The AI-Pocalypse In Luca Guadagnino's Surprisingly Flat Tech-Bro Nightmare](https://www.slashfilm.com/2352780/artificial-review-andrew-garfield-luca-guadagnino-movie/)
-  - Publicado: Tue, 22 Dec 2026 13:00:00 +0000
-- [Avengers: Doomsday Co-Director Joe Russo Defends Marvel Movies After 'Bad' Martin Scorsese Joke](https://www.slashfilm.com/2352243/avengers-doomsday-co-director-joe-russo-defend-marvel-movies-martin-scorsese-joke/)
-  - Publicado: Tue, 22 Dec 2026 12:45:00 +0000
+- [Two Major Marvel Character Deaths In Avengers: Doomsday Explained By Directors](https://www.slashfilm.com/2355534/avengers-doomsday-ant-man-thor-deaths-explained-directors/)
+  - Publicado: Wed, 23 Dec 2026 17:41:43 +0000
+- [Avengers: Doomsday Director's Cut Addressed By The Russo Brothers Following Fan Backlash](https://www.slashfilm.com/2355442/avengers-doomsday-directors-cut-russo-brothers/)
+  - Publicado: Wed, 23 Dec 2026 16:48:23 +0000
+- [Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare](https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/)
+  - Publicado: Wed, 23 Dec 2026 15:00:00 +0000
+- [Avengers: Kang Dynasty Writer Reacts To Marvel's Canceled Plans With An Amusing Short Film](https://www.slashfilm.com/2355096/avengers-kang-dynasty-writer-reaction-marvel-canceled-plans-short-film/)
+  - Publicado: Wed, 23 Dec 2026 13:34:16 +0000
+- [Anything But Ghosts Trailer: Obsession Director Curry Barker Returns With A Ghost-Hunting Comedy](https://www.slashfilm.com/2355089/anything-but-ghosts-trailer-obsession-director-curry-barker-movie/)
+  - Publicado: Wed, 23 Dec 2026 13:28:49 +0000
+- [Marvel Officially Confirms The Fate Of The Multiverse And Variants In Avengers: Secret Wars](https://www.slashfilm.com/2355082/marvel-multiverse-variants-fate-avengers-secret-wars/)
+  - Publicado: Wed, 23 Dec 2026 13:13:42 +0000
+- [Who Plays Ollivander In HBO's Harry Potter TV Series?](https://www.slashfilm.com/2353568/ollivander-harry-potter-hbo-tv-series-actor-anton-lesser/)
+  - Publicado: Wed, 23 Dec 2026 13:00:00 +0000
+- [Jumanji: Open World's Rotten Tomatoes Score Marks A New Low For The Franchise](https://www.slashfilm.com/2355069/jumanji-open-world-rotten-tomatoes-score/)
+  - Publicado: Wed, 23 Dec 2026 12:33:59 +0000
+- [Clint Eastwood Directed His Final Movie At 93 Years Old — And It's One Of His Best](https://www.slashfilm.com/2355064/clint-eastwood-director-final-movie-juror-no-2/)
+  - Publicado: Wed, 23 Dec 2026 12:06:38 +0000
+- [34 Years Later, Batman Returns' Best Line Remains The Most Hauntingly Romantic Christmas Movie Quote](https://www.slashfilm.com/2343499/batman-returns-best-line-most-hauntingly-romantic-christmas-movie-quote/)
+  - Publicado: Wed, 23 Dec 2026 09:10:00 +0000
+- [Lance Henriksen Voiced One Of The Best Transformers Villains Ever In This Underrated Cartoon](https://www.slashfilm.com/2353800/lance-henriksen-transformers-villain-lockdown-voice-underrated-cartoon/)
+  - Publicado: Wed, 23 Dec 2026 01:45:00 +0000
+- [Clint Eastwood, Legendary Filmmaker And Movie Star, Has Died At 96](https://www.slashfilm.com/2354938/clint-eastwood-actor-director-dead-obituary/)
+  - Publicado: Wed, 23 Dec 2026 01:43:51 +0000
+- [One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars](https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/)
+  - Publicado: Tue, 22 Dec 2026 22:49:24 +0000
+- [Iron Man 4 Rumored To Be In The Works At Marvel With Robert Downey Jr.](https://www.slashfilm.com/2354841/robert-downey-jr-iron-man-4-marvel-rumors/)
+  - Publicado: Tue, 22 Dec 2026 22:31:35 +0000
+- [Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain](https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/)
+  - Publicado: Tue, 22 Dec 2026 22:00:00 +0000
