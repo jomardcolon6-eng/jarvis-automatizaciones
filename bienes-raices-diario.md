@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-22 20:53 UTC (11:15 AM AST)
+Actualizado: 2026-12-23 20:45 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [I Bought 6 Rentals, It Was “Enough,” So I Retired](https://www.biggerpockets.com/blog/real-estate-1373)
+  - Publicado: Wed, 23 Dec 2026 12:00:59 +0000
+- [How to Replace an Average Salary ($65,000) with Rentals](https://www.biggerpockets.com/blog/rookie-813)
+  - Publicado: Wed, 23 Dec 2026 12:00:38 +0000
 - [Were We Right in 2026? (+ Bold 2027 Predictions)](https://www.biggerpockets.com/blog/on-the-market-488)
   - Publicado: Tue, 22 Dec 2026 12:00:16 +0000
 - [What Is an Accredited Investor? Requirements and How to Become One](https://www.biggerpockets.com/blog/accredited-investor)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Wed, 16 Dec 2026 12:00:44 +0000
 - [6 Steps to Get Your First Rental Renovation Done and Ready for Tenants](https://www.biggerpockets.com/blog/rookie-810)
   - Publicado: Wed, 16 Dec 2026 12:00:11 +0000
-- [Redfin’s Optimistic 2027 Housing Market Prediction](https://www.biggerpockets.com/blog/on-the-market-486)
-  - Publicado: Tue, 15 Dec 2026 12:00:33 +0000
-- [He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)](https://www.biggerpockets.com/blog/rookie-809)
-  - Publicado: Mon, 14 Dec 2026 12:00:42 +0000
