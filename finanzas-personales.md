@@ -1,9 +1,13 @@
 # Finanzas personales
 
-Actualizado: 2026-12-22 18:11 UTC (7:30 AM AST)
+Actualizado: 2026-12-23 18:07 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners](https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored)
+  - Publicado: Wed, 23 Dec 2026 17:33:13 +0000
+- [Mortgage Rates Today, Wednesday, December 23: A Little Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026)
+  - Publicado: Wed, 23 Dec 2026 15:33:18 +0000
 - [Grandmacore for Your Money: 6 Old-School Habits That Still Work](https://www.nerdwallet.com/finance/news/grandmacore-for-your-money)
   - Publicado: Tue, 22 Dec 2026 15:24:11 +0000
 - [Mortgage Rates Today, Tuesday, December 22: Even Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-tuesday-december-22-2026)
@@ -20,7 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Thu, 17 Dec 2026 22:32:49 +0000
 - [Mortgage Rates Lower This Week As We Look Ahead to 2027](https://www.nerdwallet.com/mortgages/news/weekly-mortgage-rates-12-17-26)
   - Publicado: Thu, 17 Dec 2026 18:01:21 +0000
-- [What Restaurants Are Open on Christmas Day?](https://www.nerdwallet.com/finance/news/whats-open-on-christmas)
-  - Publicado: Thu, 17 Dec 2026 17:40:57 +0000
-- [Financial Aid for DACA and Undocumented Students: Options Beyond the FAFSA](https://www.nerdwallet.com/student-loans/learn/financial-aid-for-undocumented-students)
-  - Publicado: Thu, 17 Dec 2026 16:42:54 +0000
