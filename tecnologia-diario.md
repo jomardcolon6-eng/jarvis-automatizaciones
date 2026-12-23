@@ -1,9 +1,25 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-22 19:58 UTC (9:30 AM AST)
+Actualizado: 2026-12-23 19:39 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
+  - Publicado: Wed, 23 Dec 2026 19:27:01 +0000
+- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+  - Publicado: Wed, 23 Dec 2026 18:51:10 +0000
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+  - Publicado: Wed, 23 Dec 2026 18:12:10 +0000
+- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+  - Publicado: Wed, 23 Dec 2026 16:43:29 +0000
+- [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
+  - Publicado: Wed, 23 Dec 2026 14:24:32 +0000
+- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+  - Publicado: Tue, 22 Dec 2026 21:13:30 +0000
+- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+  - Publicado: Tue, 22 Dec 2026 20:43:51 +0000
+- [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
+  - Publicado: Tue, 22 Dec 2026 20:30:12 +0000
 - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
   - Publicado: Tue, 22 Dec 2026 17:21:13 +0000
 - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
@@ -18,19 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Tue, 22 Dec 2026 13:33:18 +0000
 - [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
   - Publicado: Mon, 21 Dec 2026 21:55:48 +0000
-- [This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)
-  - Publicado: Mon, 21 Dec 2026 21:46:02 +0000
-- [Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)
-  - Publicado: Mon, 21 Dec 2026 21:41:00 +0000
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
-  - Publicado: Mon, 21 Dec 2026 21:35:40 +0000
-- [Slate Auto starts production of its low-cost analog EV pickup truck](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/)
-  - Publicado: Mon, 21 Dec 2026 21:31:09 +0000
-- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
-  - Publicado: Mon, 21 Dec 2026 20:14:47 +0000
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
-  - Publicado: Mon, 21 Dec 2026 19:30:00 +0000
-- [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
-  - Publicado: Mon, 21 Dec 2026 18:13:37 +0000
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
-  - Publicado: Mon, 21 Dec 2026 18:05:35 +0000
