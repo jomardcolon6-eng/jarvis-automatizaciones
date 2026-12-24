@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-23 20:45 UTC (11:15 AM AST)
+Actualizado: 2026-12-24 20:41 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [The “Lost Decade” Has Already Begun](https://www.biggerpockets.com/blog/on-the-market-489)
+  - Publicado: Thu, 24 Dec 2026 12:00:33 +0000
 - [I Bought 6 Rentals, It Was “Enough,” So I Retired](https://www.biggerpockets.com/blog/real-estate-1373)
   - Publicado: Wed, 23 Dec 2026 12:00:59 +0000
 - [How to Replace an Average Salary ($65,000) with Rentals](https://www.biggerpockets.com/blog/rookie-813)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Wed, 16 Dec 2026 17:55:06 +0000
 - [Does a Duplex Beat a Single-Family Rental in 2027?](https://www.biggerpockets.com/blog/real-estate-1370)
   - Publicado: Wed, 16 Dec 2026 12:00:44 +0000
-- [6 Steps to Get Your First Rental Renovation Done and Ready for Tenants](https://www.biggerpockets.com/blog/rookie-810)
-  - Publicado: Wed, 16 Dec 2026 12:00:11 +0000
