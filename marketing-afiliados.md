@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-23 16:27 AST
+# Marketing y afiliados - 2026-12-24 16:28 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [How campaign management improves marketing ROI](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
+- [Streamline marketing operations workflows in HubSpot](https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows)
 - [AI agents for CRM: What they do and how to use them](https://blog.hubspot.com/marketing/ai-agents-for-crm)
 - [Content chunking explained: Writing for AI and search](https://blog.hubspot.com/marketing/chunking-in-ai)
 - [How to recover “not provided” keywords in Google Analytics](https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [SMS marketing software compared: 9 tools for 2027](https://blog.hubspot.com/marketing/sms-marketing-software)
 - [Grounding AI: What it is and why marketers should care](https://blog.hubspot.com/marketing/grounding-ai)
 - [How to create advanced marketing performance reports in HubSpot](https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance)
-- [How to measure ChatGPT ads before you scale budget](https://blog.hubspot.com/marketing/chatgpt-ads-measurement)
-- [What is query fan-out? A marketer's guide to how AI search picks sources](https://blog.hubspot.com/marketing/query-fan-out)
