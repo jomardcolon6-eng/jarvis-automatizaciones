@@ -1,9 +1,21 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-23 19:39 UTC (9:30 AM AST)
+Actualizado: 2026-12-24 19:36 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
+  - Publicado: Thu, 24 Dec 2026 16:38:02 +0000
+- [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
+  - Publicado: Thu, 24 Dec 2026 16:01:28 +0000
+- [Roblox to pay $75M to settle Texas child safety lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)
+  - Publicado: Thu, 24 Dec 2026 15:40:17 +0000
+- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+  - Publicado: Thu, 24 Dec 2026 15:00:00 +0000
+- [Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+  - Publicado: Thu, 24 Dec 2026 13:45:26 +0000
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+  - Publicado: Wed, 23 Dec 2026 22:19:38 +0000
 - [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
   - Publicado: Wed, 23 Dec 2026 19:27:01 +0000
 - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
@@ -22,15 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Tue, 22 Dec 2026 20:30:12 +0000
 - [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
   - Publicado: Tue, 22 Dec 2026 17:21:13 +0000
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-  - Publicado: Tue, 22 Dec 2026 16:41:50 +0000
-- [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)
-  - Publicado: Tue, 22 Dec 2026 16:36:21 +0000
-- [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
-  - Publicado: Tue, 22 Dec 2026 15:45:15 +0000
-- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
-  - Publicado: Tue, 22 Dec 2026 15:00:00 +0000
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-  - Publicado: Tue, 22 Dec 2026 13:33:18 +0000
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
-  - Publicado: Mon, 21 Dec 2026 21:55:48 +0000
