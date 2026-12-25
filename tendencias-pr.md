@@ -1,14 +1,14 @@
-# Tendencias en Puerto Rico - 2026-12-24 17:23 AST
+# Tendencias en Puerto Rico - 2026-12-25 17:25 AST
 
 Fuente: https://trends.google.com/trending/rss?geo=PR
 
-- [sorteo extraordinario de navidad](https://trends.google.com/trending/rss?geo=PR)
-- [peatón](https://trends.google.com/trending/rss?geo=PR)
-- [béisbol](https://trends.google.com/trending/rss?geo=PR)
-- [estado de emergencia](https://trends.google.com/trending/rss?geo=PR)
-- [consejo mundial de boxeo](https://trends.google.com/trending/rss?geo=PR)
-- [santa tracker](https://trends.google.com/trending/rss?geo=PR)
-- [internal revenue service](https://trends.google.com/trending/rss?geo=PR)
-- [alcalde de bayamón](https://trends.google.com/trending/rss?geo=PR)
-- [extradición](https://trends.google.com/trending/rss?geo=PR)
-- [deportación](https://trends.google.com/trending/rss?geo=PR)
+- [inundación](https://trends.google.com/trending/rss?geo=PR)
+- [monsanto](https://trends.google.com/trending/rss?geo=PR)
+- [fianza](https://trends.google.com/trending/rss?geo=PR)
+- [heat - celtics](https://trends.google.com/trending/rss?geo=PR)
+- [nfl](https://trends.google.com/trending/rss?geo=PR)
+- [clarence munyai](https://trends.google.com/trending/rss?geo=PR)
+- [nba](https://trends.google.com/trending/rss?geo=PR)
+- [nba hoy](https://trends.google.com/trending/rss?geo=PR)
+- [packers vs bears](https://trends.google.com/trending/rss?geo=PR)
+- [surf adaptado](https://trends.google.com/trending/rss?geo=PR)
