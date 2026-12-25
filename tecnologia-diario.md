@@ -1,9 +1,11 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-24 19:36 UTC (9:30 AM AST)
+Actualizado: 2026-12-25 19:23 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+  - Publicado: Thu, 24 Dec 2026 22:32:42 +0000
 - [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
   - Publicado: Thu, 24 Dec 2026 16:38:02 +0000
 - [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
@@ -12,7 +14,7 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Thu, 24 Dec 2026 15:40:17 +0000
 - [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
   - Publicado: Thu, 24 Dec 2026 15:00:00 +0000
-- [Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+- [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
   - Publicado: Thu, 24 Dec 2026 13:45:26 +0000
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
   - Publicado: Wed, 23 Dec 2026 22:19:38 +0000
@@ -32,5 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Tue, 22 Dec 2026 20:43:51 +0000
 - [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
   - Publicado: Tue, 22 Dec 2026 20:30:12 +0000
-- [Uber and WeRide expand self-driving vehicle partnership to London](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)
-  - Publicado: Tue, 22 Dec 2026 17:21:13 +0000
