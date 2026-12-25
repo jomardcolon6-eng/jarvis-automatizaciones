@@ -1,9 +1,13 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-24 21:18 UTC (12:15 PM AST)
+Actualizado: 2026-12-25 21:19 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Getting started with points, miles and credit cards to travel](https://thepointsguy.com/credit-cards/getting-started-points-miles/)
+  - Publicado: 2026-12-25T18:00:37.760Z
+- [A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
+  - Publicado: 2026-12-25T15:01:14.375Z
 - [I stopped maximizing hotel free nights and found more value](https://thepointsguy.com/credit-cards/i-stopped-maximizing-hotel-free-nights-and-found-more-value/)
   - Publicado: 2026-12-24T21:00:16.000Z
 - [The best time to apply for these popular American Express cards based on offer history](https://thepointsguy.com/credit-cards/american-express-best-welcome-offers/)
@@ -30,7 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-23T20:00:30.640Z
 - [Quiet luxury in the adventure capital of the world: A stay at Roki Collection Queenstown](https://thepointsguy.com/hotel/reviews/roki-collection-queenstown/)
   - Publicado: 2026-12-23T19:00:12.000Z
-- [American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
-  - Publicado: 2026-12-23T18:01:22.819Z
-- [Japan's cherry blossom season starts early this year: See the full 2027 forecast](https://thepointsguy.com/travel/japan-cherry-blossom-forecast-2027/)
-  - Publicado: 2026-12-23T17:00:49.236Z
