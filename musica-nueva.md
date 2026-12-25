@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-23
+# Música nueva - 2026-12-25
 
 Fuente: https://www.billboard.com/feed/
 
-- [10 Best R&B Songs of 2026: Staff Picks](https://www.billboard.com/lists/best-rb-songs-2026/) - Wed, 23 Dec 2026 19:13:11 +0000
-- [7 Latin Artists Who Made their Billboard Hot 100 Debut in 2026](https://www.billboard.com/lists/latin-artists-hot-100-debut-2026/) - Wed, 23 Dec 2026 18:50:56 +0000
-- [Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More](https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/) - Wed, 23 Dec 2026 18:47:09 +0000
-- [Cloudy With a Chance of Finneas As Singer Drops in On Weather Adam to Help With Forecast: ‘My Moon, My Man, My Meteorologist’](https://www.billboard.com/music/pop/finneas-weather-adam-forecast-my-moon-my-man-watch-1236412528/) - Wed, 23 Dec 2026 18:14:23 +0000
-- [Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’](https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-wedding-not-vow-renewal-ceremony-1236412463/) - Wed, 23 Dec 2026 17:52:02 +0000
-- [Stella Lefty Reveals She’s Been Drawing Influence From ‘Traditional Country Music’ for Her Next Album](https://www.billboard.com/music/country/stella-lefty-new-album-traditional-country-music-influence-1236412560/) - Wed, 23 Dec 2026 17:40:58 +0000
-- [‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility](https://www.billboard.com/culture/brand-studio/chxrry-maybe-were-next-makeup-essentials-1236412517/) - Wed, 23 Dec 2026 17:02:06 +0000
-- [Bobby Helms’ ‘Jingle Bell Rock’ Tops Streaming Songs Chart for the First Time](https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/) - Wed, 23 Dec 2026 16:55:12 +0000
-- [Chxrry Performs ‘U, Me & My Ego’ for Billboard & Maybelline: Maybe We’re Next | Billboard](https://www.billboard.com/video/chxrry-u-me-and-my-ego-billboard-maybelline-performance/) - Wed, 23 Dec 2026 16:52:48 +0000
-- [iShowSpeed Reunites With BTS in Singapore and Impresses Them With His Precision ‘Hooligan’ Dance Moves: Watch](https://www.billboard.com/music/pop/ishowspeed-reunites-bts-singapore-hooligan-dance-watch-1236412438/) - Wed, 23 Dec 2026 16:46:32 +0000
+- [Forever No. 1: Frankie Valli, ‘Grease’](https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/) - Fri, 25 Dec 2026 15:12:55 +0000
+- [Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/) - Fri, 25 Dec 2026 15:00:00 +0000
+- [‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free](https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/) - Fri, 25 Dec 2026 15:00:00 +0000
+- [Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)](https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/) - Fri, 25 Dec 2026 14:55:52 +0000
+- [NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free](https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/) - Fri, 25 Dec 2026 14:00:00 +0000
+- [Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free](https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/) - Fri, 25 Dec 2026 13:00:00 +0000
+- [How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online](https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/) - Fri, 25 Dec 2026 00:15:00 +0000
+- [Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84](https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/) - Fri, 25 Dec 2026 00:14:37 +0000
+- [From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays](https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/) - Thu, 24 Dec 2026 22:33:38 +0000
+- [JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’](https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/) - Thu, 24 Dec 2026 21:43:58 +0000
