@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-24
+# Deportes diario - 2026-12-25
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [David Dennis Jr.: 'Joel Embiid looks like a shell of himself'](https://www.espn.com/video/clip/_/id/50874247/joel-embiid-looks-shell-himself) - 2026-12-24T17:29:06Z
-- [Best bets and top prop plays for Rams-Seahawks on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets) - 2026-12-24T17:10:43Z
-- [Best bets and top prop plays for Bills-Broncos on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets) - 2026-12-24T17:10:29Z
-- [A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again](http://www.espn.com/nfl/preview?gameId=401873142) - 2026-12-24T17:06:33Z
-- [Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?](https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona) - 2026-12-24T16:38:59Z
-- [Monica McNutt: Kevin Durant 'deserved a lot better' from Nike](https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike) - 2026-12-24T16:37:00Z
-- [Best bets and top prop plays for Packers-Bears on Christmas Day](https://www.espn.com/espn/betting/story/_/id/50871121/nfl-week-16-odds-packers-bears-christmas-preview-bets) - 2026-12-24T16:29:30Z
-- [Vincent Goodwill: 'The vibes have been bad' for Knicks](https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks) - 2026-12-24T16:25:41Z
-- [Richarlison set for Trabzonspor transfer after Tottenham agree deal](https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor) - 2026-12-24T16:24:06Z
-- [Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76](https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies) - 2026-12-24T16:02:11Z
-- [Kevin Durant: 'My heart is with Nike at all times'](https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s) - 2026-12-24T14:25:47Z
-- [Mauricio Pochettino demands 'warriors' in Man United January transfer push](https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers) - 2026-12-24T13:24:13Z
-- [NBA on Christmas Day: 2026 schedule, where to watch](https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch) - 2026-12-24T13:15:42Z
-- [Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez](https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino) - 2026-12-24T12:34:19Z
-- [Chelsea goalkeeper Mike Penders re-signs until 2033](https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders) - 2026-12-24T12:05:42Z
+- [Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance](https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa) - 2026-12-25T17:25:32Z
+- [Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals](https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16) - 2026-12-25T17:17:41Z
+- [Shaqtin' a Fool: Christmas edition](https://www.espn.com/video/clip/_/id/50878783/christmas-edition) - 2026-12-25T17:12:53Z
+- [NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals](https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion) - 2026-12-25T17:05:06Z
+- [NBA Christmas Day matchups that lived up to the hype](https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype) - 2026-12-25T16:56:07Z
+- [Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago](https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago) - 2026-12-25T16:49:27Z
+- [Shaq-a-Claus gives the 'Inside the NBA' crew gifts](https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts) - 2026-12-25T16:22:20Z
+- ['First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record](https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record) - 2026-12-25T16:01:50Z
+- [Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs](https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs) - 2026-12-25T14:57:02Z
+- [How sustainable is Lakers' early-season success?](https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success) - 2026-12-25T14:23:27Z
+- [Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior](https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid) - 2026-12-25T11:27:06Z
+- [Bruins bring losing streak into home matchup against the Islanders](http://www.espn.com/nhl/preview?gameId=401892995) - 2026-12-25T09:11:44Z
+- [Predators play the Red Wings, look to break home skid](http://www.espn.com/nhl/preview?gameId=401893000) - 2026-12-25T09:11:43Z
+- [Jets take on the Wild after shootout victory](http://www.espn.com/nhl/preview?gameId=401893001) - 2026-12-25T09:11:41Z
+- [Kings host the Mammoth after Kempe's hat trick](http://www.espn.com/nhl/preview?gameId=401893003) - 2026-12-25T09:11:40Z
