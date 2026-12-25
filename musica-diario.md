@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-24
+# Música diaria - 2026-12-25
 
 Fuente: https://www.billboard.com/feed/
 
-- [Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut](https://www.billboard.com/music/chart-beat/noah-kahan-live-from-the-great-divide-no-1-billboard-chart-1236413441/) - Thu, 24 Dec 2026 20:02:09 +0000
-- [Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’](https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/) - Thu, 24 Dec 2026 19:33:06 +0000
-- [2 Chainz Teases Two New Albums for 2027: ‘They’re Done’](https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/) - Thu, 24 Dec 2026 18:21:12 +0000
-- [Tragedy Khadafi, New York Rap Architect, Dies at 55](https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/) - Thu, 24 Dec 2026 17:47:39 +0000
-- [Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’](https://www.billboard.com/music/chart-beat/frankie-valli-my-eyes-adored-you-forever-number-one-1236413082/) - Thu, 24 Dec 2026 17:35:58 +0000
-- [‘One-Punch Man’ Vol. 38 Tops Billboard Japan Book Hot 100](https://www.billboard.com/music/chart-beat/one-punch-man-vol-38-japan-book-hot-100-1236413338/) - Thu, 24 Dec 2026 17:32:56 +0000
-- [Jake Paul vs. Cedric Doumbe Livestream: How to Watch the Pay-Per-View Boxing Event Online](https://www.billboard.com/culture/product-recommendations/paul-vs-doumbe-how-to-watch-dazn-live-boxing-ppv-online-1236411129/) - Thu, 24 Dec 2026 17:00:00 +0000
-- [The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’](https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/) - Thu, 24 Dec 2026 16:45:47 +0000
-- [Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour](https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/) - Thu, 24 Dec 2026 15:23:08 +0000
-- [Forever No. 1: The Four Seasons’ ‘Rag Doll’](https://www.billboard.com/music/chart-beat/the-four-seasons-rag-doll-frankie-valli-forever-number-one-1236413311/) - Thu, 24 Dec 2026 15:18:01 +0000
+- [Forever No. 1: Frankie Valli, ‘Grease’](https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/) - Fri, 25 Dec 2026 15:12:55 +0000
+- [Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/) - Fri, 25 Dec 2026 15:00:00 +0000
+- [‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free](https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/) - Fri, 25 Dec 2026 15:00:00 +0000
+- [Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)](https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/) - Fri, 25 Dec 2026 14:55:52 +0000
+- [NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free](https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/) - Fri, 25 Dec 2026 14:00:00 +0000
+- [Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free](https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/) - Fri, 25 Dec 2026 13:00:00 +0000
+- [How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online](https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/) - Fri, 25 Dec 2026 00:15:00 +0000
+- [Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84](https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/) - Fri, 25 Dec 2026 00:14:37 +0000
+- [From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays](https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/) - Thu, 24 Dec 2026 22:33:38 +0000
+- [JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’](https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/) - Thu, 24 Dec 2026 21:43:58 +0000
