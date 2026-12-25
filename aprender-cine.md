@@ -1,7 +1,15 @@
-# Aprender cine - 2026-12-24 15:49 AST
+# Aprender cine - 2026-12-25 15:36 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- ['Ebenezer': Creating A New Take On A Classic Tale](https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale)
+- [Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses](https://nofilmschool.com/sigma-lenses-for-sony-cameras)
+- [When an '80s Horror Icon Celebrated a Bloody and Queer Christmas](https://nofilmschool.com/chucky-christmas-horror-episode)
+- [Who Has Directed the Most Christmas Classics?](https://nofilmschool.com/directors-most-christmas-movies)
+- [100 Ideas for Movies About Santa Claus](https://nofilmschool.com/ideas-for-movies-about-santa)
+- [DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story'](https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy)
+- [Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update](https://nofilmschool.com/krotos-studio-update-3-2-3)
+- [10 Christmas Horror Movies To Watch This Year](https://nofilmschool.com/10-christmas-horror-movies)
 - [The Best Performances That Missed Out on an Oscar Nomination](https://nofilmschool.com/best-performances-without-an-oscar-nomination)
 - [Adobe’s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features](https://nofilmschool.com/adobe-camera-raw-update-19-1)
 - [NANLITE Adds a Helpful Phone Clip to This Lil’ LED Mini Pocket Light](https://nofilmschool.com/nanlite-pico-led-mini)
@@ -14,11 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO](https://nofilmschool.com/rodecaster-video-firmware-update)
 - [3 Ways to Shoot a One-Person Movie Alone in Your House](https://nofilmschool.com/film-yourself-at-home-cinematic)
 - [Blackmagic Design Introduces a New ATEM Macro Editor to Build Macros Easily](https://nofilmschool.com/blackmagic-atem-macro-editor)
-- [The One Clint Eastwood Quote That Made Him a Great Artist](https://nofilmschool.com/clint-eastwood-filmmaking-quote)
-- [How 'The Bear' Cinematographer Andrew Wehde Reinvented the Show’s Look for Season 5](https://nofilmschool.com/andrew-wehde-the-bear-cinematography)
-- [Clint Eastwood Movie Lines That Became Part of Everyday Language](https://nofilmschool.com/clint-eastwood-everyday-lines)
-- [The Best Movies Clint Eastwood Directed](https://nofilmschool.com/best-movies-clint-eastwood-directed)
-- [15 Best Movies Starring Clint Eastwood, Ranked](https://nofilmschool.com/best-clint-eastwood-movies)
-- [After Effects Has an Assistant, and It Likes Cleaning Up After Other People](https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people)
-- [All the James Bond Theme Songs Ranked](https://nofilmschool.com/james-bond-theme-songs-ranked)
-- [Why Robert Zemeckis Never Revealed What Was Inside the Package in Cast Away](https://nofilmschool.com/what-was-in-the-package-on-cast-away)
