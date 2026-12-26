@@ -1,9 +1,21 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-25 21:19 UTC (12:15 PM AST)
+Actualizado: 2026-12-26 20:08 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [My 4 top travel credit cards — and how they elevate my trips](https://thepointsguy.com/credit-cards/top-travel-cards-for-elevated-trips/)
+  - Publicado: 2026-12-26T20:00:55.945Z
+- [Japan's newest luxury hotel has mountain hot springs and incredible sushi](https://thepointsguy.com/hotel/reviews/hotel-the-mitsui-hakone-luxury-collection/)
+  - Publicado: 2026-12-26T18:01:14.265Z
+- [The 5 best airline credit cards with annual fees of $150 or less](https://thepointsguy.com/credit-cards/best-airline-credit-cards-with-annual-fees-150-or-less/)
+  - Publicado: 2026-12-26T16:00:55.027Z
+- [Guide to Fetch: How this program earns me even more points on my grocery trips](https://thepointsguy.com/loyalty-programs/fetch-app-turn-receipts-into-rewards/)
+  - Publicado: 2026-12-26T15:00:48.310Z
+- [Home sweet home in Rome: A review of Hotel Urbana, a Tribute Portfolio Hotel](https://thepointsguy.com/hotel/reviews/hotel-urbana-tribute-portfolio/)
+  - Publicado: 2026-12-26T14:01:23.653Z
+- [Brian Kelly's wallet: How I turn online ads into premium flights with the Sapphire Reserve for Business](https://thepointsguy.com/credit-cards/brian-kelly-wallet-chase-sapphire-reserve-for-business-worth-it/)
+  - Publicado: 2026-12-26T12:00:54.896Z
 - [Getting started with points, miles and credit cards to travel](https://thepointsguy.com/credit-cards/getting-started-points-miles/)
   - Publicado: 2026-12-25T18:00:37.760Z
 - [A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
@@ -22,15 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-24T16:00:30.115Z
 - [Christmas Eve storm snarls flight schedules, airlines roll out rebooking waivers](https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers/)
   - Publicado: 2026-12-24T14:06:09.000Z
-- [Check your Marriott Bonvoy account: You could earn 2 free nights after just 2 stays](https://thepointsguy.com/news/marriott-bonvoy-targeted-two-free-nights-promotion/)
-  - Publicado: 2026-12-24T12:01:14.644Z
-- [Why I'm sticking with American Airlines despite its big loyalty program changes](https://thepointsguy.com/news/american-airlines-big-program-shakeup/)
-  - Publicado: 2026-12-23T23:00:55.910Z
-- [Who's eligible for the Amex Platinum Card?](https://thepointsguy.com/credit-cards/who-is-eligible-for-the-amex-platinum-card/)
-  - Publicado: 2026-12-23T22:01:08.859Z
-- [Alaska eyes four new Europe routes through joint venture with American, British Airways](https://thepointsguy.com/news/alaska-new-europe-routes-american-ba-joint-venture/)
-  - Publicado: 2026-12-23T21:00:53.512Z
-- [200,000 points and double the credits: Now is the time to get the Hilton Aspire](https://thepointsguy.com/credit-cards/best-time-to-get-hilton-aspire/)
-  - Publicado: 2026-12-23T20:00:30.640Z
-- [Quiet luxury in the adventure capital of the world: A stay at Roki Collection Queenstown](https://thepointsguy.com/hotel/reviews/roki-collection-queenstown/)
-  - Publicado: 2026-12-23T19:00:12.000Z
