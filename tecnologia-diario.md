@@ -1,9 +1,17 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-25 19:23 UTC (9:30 AM AST)
+Actualizado: 2026-12-26 18:15 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Sat, 26 Dec 2026 16:00:00 +0000
+- [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Sat, 26 Dec 2026 15:00:00 +0000
+- [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
+  - Publicado: Fri, 25 Dec 2026 23:45:00 +0000
+- [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+  - Publicado: Fri, 25 Dec 2026 23:25:29 +0000
 - [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
   - Publicado: Thu, 24 Dec 2026 22:32:42 +0000
 - [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
@@ -26,11 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Wed, 23 Dec 2026 18:12:10 +0000
 - [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
   - Publicado: Wed, 23 Dec 2026 16:43:29 +0000
-- [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
-  - Publicado: Wed, 23 Dec 2026 14:24:32 +0000
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
-  - Publicado: Tue, 22 Dec 2026 21:13:30 +0000
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
-  - Publicado: Tue, 22 Dec 2026 20:43:51 +0000
-- [SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)
-  - Publicado: Tue, 22 Dec 2026 20:30:12 +0000
