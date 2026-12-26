@@ -1,14 +1,14 @@
-# Cursos diario - 2026-12-25
+# Cursos diario - 2026-12-26
 
-Fuente: https://www.classcentral.com/report/feed/ (Class Central)
+Fuente: https://www.freecodecamp.org/news/rss/ (freeCodeCamp (respaldo: el RSS de Class Central falló))
 
-- [Inside the Coding Tests Google, Meta and Netflix Use: What Happens After You Hit Submit](https://www.classcentral.com/report/codesignal-coding-tests/) - Thu, 17 Dec 2026 08:45:42 +0000
-- [The 250 Most Popular Online Courses (2027 Edition)](https://www.classcentral.com/report/most-popular-courses-2027/) - Tue, 15 Dec 2026 17:46:54 +0000
-- [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition Since 2022](https://www.classcentral.com/report/duolingo-animade-acquihire/) - Wed, 02 Dec 2026 14:20:23 +0000
-- [125+ Online Learning Deals for December 2026](https://www.classcentral.com/report/online-learning-deals/) - Wed, 02 Dec 2026 11:10:42 +0000
-- [Scrimba Explain Makes Video Lessons in ChatGPT. We Asked It About Code, Excel, and Floods.](https://www.classcentral.com/report/scrimba-explain/) - Tue, 01 Dec 2026 14:07:29 +0000
-- [2U Quietly Cuts Staff Again, Its Eighth Round Since Buying edX](https://www.classcentral.com/report/2u-layoffs-eighth-round/) - Mon, 30 Nov 2026 12:30:36 +0000
-- [450+ Free Google Courses with Certificates & Badges [2026]](https://www.classcentral.com/report/free-google-certifications/) - Mon, 23 Nov 2026 14:30:36 +0000
-- [The Investor That Ended Up Running Groupon Now Owns 14.7% of Coursera](https://www.classcentral.com/report/coursera-pale-fire-poison-pill/) - Tue, 17 Nov 2026 12:14:21 +0000
-- [Coursera Bought Udemy. It “Purposely” Hasn’t Combined Them.](https://www.classcentral.com/report/coursera-q3-2026/) - Mon, 16 Nov 2026 16:54:30 +0000
-- [Black Friday 2026: 175+ Online Learning Deals](https://www.classcentral.com/report/online-courses-deals-black-friday-cyber-monday/) - Mon, 16 Nov 2026 08:13:03 +0000
+- [freeCodeCamp's Top Open Source Contributors of 2026](https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/) - Thu, 24 Dec 2026 18:57:26 +0000
+- [How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard](https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/) - Wed, 23 Dec 2026 23:59:35 +0000
+- [Christmas presents from the freeCodeCamp community to help you crush it in 2027](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) - Wed, 23 Dec 2026 19:16:32 +0000
+- [How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx](https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/) - Wed, 23 Dec 2026 16:04:14 +0000
+- [How to Become a Design Engineer: A Beginner's Guide](https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/) - Wed, 23 Dec 2026 15:59:19 +0000
+- [How TypeScript 7.1 Makes Coding Agents Smarter](https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/) - Tue, 22 Dec 2026 20:40:57 +0000
+- [How to Build a Typosquatting Checker for Your Domain in Python](https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/) - Tue, 22 Dec 2026 02:19:35 +0000
+- [How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS](https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/) - Mon, 21 Dec 2026 02:41:09 +0000
+- [Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js](https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/) - Fri, 18 Dec 2026 21:54:09 +0000
+- [Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core](https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/) - Fri, 18 Dec 2026 21:52:14 +0000
