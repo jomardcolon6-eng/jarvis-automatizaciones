@@ -1,9 +1,11 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-25 19:47 UTC (10:15 AM AST)
+Actualizado: 2026-12-26 18:49 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [The world’s largest offshore wind farm just generated its first power](https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/)
+  - Publicado: Sat, 26 Dec 2026 15:00:00 +0000
 - [Wheel-E Podcast: Biggest electric bike-related stories of 2026](https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/)
   - Publicado: Fri, 25 Dec 2026 13:58:51 +0000
 - [Give your parents BLUETTI backup power this Christmas – and yourself peace of mind](https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/)
@@ -32,5 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Wed, 23 Dec 2026 20:27:25 +0000
 - [Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat](https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/)
   - Publicado: Wed, 23 Dec 2026 20:08:56 +0000
-- [EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more](https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/)
-  - Publicado: Wed, 23 Dec 2026 19:00:00 +0000
