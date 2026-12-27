@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-26
+# Deportes diario - 2026-12-27
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club](https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich) - 2026-12-26T16:39:28Z
-- [Premier League live updates: Maddison strikes as Spurs host Bournemouth](https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day) - 2026-12-26T16:24:53Z
-- [This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas](https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas) - 2026-12-26T16:04:49Z
-- [Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active) - 2026-12-26T15:06:01Z
-- [Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away](https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings) - 2026-12-26T14:52:29Z
-- [Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games](http://www.espn.com/soccer/report/_/gameId/401878737) - 2026-12-26T14:41:03Z
-- [Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde](https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde) - 2026-12-26T14:16:42Z
-- [Best bets and top prop plays for Saturday's Commanders-Vikings game](https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview) - 2026-12-26T14:16:32Z
-- [Best bets and top prop plays for Saturday's Bengals-Colts game](https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview) - 2026-12-26T14:04:01Z
-- [NHL Tonight: Battle of Florida highlights 11-game Saturday slate](https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting) - 2026-12-26T12:22:01Z
-- [Fantasy football flex and superflex rankings for Week 16](https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te) - 2026-12-26T12:15:48Z
-- [Chicago aims to break home losing streak in game against Philadelphia](http://www.espn.com/nhl/preview?gameId=401893005) - 2026-12-26T09:11:35Z
-- [Blues bring win streak into game against the Rangers](http://www.espn.com/nhl/preview?gameId=401893007) - 2026-12-26T09:11:33Z
-- [Ducks play the Avalanche after Gauthier's 2-goal showing](http://www.espn.com/nhl/preview?gameId=401893011) - 2026-12-26T09:11:32Z
-- [Minnesota faces Golden State, looks for 4th straight road win](http://www.espn.com/nba/preview?gameId=401910204) - 2026-12-26T07:43:32Z
+- [Man United fans turn Old Trafford green and gold in latest protest against ownership](https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold) - 2026-12-27T17:10:47Z
+- [Premier League live updates: Struggling Man United host Forest](https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal) - 2026-12-27T16:59:32Z
+- [Fantasy football Week 16 inactives: Who is playing, who is out?](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active) - 2026-12-27T16:53:55Z
+- [Schefter: This could be a 'potentially historic quarterback offseason'](https://www.espn.com/video/clip/_/id/50891978/a-potentially-historic-quarterback-offseason) - 2026-12-27T16:52:28Z
+- [Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals](https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16) - 2026-12-27T16:34:31Z
+- [Tedy Bruschi on Packers: 'This team's not tough and it's not smart'](https://www.espn.com/video/clip/_/id/50891661/team-not-tough-not-smart) - 2026-12-27T16:14:21Z
+- [Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry](http://www.espn.com/soccer/report/_/gameId/401878736) - 2026-12-27T16:03:46Z
+- [Maresca: Donnarumma may need resting after his mistakes](https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes) - 2026-12-27T15:56:24Z
+- [Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?](https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius) - 2026-12-27T15:56:01Z
+- [Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers](https://www.espn.com/fantasy/basketball/story/_/id/50890572/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-27T15:52:03Z
+- [Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs](https://www.espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs) - 2026-12-27T15:39:31Z
+- [NHL Tonight: The feast of seven showdowns? What to watch in each matchup](https://www.espn.com/nhl/story/_/id/50886371/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting) - 2026-12-27T12:18:32Z
+- [Sharks bring win streak into matchup against the Jets](http://www.espn.com/nhl/preview?gameId=401893017) - 2026-12-27T09:11:42Z
+- [Wild take losing streak into home matchup against the Golden Knights](http://www.espn.com/nhl/preview?gameId=401893012) - 2026-12-27T09:11:41Z
+- [Buffalo looks to keep win streak alive, hosts Detroit](http://www.espn.com/nhl/preview?gameId=401893013) - 2026-12-27T09:11:40Z
