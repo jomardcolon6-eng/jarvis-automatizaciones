@@ -1,36 +1,36 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-26 18:05 UTC (9:15 AM AST)
+Actualizado: 2026-12-27 18:28 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
-- [Cartoon Network's Teen Titans Made A Major Change To Raven From DC Comics](https://www.slashfilm.com/2346550/teen-titans-cartoon-network-series-raven-dc-comics-change/)
-  - Publicado: Sat, 26 Dec 2026 18:00:00 +0000
-- [Why Professor Quirrell Doesn't Wear His Turban In HBO's Harry Potter Premiere](https://www.slashfilm.com/2352709/why-professor-quirrell-not-wear-turban-harry-potter-hbo-premiere/)
-  - Publicado: Sat, 26 Dec 2026 17:30:00 +0000
-- [The Downfall Of The Matrix Franchise Can Be Traced Back To One Moment](https://www.slashfilm.com/2352907/the-matrix-franchise-downfall-moment/)
-  - Publicado: Sat, 26 Dec 2026 17:00:00 +0000
-- [All 9 Movies And TV Shows In Marvel's Phase 6, Ranked](https://www.slashfilm.com/2356286/marvel-phase-6-movies-tv-shows-ranked/)
-  - Publicado: Sat, 26 Dec 2026 16:10:00 +0000
-- [What Happened With Steve Rogers And Mjolnir At The End Of Avengers: Doomsday](https://www.slashfilm.com/2356556/what-happened-steve-rogers-mjolnir-avengers-doomsday-ending/)
-  - Publicado: Sat, 26 Dec 2026 15:00:00 +0000
-- [Werwulf Repeats The Same Mistake From 2025's Wolf Man Remake](https://www.slashfilm.com/2355200/werwulf-same-mistake-wolfman-remake/)
-  - Publicado: Sat, 26 Dec 2026 14:30:00 +0000
-- [James Gunn Addresses Rumors Of Feud With The Batman Director Matt Reeves](https://www.slashfilm.com/2356187/james-gunn-the-batman-director-matt-reeves-feud-rumors-response/)
-  - Publicado: Sat, 26 Dec 2026 14:00:00 +0000
-- [HBO's Harry Potter Series Makes A Surprising Change To Hedwig](https://www.slashfilm.com/2354210/harry-potter-hbo-premiere-hedwig-change/)
-  - Publicado: Sat, 26 Dec 2026 13:00:00 +0000
-- [One Of 2026's Most Overlooked Sci-Fi Movies Is Developing A Cult Following](https://www.slashfilm.com/2352346/chronovisor-2026-sci-fi-movie-cult-following/)
-  - Publicado: Sat, 26 Dec 2026 12:45:00 +0000
-- [41 Years Later, Doc Brown's Best Line Remains The Greatest Time Travel Quote Ever](https://www.slashfilm.com/2342814/doc-brown-best-line-greatest-time-travel-quote/)
-  - Publicado: Sat, 26 Dec 2026 09:10:00 +0000
-- [5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Dec. 25-27)](https://www.slashfilm.com/2355160/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-december-25-27-weekend/)
-  - Publicado: Fri, 25 Dec 2026 23:00:00 +0000
-- [Who Plays Hagrid In HBO's Harry Potter TV Series?](https://www.slashfilm.com/2355776/hagrid-harry-potter-hbo-tv-series-actor-nick-frost/)
-  - Publicado: Fri, 25 Dec 2026 22:00:00 +0000
-- [HBO's Harry Potter Premiere Includes A Heartbreaking Scene That Wasn't In The Books](https://www.slashfilm.com/2354176/harry-potter-hbo-premiere-heartbreaking-scene-not-books/)
-  - Publicado: Fri, 25 Dec 2026 21:00:00 +0000
-- [HBO's Harry Potter Premiere Changes How Hermione Granger Discovers She's A Witch](https://www.slashfilm.com/2354170/harry-potter-hbo-premiere-hermione-granger-witch-discovery-change/)
-  - Publicado: Fri, 25 Dec 2026 20:00:00 +0000
-- [Werwulf Director Robert Eggers Views The Movie As A Tragedy: 'I See It As Sad' [Exclusive]](https://www.slashfilm.com/2354011/werwulf-director-robert-eggers-view-movie-tragedy/)
-  - Publicado: Fri, 25 Dec 2026 19:00:00 +0000
+- [Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever](https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/)
+  - Publicado: Sun, 27 Dec 2026 18:00:00 +0000
+- [Stephen King's Forgotten 2010 Supernatural Thriller Series Is Worth Revisiting](https://www.slashfilm.com/2355329/stephen-king-supernatural-thriller-series-worth-revisiting-haven/)
+  - Publicado: Sun, 27 Dec 2026 17:00:00 +0000
+- [15 Box Office Flops That Became Streaming Hits](https://www.slashfilm.com/2352491/box-office-flops-streaming-hits/)
+  - Publicado: Sun, 27 Dec 2026 16:10:00 +0000
+- [Every Marvel Battleworld Region Confirmed For Avengers: Secret Wars](https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/)
+  - Publicado: Sun, 27 Dec 2026 16:00:00 +0000
+- [Edward Norton's Forgotten Neo-Western Movie With A Westworld Star Is Worth Revisiting](https://www.slashfilm.com/2354308/edward-norton-neo-western-movie-westworld-star-evan-rachel-wood-down-in-the-valley/)
+  - Publicado: Sun, 27 Dec 2026 15:00:00 +0000
+- [Set A Course: Star Trek's Navigation Terminology Explained](https://www.slashfilm.com/2354591/star-trek-navigation-terminology-explained/)
+  - Publicado: Sun, 27 Dec 2026 13:00:00 +0000
+- [33 Years Later, Robin Williams' Mrs. Doubtfire Line Is Still The Greatest Quote On Family](https://www.slashfilm.com/2343548/robin-williams-mrs-doubtfire-line-greatest-quote-family/)
+  - Publicado: Sun, 27 Dec 2026 09:10:00 +0000
+- [Tim Burton's Ambitious Wizard Of Oz Series Sounds Both Bizarre And Fascinating](https://www.slashfilm.com/2350653/tim-burton-wizard-of-oz-series-canceled/)
+  - Publicado: Sun, 27 Dec 2026 01:45:00 +0000
+- [Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday](https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/)
+  - Publicado: Sat, 26 Dec 2026 22:45:00 +0000
+- [Dune: Part Three's Secret Godfather Homage Explained By Director Denis Villeneuve](https://www.slashfilm.com/2353955/dune-part-three-godfather-homage-director-denis-villeneuve/)
+  - Publicado: Sat, 26 Dec 2026 22:00:00 +0000
+- [Who Plays Professor McGonagall In HBO's Harry Potter TV Series?](https://www.slashfilm.com/2355887/professor-mcgonagall-harry-potter-hbo-tv-series-actress-janet-mcteer/)
+  - Publicado: Sat, 26 Dec 2026 21:30:00 +0000
+- [Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime](https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/)
+  - Publicado: Sat, 26 Dec 2026 21:00:00 +0000
+- [You Deserve Each Other: The Controversy Surrounding Prime Video's Rom-Com Explained](https://www.slashfilm.com/2353802/you-deserve-each-other-prime-video-rom-com-controversy-explained/)
+  - Publicado: Sat, 26 Dec 2026 20:00:00 +0000
+- [HBO's Harry Potter Series Reveals A New Side Of Hermione The Movies Never Showed](https://www.slashfilm.com/2355298/harry-potter-hbo-series-new-side-hermione-movies-never-showed/)
+  - Publicado: Sat, 26 Dec 2026 19:30:00 +0000
+- [HBO's Harry Potter Premiere Makes A Major Change To Ron Weasley's Introduction](https://www.slashfilm.com/2354763/harry-potter-hbo-premiere-ron-wealsey-introduction-change/)
+  - Publicado: Sat, 26 Dec 2026 19:00:00 +0000
