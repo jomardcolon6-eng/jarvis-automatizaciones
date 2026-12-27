@@ -1,9 +1,19 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-26 20:08 UTC (12:15 PM AST)
+Actualizado: 2026-12-27 20:40 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [Higher annual fees, more spending requirements and beyond: TPG's 2027 credit card predictions](https://thepointsguy.com/credit-cards/tpg-predicts-2027-trends/)
+  - Publicado: 2026-12-27T19:01:03.638Z
+- [How to keep your points and miles from expiring](https://thepointsguy.com/loyalty-programs/keep-points-and-miles-from-expiring/)
+  - Publicado: 2026-12-27T17:00:59.000Z
+- [American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points](https://thepointsguy.com/credit-cards/amex-platinum-current-offer/)
+  - Publicado: 2026-12-27T16:01:29.227Z
+- [Airport mascots are taking off: Meet the newest characters greeting travelers at US airports](https://thepointsguy.com/guide/mascots-us-airports/)
+  - Publicado: 2026-12-27T15:01:10.780Z
+- [The good, the bad and the luxurious: 2026's biggest hotel stories](https://thepointsguy.com/news/biggest-hotel-news-2026/)
+  - Publicado: 2026-12-27T13:00:59.872Z
 - [My 4 top travel credit cards — and how they elevate my trips](https://thepointsguy.com/credit-cards/top-travel-cards-for-elevated-trips/)
   - Publicado: 2026-12-26T20:00:55.945Z
 - [Japan's newest luxury hotel has mountain hot springs and incredible sushi](https://thepointsguy.com/hotel/reviews/hotel-the-mitsui-hakone-luxury-collection/)
@@ -24,13 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-24T21:00:16.000Z
 - [The best time to apply for these popular American Express cards based on offer history](https://thepointsguy.com/credit-cards/american-express-best-welcome-offers/)
   - Publicado: 2026-12-24T19:00:55.000Z
-- [Worth the wait: A review of the stylish new Thompson Rome](https://thepointsguy.com/hotel/reviews/thompson-rome/)
-  - Publicado: 2026-12-24T18:00:27.019Z
-- [Do hotel stays on Dec. 31 count toward earning status for this year or next?](https://thepointsguy.com/news/hotel-credit-new-year/)
-  - Publicado: 2026-12-24T17:00:35.786Z
-- [Ending soon: Get more than $4,000 in value with the bonus on the Chase Sapphire Reserve for Business](https://thepointsguy.com/credit-cards/chase-sapphire-reserve-business-current-offer/)
-  - Publicado: 2026-12-24T16:00:40.000Z
-- [Who is eligible for the Chase Ink Business Preferred card](https://thepointsguy.com/credit-cards/chase-ink-business-preferred-bonus-eligibility/)
-  - Publicado: 2026-12-24T16:00:30.115Z
-- [Christmas Eve storm snarls flight schedules, airlines roll out rebooking waivers](https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers/)
-  - Publicado: 2026-12-24T14:06:09.000Z
