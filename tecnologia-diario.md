@@ -1,9 +1,23 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-26 18:15 UTC (9:30 AM AST)
+Actualizado: 2026-12-27 18:32 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
+  - Publicado: Sun, 27 Dec 2026 17:18:49 +0000
+- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+  - Publicado: Sun, 27 Dec 2026 17:00:00 +0000
+- [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Sun, 27 Dec 2026 16:00:00 +0000
+- [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Sun, 27 Dec 2026 15:00:00 +0000
+- [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+  - Publicado: Sat, 26 Dec 2026 21:30:32 +0000
+- [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
+  - Publicado: Sat, 26 Dec 2026 20:56:38 +0000
+- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+  - Publicado: Sat, 26 Dec 2026 18:25:12 +0000
 - [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
   - Publicado: Sat, 26 Dec 2026 16:00:00 +0000
 - [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
@@ -20,17 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Thu, 24 Dec 2026 16:01:28 +0000
 - [Roblox to pay $75M to settle Texas child safety lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)
   - Publicado: Thu, 24 Dec 2026 15:40:17 +0000
-- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-  - Publicado: Thu, 24 Dec 2026 15:00:00 +0000
-- [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
-  - Publicado: Thu, 24 Dec 2026 13:45:26 +0000
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
-  - Publicado: Wed, 23 Dec 2026 22:19:38 +0000
-- [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
-  - Publicado: Wed, 23 Dec 2026 19:27:01 +0000
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
-  - Publicado: Wed, 23 Dec 2026 18:51:10 +0000
-- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
-  - Publicado: Wed, 23 Dec 2026 18:12:10 +0000
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
-  - Publicado: Wed, 23 Dec 2026 16:43:29 +0000
