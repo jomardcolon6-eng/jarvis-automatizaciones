@@ -1,8 +1,11 @@
-# Cripto noticias - 2026-12-26
+# Cripto noticias - 2026-12-27
 
 Fuente: https://cointelegraph.com/rss
 
-- [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Wed, 23 Dec 2026 17:29:44 +0000
+- [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Wed, 23 Dec 2026 18:08:36 +0000
+- [The West is building walls. Build your plan B first](https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 27 Dec 2026 15:38:17 +0000
+- [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 27 Dec 2026 15:38:17 +0000
+- [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sun, 27 Dec 2026 15:38:17 +0000
 - [EU’s MiCA crypto register shows cracks 2 years after rollout](https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 26 Dec 2026 15:31:02 +0000
 - [Lido operator Launchnodes to exit Ethereum validators following security breach](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 26 Dec 2026 15:31:00 +0000
 - [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 20:56:49 +0000
@@ -14,6 +17,3 @@ Fuente: https://cointelegraph.com/rss
 - [6 of the biggest crypto security questions this year](https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 20:56:48 +0000
 - [AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan](https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 03:06:36 +0000
 - [Butter Network urges users to revoke token approvals as exploit losses top $3 million](https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 03:04:51 +0000
-- [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 02:46:17 +0000
-- [Russia’s largest bank Sberbank rolls out crypto trading](https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 03:00:21 +0000
-- [US Treasury finalizes rules for state oversight of stablecoins](https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 25 Dec 2026 03:03:13 +0000
