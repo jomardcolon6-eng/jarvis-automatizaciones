@@ -1,9 +1,17 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-26 18:49 UTC (10:15 AM AST)
+Actualizado: 2026-12-27 18:50 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/)
+  - Publicado: Sun, 27 Dec 2026 18:47:10 +0000
+- [BYD is bringing 1,500 kW flash charging to China’s coldest highways](https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/)
+  - Publicado: Sun, 27 Dec 2026 16:36:40 +0000
+- [There’s more than one way to electrify trucking: Volvo Electric semis get to work](https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/)
+  - Publicado: Sun, 27 Dec 2026 15:11:22 +0000
+- [Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive](https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/)
+  - Publicado: Sun, 27 Dec 2026 14:19:55 +0000
 - [The world’s largest offshore wind farm just generated its first power](https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/)
   - Publicado: Sat, 26 Dec 2026 15:00:00 +0000
 - [Wheel-E Podcast: Biggest electric bike-related stories of 2026](https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/)
@@ -26,11 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Wed, 23 Dec 2026 22:52:34 +0000
 - [America’s most affordable new EV is finally rolling off the assembly line [video]](https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/)
   - Publicado: Wed, 23 Dec 2026 22:06:41 +0000
-- [The US Air Force is using solar panels that can outsmart shade](https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/)
-  - Publicado: Wed, 23 Dec 2026 21:59:46 +0000
-- [The 8 cheapest EVs to lease right now, starting under $400/month](https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/)
-  - Publicado: Wed, 23 Dec 2026 21:40:25 +0000
-- [Podcast: Electrek car of the year, 2026 in the EV world, and more](https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/)
-  - Publicado: Wed, 23 Dec 2026 20:27:25 +0000
-- [Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat](https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/)
-  - Publicado: Wed, 23 Dec 2026 20:08:56 +0000
