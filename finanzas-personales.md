@@ -1,9 +1,11 @@
 # Finanzas personales
 
-Actualizado: 2026-12-27 17:29 UTC (7:30 AM AST)
+Actualizado: 2026-12-28 21:39 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [3 Travel Trends to Watch in 2027](https://www.nerdwallet.com/travel/learn/travel-trends-2027)
+  - Publicado: Mon, 28 Dec 2026 16:00:02 +0000
 - [The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners](https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored)
   - Publicado: Wed, 23 Dec 2026 17:33:13 +0000
 - [Mortgage Rates Today, Wednesday, December 23: A Little Higher](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026)
@@ -22,5 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Fri, 18 Dec 2026 13:42:46 +0000
 - [Another year, another weird economy. Let’s unpack.](https://www.nerdwallet.com/finance/news/2026-economy)
   - Publicado: Thu, 17 Dec 2026 22:32:49 +0000
-- [Mortgage Rates Lower This Week As We Look Ahead to 2027](https://www.nerdwallet.com/mortgages/news/weekly-mortgage-rates-12-17-26)
-  - Publicado: Thu, 17 Dec 2026 18:01:21 +0000
