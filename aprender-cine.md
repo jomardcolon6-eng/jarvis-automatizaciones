@@ -1,7 +1,14 @@
-# Aprender cine - 2026-12-27 14:44 AST
+# Aprender cine - 2026-12-28 19:40 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [The Glossary of Architectural & Spatial Terms for Screenwriters](https://nofilmschool.com/architectural-spatial-terms-for-screenwriting)
+- [How a Simple Prop Can Make Your Screenplay More Dynamic](https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic)
+- [What Is Spielberg Face?](https://nofilmschool.com/spielberg-face)
+- [How 'Paper Tiger' Examines the Dark Side of the American Dream](https://nofilmschool.com/paper-tiger-and-the-american-dream)
+- [Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US](https://nofilmschool.com/more-fcc-bans-coming-down)
+- [How to Light a Scene with Nothing but Christmas Lights](https://nofilmschool.com/light-scene-christmas-lights)
+- [Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates](https://nofilmschool.com/vegas-pro-update-2027-0-2)
 - ['Ebenezer': Creating A New Take On A Classic Tale](https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale)
 - [Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses](https://nofilmschool.com/sigma-lenses-for-sony-cameras)
 - [When an '80s Horror Icon Celebrated a Bloody and Queer Christmas](https://nofilmschool.com/chucky-christmas-horror-episode)
@@ -15,10 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [NANLITE Adds a Helpful Phone Clip to This Lil’ LED Mini Pocket Light](https://nofilmschool.com/nanlite-pico-led-mini)
 - [Hiding Exposition Inside Conflict](https://nofilmschool.com/hiding-exposition-inside-conflict)
 - ['It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise](https://nofilmschool.com/frank-capra-wonderful-life-structure)
-- [From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX](https://nofilmschool.com/lumix-production-workflow)
-- [Kofi Yeboah on Shooting Vertiscope, the Lumix SHX1, and Making Your Own Opportunities](https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities)
-- [How Editor Julia Grove, ACE, Turned 'Paradise' Into a Tighter 60-Minute "Graceland" Premiere](https://nofilmschool.com/jullia-grove-paradise-editor)
-- [Atomos Drops a Pretty Major Firmware Update That Boosts a Range of Its Top Monitor-Recorders](https://nofilmschool.com/atomos-firmware-update-12-9-0)
-- [RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO](https://nofilmschool.com/rodecaster-video-firmware-update)
-- [3 Ways to Shoot a One-Person Movie Alone in Your House](https://nofilmschool.com/film-yourself-at-home-cinematic)
-- [Blackmagic Design Introduces a New ATEM Macro Editor to Build Macros Easily](https://nofilmschool.com/blackmagic-atem-macro-editor)
