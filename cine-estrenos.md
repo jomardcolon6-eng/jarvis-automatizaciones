@@ -1,9 +1,27 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-28 23:23 UTC (9:15 AM AST)
+Actualizado: 2026-12-29 20:47 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [Marvel Releases First Official Look At Robert Downey Jr. As God Emperor Doom In Avengers: Doomsday](https://www.slashfilm.com/2359265/robert-downey-jr-god-emperor-doom-marvel-avengers-doomsday-official-photo/)
+  - Publicado: Tue, 29 Dec 2026 19:06:46 +0000
+- [How To Watch Violent Night 2 At Home](https://www.slashfilm.com/2359226/how-watch-violent-night-2-home/)
+  - Publicado: Tue, 29 Dec 2026 18:50:04 +0000
+- [James Bond Favorite Aaron Taylor-Johnson Reacts To Robert Pattinson's 007 Casting](https://www.slashfilm.com/2359179/aaron-taylor-johnson-robert-pattinson-james-bond-casting-reaction/)
+  - Publicado: Tue, 29 Dec 2026 18:26:07 +0000
+- [5 Avengers: Secret Wars Predictions Based On Marvel Comics](https://www.slashfilm.com/2357659/avengers-secret-wars-predictions-marvel-comics/)
+  - Publicado: Tue, 29 Dec 2026 18:00:00 +0000
+- [Avengers: Doomsday's Marvel Comics Inspiration Features A Secret DC Crossover](https://www.slashfilm.com/2356884/avengers-doomsday-marvel-comics-inspiration-dc-comics-crossover/)
+  - Publicado: Tue, 29 Dec 2026 17:00:00 +0000
+- [Adria Arjona's 93-Minute R-Rated Action Thriller Is One Of HBO Max's Biggest Streaming Hits](https://www.slashfilm.com/2358711/adria-arjona-r-rated-action-thriller-onslaught-streaming-hbo-max/)
+  - Publicado: Tue, 29 Dec 2026 13:58:19 +0000
+- [Marvel Confirms Steve Rogers' Avengers: Doomsday Role Was Originally Much Smaller](https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/)
+  - Publicado: Tue, 29 Dec 2026 12:45:00 +0000
+- [40 Years Later, Ferris Bueller's Best Line On Life Is Still The Greatest '80s Quote](https://www.slashfilm.com/2354482/ferris-bueller-best-line-life-greatest-80s-quote/)
+  - Publicado: Tue, 29 Dec 2026 09:10:00 +0000
+- [Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer](https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/)
+  - Publicado: Tue, 29 Dec 2026 01:45:00 +0000
 - [Brad Pitt's 101-Minute Survival Movie Is Officially Paramount+'s Biggest Streaming Hit](https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/)
   - Publicado: Mon, 28 Dec 2026 23:07:32 +0000
 - [Anne Hathaway's Colleen Hoover Movie Is Officially Prime Video's Biggest Streaming Hit](https://www.slashfilm.com/2358400/anne-hathaway-colleen-hover-movie-verity-streaming-prime-video/)
@@ -16,21 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Mon, 28 Dec 2026 21:12:00 +0000
 - [What Jumanji: Open World's Box Office Means For The Future Of The Franchise](https://www.slashfilm.com/2358078/jumanji-open-world-box-office-franchise-future-meaning/)
   - Publicado: Mon, 28 Dec 2026 21:00:00 +0000
-- [Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future](https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/)
-  - Publicado: Mon, 28 Dec 2026 20:59:46 +0000
-- [Art The Clown Actor Takes Aim At Werwulf Director Robert Eggers Following Terrifier Criticism](https://www.slashfilm.com/2358146/art-the-clown-actor-werwulf-director-robert-eggers-terrifier-criticism-response/)
-  - Publicado: Mon, 28 Dec 2026 20:23:52 +0000
-- [Yellowjackets Season 4 Reveals The Tree Symbol's Origin And Answers Two Other Major Mysteries](https://www.slashfilm.com/2358126/yellowjackets-season-4-tree-symbol-origin-mysteries-explained/)
-  - Publicado: Mon, 28 Dec 2026 20:14:16 +0000
-- [Marvel Reveals First Official Look At Deadpool And Wolverine In Avengers: Doomsday](https://www.slashfilm.com/2358027/marvel-deadpool-wolverine-avengers-doomsday-official-look/)
-  - Publicado: Mon, 28 Dec 2026 19:13:45 +0000
-- [Ahsoka Creator Responds To Complaints That The Show Is Just A Star Wars Rebels Sequel](https://www.slashfilm.com/2357982/ahsoka-creator-star-wars-rebels-sequel-complaints-response/)
-  - Publicado: Mon, 28 Dec 2026 18:55:27 +0000
-- [What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars](https://www.slashfilm.com/2357932/avengers-doomsday-box-office-marvel-secret-wars-meaning/)
-  - Publicado: Mon, 28 Dec 2026 18:19:51 +0000
-- [Star Wars Boss Addresses Ahsoka's Release Gap Criticism With A Disappointing Update](https://www.slashfilm.com/2357785/star-wars-boss-dave-filoni-ahsoka-release-gap-criticism-update/)
-  - Publicado: Mon, 28 Dec 2026 17:02:04 +0000
-- [Avengers: Doomsday Directors Reject Claims That Robert Downey Jr. As Doctor Doom Is Stunt Casting](https://www.slashfilm.com/2357082/avengers-doomsday-directors-reject-robert-downey-jr-doctor-doom-stunt-casting/)
-  - Publicado: Mon, 28 Dec 2026 17:00:00 +0000
-- [15 Best Movie Quotes Of The '80s, Ranked](https://www.slashfilm.com/2352493/best-movie-quotes-80s-ranked/)
-  - Publicado: Mon, 28 Dec 2026 16:10:00 +0000
