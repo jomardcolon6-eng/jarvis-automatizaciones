@@ -1,9 +1,23 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-28 23:27 UTC (9:30 AM AST)
+Actualizado: 2026-12-29 20:54 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+  - Publicado: Tue, 29 Dec 2026 20:15:00 +0000
+- [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
+  - Publicado: Tue, 29 Dec 2026 19:44:30 +0000
+- [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
+  - Publicado: Tue, 29 Dec 2026 16:17:00 +0000
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+  - Publicado: Tue, 29 Dec 2026 16:05:00 +0000
+- [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Tue, 29 Dec 2026 16:00:00 +0000
+- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+  - Publicado: Tue, 29 Dec 2026 15:45:00 +0000
+- [The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Tue, 29 Dec 2026 15:00:00 +0000
 - [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
   - Publicado: Mon, 28 Dec 2026 22:30:28 +0000
 - [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
@@ -20,17 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Mon, 28 Dec 2026 16:00:00 +0000
 - [The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
   - Publicado: Mon, 28 Dec 2026 15:00:00 +0000
-- [Energy storage had a big 2026. Its future looks even brighter.](https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/)
-  - Publicado: Mon, 28 Dec 2026 14:04:00 +0000
-- [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
-  - Publicado: Sun, 27 Dec 2026 22:15:00 +0000
-- [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
-  - Publicado: Sun, 27 Dec 2026 22:00:00 +0000
-- [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
-  - Publicado: Sun, 27 Dec 2026 20:46:37 +0000
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
-  - Publicado: Sun, 27 Dec 2026 19:32:22 +0000
-- [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
-  - Publicado: Sun, 27 Dec 2026 17:18:49 +0000
-- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
-  - Publicado: Sun, 27 Dec 2026 17:00:00 +0000
