@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-27 15:27 AST
+# Marketing y afiliados - 2026-12-28 20:05 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [How to build AI agents without coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
+- [7 email automation workflows to set up in HubSpot](https://blog.hubspot.com/marketing/email-automation-workflows)
 - [How campaign management improves marketing ROI](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
 - [Streamline marketing operations workflows in HubSpot](https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows)
 - [AI agents for CRM: What they do and how to use them](https://blog.hubspot.com/marketing/ai-agents-for-crm)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [Why AEO requires a holistic marketing approach](https://blog.hubspot.com/marketing/who-owns-aeo)
 - [LLM citation volatility: What it tells marketers](https://blog.hubspot.com/marketing/llm-citation-volatility)
 - [SMS marketing software compared: 9 tools for 2027](https://blog.hubspot.com/marketing/sms-marketing-software)
-- [Grounding AI: What it is and why marketers should care](https://blog.hubspot.com/marketing/grounding-ai)
-- [How to create advanced marketing performance reports in HubSpot](https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance)
