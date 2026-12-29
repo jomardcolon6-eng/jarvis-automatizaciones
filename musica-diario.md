@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-27
+# Música diaria - 2026-12-29
 
 Fuente: https://www.billboard.com/feed/
 
-- [Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21](https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/) - Sun, 27 Dec 2026 18:39:56 +0000
-- [Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell](https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/) - Sun, 27 Dec 2026 17:58:35 +0000
-- [Meek Mill Releases DJ Akademiks Diss Track ‘AK47’](https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/) - Sun, 27 Dec 2026 08:11:25 +0000
-- [Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve](https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/) - Sun, 27 Dec 2026 00:18:23 +0000
-- [Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration](https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/) - Sat, 26 Dec 2026 21:49:28 +0000
-- [Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here](https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/) - Sat, 26 Dec 2026 20:35:55 +0000
-- [North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free](https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/) - Sat, 26 Dec 2026 18:58:45 +0000
-- [Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’](https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/) - Sat, 26 Dec 2026 18:55:14 +0000
-- [Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time](https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/) - Sat, 26 Dec 2026 15:48:59 +0000
-- [Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free](https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/) - Fri, 25 Dec 2026 23:15:00 +0000
+- [Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley](https://www.billboard.com/music/pop/miley-cyrus-christmas-billy-ray-cyrus-elizabeth-hurley-1236414223/) - Mon, 28 Dec 2026 23:11:44 +0000
+- [Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart](https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/) - Mon, 28 Dec 2026 22:56:47 +0000
+- [Billboard’s Music Industry Events Calendar](https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/) - Mon, 28 Dec 2026 22:55:00 +0000
+- [Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance](https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/) - Mon, 28 Dec 2026 22:49:33 +0000
+- [Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony](https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/) - Mon, 28 Dec 2026 22:01:21 +0000
+- [Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News](https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/) - Mon, 28 Dec 2026 20:50:35 +0000
+- [Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59](https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/) - Mon, 28 Dec 2026 20:48:08 +0000
+- [Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support](https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/) - Mon, 28 Dec 2026 20:42:44 +0000
+- [Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time](https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/) - Mon, 28 Dec 2026 20:05:13 +0000
+- [NFL Star CeeDee Lamb Shuts Down Rumors He’s Dating Kehlani](https://www.billboard.com/music/rb-hip-hop/ceedee-lamb-kehlani-dating-rumors-shut-down-1236413790/) - Mon, 28 Dec 2026 19:43:11 +0000
