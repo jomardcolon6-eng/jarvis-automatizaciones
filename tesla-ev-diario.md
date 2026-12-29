@@ -1,9 +1,23 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-28 23:47 UTC (10:15 AM AST)
+Actualizado: 2026-12-29 21:10 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027](https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/)
+  - Publicado: Tue, 29 Dec 2026 19:02:01 +0000
+- [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/)
+  - Publicado: Tue, 29 Dec 2026 19:00:00 +0000
+- [BMW may have a luxury EV hit on its hands, and the sales numbers back it up](https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/)
+  - Publicado: Tue, 29 Dec 2026 17:25:08 +0000
+- [Tesla bans Cybercab resale without its OK, but can buy it back anytime](https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/)
+  - Publicado: Tue, 29 Dec 2026 15:00:15 +0000
+- [Volkswagen brings back a familiar name for its new affordable EV with Rivian tech](https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/)
+  - Publicado: Tue, 29 Dec 2026 14:57:26 +0000
+- [NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla](https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/)
+  - Publicado: Tue, 29 Dec 2026 14:14:55 +0000
+- [Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce](https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/)
+  - Publicado: Tue, 29 Dec 2026 01:58:50 +0000
 - [The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?](https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/)
   - Publicado: Mon, 28 Dec 2026 22:19:11 +0000
 - [Chevy’s bigger electric SUV could be running out of time](https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/)
@@ -20,17 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Mon, 28 Dec 2026 17:36:16 +0000
 - [Tesla still doesn’t know how much compute self-driving needs](https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/)
   - Publicado: Mon, 28 Dec 2026 16:51:36 +0000
-- [Toyota reveals a closer look at the next Corolla [Video]](https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/)
-  - Publicado: Mon, 28 Dec 2026 15:39:29 +0000
-- [These were the absolute biggest e-bike news stories of the year](https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/)
-  - Publicado: Mon, 28 Dec 2026 15:26:59 +0000
-- [Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true](https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/)
-  - Publicado: Mon, 28 Dec 2026 15:00:05 +0000
-- [Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record](https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/)
-  - Publicado: Mon, 28 Dec 2026 14:14:48 +0000
-- [Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery](https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/)
-  - Publicado: Mon, 28 Dec 2026 13:50:22 +0000
-- [New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]](https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/)
-  - Publicado: Sun, 27 Dec 2026 21:53:35 +0000
-- [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/)
-  - Publicado: Sun, 27 Dec 2026 18:47:10 +0000
