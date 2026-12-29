@@ -1,7 +1,9 @@
-# Marketing y afiliados - 2026-12-28 20:05 AST
+# Marketing y afiliados - 2026-12-29 17:45 AST
 
 Fuente: https://blog.hubspot.com/marketing/rss.xml
 
+- [How audience segmentation improves campaign results](https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance)
+- [AI traffic attribution: How to measure what analytics miss](https://blog.hubspot.com/marketing/ai-traffic-attribution)
 - [How to build AI agents without coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
 - [7 email automation workflows to set up in HubSpot](https://blog.hubspot.com/marketing/email-automation-workflows)
 - [How campaign management improves marketing ROI](https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi)
@@ -15,5 +17,3 @@ Fuente: https://blog.hubspot.com/marketing/rss.xml
 - [How to prioritize your AEO recommendations without guessing](https://blog.hubspot.com/marketing/prioritize-aeo-recommendations)
 - [Custom AI agents: How to build, test, and deploy them](https://blog.hubspot.com/marketing/custom-ai-agents)
 - [Why AEO requires a holistic marketing approach](https://blog.hubspot.com/marketing/who-owns-aeo)
-- [LLM citation volatility: What it tells marketers](https://blog.hubspot.com/marketing/llm-citation-volatility)
-- [SMS marketing software compared: 9 tools for 2027](https://blog.hubspot.com/marketing/sms-marketing-software)
