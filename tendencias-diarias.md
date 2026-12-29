@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-28
+# Tendencias diarias - 2026-12-29
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-28 (UTC)
+Actualizado: 2026-12-29 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-28 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>julian quiñones</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREP7F3yDWyQBKjxqDKyMD-Y-LoYTSvxU31gZg5RmSeEC7JcBR-Gyiu6Iv1Fpc</ht:picture>
-			<ht:picture_source>Mediotiempo</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>¿Qué pasó con Julián Quiñones? Confirman fallecimiento de su esposa</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.mediotiempo.com/futbol/muere-ana-gabriela-esposa-del-futbolista-mexicano-julian-quinones</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREP7F3yDWyQBKjxqDKyMD-Y-LoYTSvxU31gZg5RmSeEC7JcBR-Gyiu6Iv1Fpc</ht:news_item_picture>
-				<ht:news_item_source>Mediotiempo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Fallece esposa de Julián Quiñones, confirma su club Al Qadsiah</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://abcnoticias.mx/deportes/2026/12/28/fallece-esposa-de-julian-quinones-confirma-su-club-al-qadsiah-299742.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFzgJdC6QA1rz7u8-qmRD6hUF_veUhowzzYJYauHqoBK2S0aAbQfmw2zpR9H4</ht:news_item_picture>
-				<ht:news_item_source>ABC Noticias</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Muere Ana Gabriela, esposa del futbolista mexicano Julián Quiñones</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.publimetro.com.mx/deportes/2026/12/28/muere-ana-gabriela-esposa-de-julian-quinones/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZxvhhiSkxsa8TZmxm9eYcMbyCxCVoERpzo849zf5wMqiVmQNAfhbImVunOqk</ht:news_item_picture>
-				<ht:news_item_source>Publimetro México</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>mn wild</title>
+			<title>everton vs man city</title>
 			<ht:approx_traffic>2000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvo_Pu_a0ebgP_HjsITZwdFrTxM8Jwtoi8AMSDA7aZslY2omPQ6wGORp-QNYU</ht:picture>
-			<ht:picture_source>NHL.com</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY</ht:picture>
+			<ht:picture_source>Sky Sports</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Rieger Lorenz with a Goal vs. Vegas Golden Knights</ht:news_item_title>
+				<ht:news_item_title>Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nhl.com/wild/video/rieger-lorenz-with-a-goal-vs-vegas-golden-knights-6410253735112</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvo_Pu_a0ebgP_HjsITZwdFrTxM8Jwtoi8AMSDA7aZslY2omPQ6wGORp-QNYU</ht:news_item_picture>
-				<ht:news_item_source>NHL.com</ht:news_item_source>
+				<ht:news_item_url>https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Rieger Lorenz To Play Against Vegas, Marcus Foligno A Game-Time Decision</ht:news_item_title>
+				<ht:news_item_title>Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/nhl/articles/rieger-lorenz-play-against-vegas-181440089.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9VvmFIiCybNPOManPnFT6UTblC2-FIrlnHhcmYIiZJU04UG7d5S3a7dvjwpE</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVZ4TYNkdp_KqeZQ80Uquruvku35QOVmyrds-W1u-89-6Tomalj23bW6rSDWY</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Live: Wild lead Golden Knights in rare matinee game thanks to Marcus Foligno goal</ht:news_item_title>
+				<ht:news_item_title>Everton vs Manchester City live updates: Latest team news as Donnarumma, Barry dropped for Premier League match</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWioEjVAc6aBEBBHUxTYpJEOOkZzRZ8Nj9lyWx6LT6Enl_CPZ9BntJwEigJVs</ht:news_item_picture>
-				<ht:news_item_source>Star Tribune</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>justin reid</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_dOaHKcDV9-eWnu_JfeqC0O9h0fZy40JB4-dLkPux_EE75gSQA7lITruIQxg</ht:picture>
-			<ht:picture_source>NBC Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Chiefs to sign Justin Reid to practice squad</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/chiefs-to-sign-justin-reid-to-practice-squad</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_dOaHKcDV9-eWnu_JfeqC0O9h0fZy40JB4-dLkPux_EE75gSQA7lITruIQxg</ht:news_item_picture>
-				<ht:news_item_source>NBC Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Chiefs Planning Justin Reid Reunion</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.profootballrumors.com/2026/12/chiefs-to-bring-back-s-justin-reid</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTeOLADTYa7oD_cAS5EtYdE-1RtpXxwkt8iB_BlWWk59gHImzVM014_cDKiHY</ht:news_item_picture>
-				<ht:news_item_source>ProFootballRumors.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Kansas City Chiefs Add 2x Super Bowl Champion to Team</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sportsnaut.com/nfl/kansas-city-chiefs-add-2x-super-bowl-champion-to-team</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOWyzFSIYuf2VH7foTE-eUR3WxAv55XzSUrDL4KYkS1zY_uVXsg-8hhNBzhWM</ht:news_item_picture>
-				<ht:news_item_source>Sportsnaut</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>trump homelessness program overhaul scotus</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZkM_9wf3KRFNHSvv7izCAyFtvkuyS3XhMXogMFs-VuE85PrarB37ZgPlc4w</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Trump Asks Supreme Court to Allow Changes to Homelessness Program</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZkM_9wf3KRFNHSvv7izCAyFtvkuyS3XhMXogMFs-VuE85PrarB37ZgPlc4w</ht:news_item_picture>
+				<ht:news_item_url>https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYxG4UNRd4NsT-pLKbEzG6ZyX1l9Nn4-XQVO3-mPfvlbe7j1fMMS4_RaEAVU</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Trump administration asks Supreme Court to lift block on homelessness program overhaul</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-8y3hQIhEt_7ADEA_OpTGN6OD8qZRVDDOQK4tTfTsKvza3WyxoMYcuoyamOU</ht:news_item_picture>
-				<ht:news_item_source>The Hill</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Trump administration asks Supreme Court to intervene in homelessness funding dispute</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsyL1etogJmZd0ohhcGnFpHERNByQd-hr3W9i0LVFfkPIwmhqjSH9McGwZdKM</ht:news_item_picture>
-				<ht:news_item_source>SCOTUSblog</ht:news_item_source>
-			</ht:news_item>
 		</item>
 		<item>
-			<title>national grid power outage</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-jH06QPFCKB-LF3JUmNHoDEEdpM9JSmDmUlO6wud0PqYPrEWxYMBYy-xm7-4</ht:picture>
-			<ht:picture_source>NBC Boston</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Live updates: New England faces another round of wild weather</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcboston.com/news/local/noreaster-boston-live-updates-east-coast-winter-storm-causes-power-outages-flooding-flight-delays/4069111/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-jH06QPFCKB-LF3JUmNHoDEEdpM9JSmDmUlO6wud0PqYPrEWxYMBYy-xm7-4</ht:news_item_picture>
-				<ht:news_item_source>NBC Boston</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Power outages climb in Mass. as nor’easter’s whipping winds topple trees, down wires</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.boston25news.com/news/local/power-outages-climb-mass-noreasters-whipping-winds-topple-trees-down-wires/XP4JX7WZ3ZG4PGRRNKSUJSQZLY/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDQBaXwjO2VPsRvs3M-vPb2Hzak93gfZcVGFCkakoTAanLppe1YP7pv6Z6pHE</ht:news_item_picture>
-				<ht:news_item_source>Boston 25 News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>New England braces for nor’easter to bring more rain, damaging winds just days after another powerful storm</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStc2QoxtnPpzWz8hwpQ9yFP9UQUNGnubL_k2PEsNRwssBmYYC7o1allBRoIZw</ht:news_item_picture>
-				<ht:news_item_source>The Boston Globe</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>air jordan 72 sp launch</title>
+			<title>princess charlotte christmas hair nod</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiG9vv92Z9GP1XqKmUNxsNW-rpP5npbiPqwanGPOfW__5Jwt9MUL9hs2NWwkg</ht:picture>
-			<ht:picture_source>Hypebeast</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMPyOf8XC6apH_JgiaZDGmHl8QXPVvVIjnGvGSmvA7OLaPhFb4cFiY47Zlo0</ht:picture>
+			<ht:picture_source>People.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side</ht:news_item_title>
+				<ht:news_item_title>Princess Charlotte’s Christmas Hairstyle Had a Hidden Tribute to Mom Kate Middleton</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiG9vv92Z9GP1XqKmUNxsNW-rpP5npbiPqwanGPOfW__5Jwt9MUL9hs2NWwkg</ht:news_item_picture>
-				<ht:news_item_source>Hypebeast</ht:news_item_source>
+				<ht:news_item_url>https://people.com/princess-charlotte-christmas-hairstyle-hidden-tribute-mom-kate-middleton-12427445</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMPyOf8XC6apH_JgiaZDGmHl8QXPVvVIjnGvGSmvA7OLaPhFb4cFiY47Zlo0</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Michael Jordan’s Original Air Jordan Is Getting a New ’70s-Inspired Update You Probably Didn’t See Coming</ht:news_item_title>
+				<ht:news_item_title>Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://wwd.com/footwear-news/sneaker-news/air-jordan-72-sp-release-date-ix1587-001-1239513743/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZETc1B_W4nhhP0qfi6qYuXMn7FyvKEpmnChisDcjGSy10h59CDwLwi_jPwoc</ht:news_item_picture>
+				<ht:news_item_url>https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRXd-ClsXHcyMPKxUktxPZjUty8l69evB5utNAe8pQBgLB6UvRGM47diT_s5o</ht:news_item_picture>
+				<ht:news_item_source>ELLE</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>How Kate Middleton&apos;s Fashion Influence Came Together in Princess Charlotte&apos;s Christmas 2026 Outfit</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://wwd.com/pop-culture/celebrity-news/princess-charlotte-chaterine-walker-coat-christmas-2026-1239513141/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLHr1DY4sX8ryLmHKui7e70f8innkTmhSeC1rUFYqEjH-0mDSn64_1LJGBfDg</ht:news_item_picture>
 				<ht:news_item_source>WWD</ht:news_item_source>
 			</ht:news_item>
+		</item>
+		<item>
+			<title>lakers news</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR0WyQ5s5s2g3KjvXC0vpgXI81v8qyRx_hoF3YBjp1M86ZJAx0oR3v_QcHGAQ</ht:picture>
+			<ht:picture_source>Yahoo Sports</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Air Jordan ’72 Debuts in Two Colorways For Spring 2027</ht:news_item_title>
+				<ht:news_item_title>How to watch the Rockets vs. Lakers game without cable</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sneakerbardetroit.com/air-jordan-72-release-date/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ0n7pbt9Nbt6AAF_CIo8C6SoFOaKuRNvFOPLrixCNrfozj1Um5-lz7s7haQw</ht:news_item_picture>
-				<ht:news_item_source>Sneaker Bar Detroit</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/nba/articles/watch-rockets-vs-lakers-game-190000132.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR0WyQ5s5s2g3KjvXC0vpgXI81v8qyRx_hoF3YBjp1M86ZJAx0oR3v_QcHGAQ</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Rockets poised to exploit Lakers&apos; defense</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nbcsports.com/watch/nba/houston-rockets-have-size-offensive-edge-against-los-angeles-lakers</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFg7TSKNDBv_SUD5YHDr7_Xq1DqDGFn2CncnHEsymOL5maSqirb2RfU6_LlPk</ht:news_item_picture>
+				<ht:news_item_source>NBC Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRELray_m6_AdPKg2FeoigRLjh22YDPSUqtppskxp80pbe__myaLV6Ysv2SFBI</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>kentucky women&apos;s basketball</title>
+			<title>harvard basketball</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo</ht:picture>
+			<ht:picture_source>Sportsgambler</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Harvard vs Bryant Prediction, Picks &amp; Odds | 29 Dec 2026</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/harvard-crimson-vs-bryant-bulldogs-prediction-odds-2026-12-29/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo</ht:news_item_picture>
+				<ht:news_item_source>Sportsgambler</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Harvard vs Bryant Prediction 12/29/2026 Today’s College Basketball Picks</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://pickdawgz.com/college-basketball-picks/harvard-vs-bryant-prediction-12-29-2026-todays-college-basketball-picks/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoe3gKHwJztuoaqK57uJz2jvgRBe8XZrA5HThSNtYFizRpDKAt0oKMFLErJA</ht:news_item_picture>
+				<ht:news_item_source>PickDawgz</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Bryant vs. Harvard Preview: Crimson Seek to End Six-Game Losing Streak on Road</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://athlonsports.com/college-basketball/harvard-crimson-at-bryant-bulldogs-ncaab-prediction-picks-odds-dec29-2026</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3q9s7mHkWlGQDW1OE7SOksy5lqdifz4bn1Lt5NLD49jXoEOIyS6hbepDqik0</ht:news_item_picture>
+				<ht:news_item_source>Athlon Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>watford vs wolves</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKkK4W7weemzBTbM7nRHfvcOo1SIpXzJu75cH17OME9QILbPG3P7VUmsbMKi0</ht:picture>
-			<ht:picture_source>UKAthletics</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Big Blue Preview: No. 5/5 Kentucky Plays Host to Kent State on Monday at 3 p.m. ET</ht:news_item_title>
+				<ht:news_item_title>Watford vs Wolverhampton Wanderers: Championship stats &amp; head-to-head</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ukathletics.com/news/2026/12/27/big-blue-preview-no-5-5-kentucky-plays-host-to-kent-state-on-monday-at-3-p-m-et/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKkK4W7weemzBTbM7nRHfvcOo1SIpXzJu75cH17OME9QILbPG3P7VUmsbMKi0</ht:news_item_picture>
-				<ht:news_item_source>UKAthletics</ht:news_item_source>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/cwnvvjnj10lqt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>KSR GAMEDAY: A Monday Basketball Doubleheader in Lexington</ht:news_item_title>
+				<ht:news_item_title>Preview: Watford vs Wolverhampton Wanderers - prediction, team news, lineups</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.on3.com/teams/kentucky-wildcats/news/ksr-gameday-a-monday-basketball-doubleheader-in-lexington/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS21eP3m6kcyDWLhbnoyfs_sSL_Sb--7R4T-55bNBn6eOXM-o26ChFi-GQuY_s</ht:news_item_picture>
-				<ht:news_item_source>On3</ht:news_item_source>
+				<ht:news_item_url>https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmEiJ6zBgUpLlTiHc_HKYfs0DwvduZUWFdi_9in1KzRW1fnsW7BUNwBuqnISU</ht:news_item_picture>
+				<ht:news_item_source>Sports Mole</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Where to watch, how to follow Kentucky’s women’s basketball game vs. Kent State</ht:news_item_title>
+				<ht:news_item_title>Tripp: There&apos;s no point in dwelling on Swans draw</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.kentucky.com/sports/spt-columns-blogs/mark-story/article318674848.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsf8ihlKk_bjRFtK-ZJ82--Zn_M4yJWAyGIZevYC54ugVvkX6c_f56CHslWSw</ht:news_item_picture>
-				<ht:news_item_source>Lexington Herald Leader</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>fc porto</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT839JpUJ8MozP-Stu-_sLjRsJN0lDRDC-RzO4u6EIhUk-S9WQTM8F8m4mtAOk</ht:picture>
-			<ht:picture_source>Record</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Ouça o relato do FC Porto-Nacional na CM Rádio</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.record.pt/multimedia/videos/detalhe/ouca-o-relato-do-fc-porto-nacional-na-cm-radio?ref=Autores_Ultimas</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT839JpUJ8MozP-Stu-_sLjRsJN0lDRDC-RzO4u6EIhUk-S9WQTM8F8m4mtAOk</ht:news_item_picture>
-				<ht:news_item_source>Record</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>William Gomes e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sapo.pt/artigo/william-gomes-e-a-rececao-ao-nacional-tratamos-todos-os-jogos-como-uma-final-e-vamos-entrar-para-ganhar-6b32c474a27590ca0e207af6</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSavRGhJ9CqK4_aDv_mFuOrGkFMj0WAqJ34ekhmOe3vl6sW0E-XjVDSwLJHAI4</ht:news_item_picture>
-				<ht:news_item_source>SAPO Mag</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Samu de pé a ferver inaugura marcador no Dragão (vídeo)</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.abola.pt/noticias/samu-de-pe-a-ferver-inaugura-marcador-no-dragao-video-2026122821274769167</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt277gD4kXoE5Ker6WOo3Vj8n8EAPDBYkTDDwkFad3YQbMPGCsTBnQIy7o-fs</ht:news_item_picture>
-				<ht:news_item_source>A Bola</ht:news_item_source>
+				<ht:news_item_url>https://www.magzter.com/stories/newspaper/Birmingham-Mail/TRIPP-THERES-NO-POINT-IN-DWELLING-ON-SWANS-DRAW</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY7c9et-BM09M_UyY9wjL3ivBSqfX_wH2oUiyBQU5THSmgPmzO1xWt_1BwFhg</ht:news_item_picture>
+				<ht:news_item_source>Magzter</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>duke vs arizona</title>
-			<ht:approx_traffic>20000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThM-EjtQcdsDcrzztlrn5P-izqreTehgS2ZLSRSMD-LMpt8ccEnr938s3bR58</ht:picture>
-			<ht:picture_source>247Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Holiday Bowl notebook | Duke turns to Mahan, expects Sheppard and prepares for Fifita</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://247sports.com/college/duke/article/duke-football-manny-diaz-on-dan-mahan-nate-sheppard-ahead-of-holiday-bowl-294897942/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThM-EjtQcdsDcrzztlrn5P-izqreTehgS2ZLSRSMD-LMpt8ccEnr938s3bR58</ht:news_item_picture>
-				<ht:news_item_source>247Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Duke vs Arizona Prediction, Top Picks, Odds &amp; Best Bets Today: College Football Holiday Bowl</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.covers.com/ncaaf/duke-vs-arizona-prediction-picks-odds-best-bets-tonight-dec-28-2026</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdKx_D3NIIEhbTa8RpkOfHUsmGGIq2MdlxxnJ-dduM7Ac47O4HsZOZWgDBo2o</ht:news_item_picture>
-				<ht:news_item_source>Covers.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘It’ll be really stupid’: The Onion promises memorable Arizona-Duke Holiday Bowl</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://arizonasports.com/haboob-blog/the-onion-holiday-bowl-arizona-duke</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2WZmhTVDqje9KIwWiJLi4O4QUvSfwayCB2E2xzqfZpNFyWBSwxlXwwRhXx48</ht:news_item_picture>
-				<ht:news_item_source>Arizona Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>stock market index</title>
+			<title>texas a&amp;m-cc vs houston</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 13:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-mOrefKvX4mk3xx1q7Iotjq2JAForCzmwmJ17lJYhTCkw-iBcIqN8gEAYiEA</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEUbxShOgXi30z-xgQbDYMYej3nwsdyaiBopbTd-P2gkw2U3XyDaX5tdEAicA</ht:picture>
+			<ht:picture_source>Sportsgambler</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Santa Claus rally: When does it happen, and should investors trade on it?</ht:news_item_title>
+				<ht:news_item_title>Texas A&amp;M–Corpus Christi vs Houston Prediction, Picks &amp; Odds | 29 Dec 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/personal-finance/investing/article/santa-claus-rally-when-does-it-happen-and-should-investors-trade-on-it-141513715.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-mOrefKvX4mk3xx1q7Iotjq2JAForCzmwmJ17lJYhTCkw-iBcIqN8gEAYiEA</ht:news_item_picture>
+				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/texas-a-m-corpus-christi-islanders-vs-houston-cougars-prediction-odds-2026-12-29/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEUbxShOgXi30z-xgQbDYMYej3nwsdyaiBopbTd-P2gkw2U3XyDaX5tdEAicA</ht:news_item_picture>
+				<ht:news_item_source>Sportsgambler</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>No. 3 Houston Cougars basketball vs. Texas A&amp;M-Corpus Christi: How to watch, what to know</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/mens-college-basketball/articles/no-3-houston-cougars-basketball-120000010.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLzIqPTAFdy5DZb0ssIps-8S3aC-VRvnigWB4I2GEzrcFj-8kgOFMu4Bu4RC4</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>McCarty and No. 3 Houston host Texas A&amp;M-CC</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.foxsports.com/articles/cbk/mccarty-and-no-3-houston-host-texas-amcc</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk</ht:news_item_picture>
+				<ht:news_item_source>FOX Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jamie dimon</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWQR4c5G2uODZPxo6B5MWso3Y-LRtP8zgBPkXHe6O8qGfCwilFQr6K7n5ro5M</ht:picture>
+			<ht:picture_source>TheStreet</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>JPMorgan CEO Jamie Dimon sends timely advice to American workers</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.thestreet.com/employment/jpmorgan-ceo-jamie-dimon-advice-on-ai-american-workers</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWQR4c5G2uODZPxo6B5MWso3Y-LRtP8zgBPkXHe6O8qGfCwilFQr6K7n5ro5M</ht:news_item_picture>
+				<ht:news_item_source>TheStreet</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-own-stupid-080200662.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSOuODLdMzmu4Xg5QbB1HC02zX231xtsVCCVfc6l-_rh6vCIvRw5EFCx4DHdU</ht:news_item_picture>
 				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>WEEKLY WEBCAST: Rooting For Santa, But Worrying About 2027</ht:news_item_title>
+				<ht:news_item_title>Jamie Dimon says ‘our own stupid policies’ are why you can’t afford a home and reveals a fix</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yardeniquicktakes.com/weekly-webcast-on-nvidia-financials-ibms-quantum-opportunity/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzo6pno4yzQgBUgmO22S6z-xzzjQmptcodXbKCqAI79ycJDzrwyWf_Z0wcu60</ht:news_item_picture>
-				<ht:news_item_source>Yardeni QuickTakes</ht:news_item_source>
+				<ht:news_item_url>https://www.aol.com/articles/jamie-dimon-says-own-stupid-200700000.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaAFC9qw-nP0JRGC17lXrLlwqSU8mmU9K-kMYbg7RsuRmFpux7ChQ7iA6-Bc</ht:news_item_picture>
+				<ht:news_item_source>AOL.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>the rookie</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 11:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU</ht:picture>
+			<ht:picture_source>Deadline</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>&apos;The Rookie: North&apos;s Jay Ellis Talks Playing Black Cop On TV In 2027 &amp; More</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU</ht:news_item_picture>
+				<ht:news_item_source>Deadline</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>What is a Santa rally and why does it happen?</ht:news_item_title>
+				<ht:news_item_title>‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqmqPeY3Gw0JESlbqbf-Pa9TFmCjDpK0FYUNunJ0-TzXRA9OUnwOszi8Yqvrk</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
+				<ht:news_item_url>https://collider.com/the-rookie-season-9-rookie-north-crossover-chenford/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_zpWG8nn5ma0LELy8g-VXtN9viJqLbA1o6iacUTgw0iqPMiDcnESEtKQcjc</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfg1M1ROCONMmKmNVwC8E3LEcI0BTj7DdVvk_sxvnxGFWdOUdJAukkmGgyaCg</ht:news_item_picture>
+				<ht:news_item_source>Entertainment Weekly</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>jakarta</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 11:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c</ht:picture>
+			<ht:picture_source>BroadwayWorld</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>WONDER BALLET SERIES: TRIBUTE TO TCHAIKOVSKY Will Be Staged in Jakarta in January 2027</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.broadwayworld.com/indonesia/article/WONDER-BALLET-SERIES-TRIBUTE-TO-TCHAIKOVSKY-Will-Be-Staged-in-Jakarta-in-January-2027-20261229</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c</ht:news_item_picture>
+				<ht:news_item_source>BroadwayWorld</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Indonesia secures 70 radio frequencies for BTS Jakarta concert</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8jZScicsCXl9-YiIIQONlF8zyEyXYQ3hgq6S9a8-PP9np5fwZkDdr-8qR9DU</ht:news_item_picture>
+				<ht:news_item_source>ANTARA News</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Licensable picture: BTS World Tour ARIRANG Concludes in Jakarta</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.reutersconnect.com/item/bts-world-tour-arirang-concludes-in-jakarta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWDcySlE</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjqiUwe5Mjedc3ywtGF6oaczTBma4bY2JAKRTJDu4kT7tdArADRVs19xVXnrQ</ht:news_item_picture>
+				<ht:news_item_source>Reuters Connect</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>steph curry</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 10:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Warriors&apos; Stephen Curry day-to-day with right knee bone bruise</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Warriors catch break: Stephen Curry listed as day-to-day with knee bone bruise, should return soon</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/nba/articles/warriors-catch-break-stephen-curry-174936565.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-5pigM6_SL27DXbGxhEFju7ensz7C98tml8-qf0rPrh7EUlQd0F7Z7IDl7ok</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Fantastic Finish: Warriors deliver in final minute, poaching victory vs. Timberwolves</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nba.com/watch/video/fantastic-finish-yaxel-lendeborg-comes-in-clutch-vs-timberwolves</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTdrZPgytdKlnf6acsga0fzr5YV_vEnUJys6Oa7KbOMUXn6UGrUMDFOgGaKc</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
