@@ -1,14 +1,14 @@
-# Música nueva - 2026-12-28
+# Música nueva - 2026-12-29
 
 Fuente: https://www.billboard.com/feed/
 
-- [Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance](https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/) - Mon, 28 Dec 2026 22:49:33 +0000
-- [Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony](https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/) - Mon, 28 Dec 2026 22:01:21 +0000
-- [Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News](https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/) - Mon, 28 Dec 2026 20:50:35 +0000
-- [Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59](https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/) - Mon, 28 Dec 2026 20:48:08 +0000
-- [Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support](https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/) - Mon, 28 Dec 2026 20:42:44 +0000
-- [Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time](https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/) - Mon, 28 Dec 2026 20:05:13 +0000
-- [NFL Star CeeDee Lamb Shuts Down Rumors He’s Dating Kehlani](https://www.billboard.com/music/rb-hip-hop/ceedee-lamb-kehlani-dating-rumors-shut-down-1236413790/) - Mon, 28 Dec 2026 19:43:11 +0000
-- [The Best Rap Verses of 2026: Staff Picks](https://www.billboard.com/lists/best-rap-verses-2026/) - Mon, 28 Dec 2026 19:32:20 +0000
-- [Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits](https://www.billboard.com/music/chart-beat/wham-last-christmas-record-week-holiday-hits-global-charts-1236413952/) - Mon, 28 Dec 2026 19:13:55 +0000
-- [Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’](https://www.billboard.com/music/pop/ethel-cain-slams-lana-del-rey-rumored-all-about-ethel-diss-1236413894/) - Mon, 28 Dec 2026 18:50:06 +0000
+- [Soulja Boy Arrested on Felony Drug Charges in Georgia](https://www.billboard.com/music/rb-hip-hop/soulja-boy-arrested-charges-1236413784/) - Tue, 29 Dec 2026 19:47:44 +0000
+- [Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’](https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/) - Tue, 29 Dec 2026 18:13:53 +0000
+- [Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’](https://www.billboard.com/music/music-news/travis-barker-wishes-daughter-alabama-happy-21st-birthday-1236414499/) - Tue, 29 Dec 2026 18:05:32 +0000
+- [The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More](https://www.billboard.com/lists/songs-most-weeks-number-1-hot-songs-charts/) - Tue, 29 Dec 2026 17:48:37 +0000
+- [Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66](https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/) - Tue, 29 Dec 2026 17:22:42 +0000
+- [Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial](https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/) - Tue, 29 Dec 2026 16:48:25 +0000
+- [Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts](https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/) - Tue, 29 Dec 2026 15:42:56 +0000
+- [All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More](https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/) - Tue, 29 Dec 2026 15:42:38 +0000
+- [Here’s the Top-Grossing Film for Each Year From 1977 to 2026](https://www.billboard.com/lists/top-grossing-films-each-year/) - Tue, 29 Dec 2026 15:20:14 +0000
+- [Frankie Valli’s Brother Bobby Recalls Final Moments With Four Seasons Singer: ‘He Was Really Suffering’](https://www.billboard.com/music/pop/frankie-valli-brother-bobby-final-moments-4-seasons-singer-1236414338/) - Tue, 29 Dec 2026 14:13:12 +0000
