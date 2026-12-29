@@ -1,9 +1,25 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-27 20:40 UTC (12:15 PM AST)
+Actualizado: 2026-12-29 00:37 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [How many credit cards should you have?](https://thepointsguy.com/credit-cards/how-many-credit-cards-should-you-have/)
+  - Publicado: 2026-12-28T19:00:22.000Z
+- [Nor'easter snarls holiday air travel, disrupts more than 6,600 flights](https://thepointsguy.com/news/airline-cancelations-delays-winter-week-flights/)
+  - Publicado: 2026-12-28T17:09:20.000Z
+- [13 great European destinations to visit in winter](https://thepointsguy.com/travel/great-european-winter-destinations/)
+  - Publicado: 2026-12-28T17:00:54.603Z
+- [Skip the lounge: The best dinosaur displays at US airports](https://thepointsguy.com/news/dinosaurs-us-airports/)
+  - Publicado: 2026-12-28T16:00:30.932Z
+- [Chase Sapphire Reserve for Business review: A record-high bonus worth $4,200 is ending soon](https://thepointsguy.com/credit-cards/reviews/chase-sapphire-reserve-for-business-review/)
+  - Publicado: 2026-12-28T15:01:04.816Z
+- [Bilt Rent Day (Jan. 1): Last chance for double points and New Year’s Eve events](https://thepointsguy.com/news/bilt-rent-day-promo/)
+  - Publicado: 2026-12-28T14:00:07.000Z
+- [A getaway to historic Santa Fe is a creative adventure with a spicy kick](https://thepointsguy.com/travel/a-getaway-to-historic-santa-fe/)
+  - Publicado: 2026-12-28T12:30:49.000Z
+- [Delta sits out latest wave of airline loyalty shakeups, supersizes first-class cabins](https://thepointsguy.com/news/delta-sits-out-loyalty-shakeups-plans-bigger-first-class/)
+  - Publicado: 2026-12-28T12:01:07.928Z
 - [Higher annual fees, more spending requirements and beyond: TPG's 2027 credit card predictions](https://thepointsguy.com/credit-cards/tpg-predicts-2027-trends/)
   - Publicado: 2026-12-27T19:01:03.638Z
 - [How to keep your points and miles from expiring](https://thepointsguy.com/loyalty-programs/keep-points-and-miles-from-expiring/)
@@ -18,19 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-26T20:00:55.945Z
 - [Japan's newest luxury hotel has mountain hot springs and incredible sushi](https://thepointsguy.com/hotel/reviews/hotel-the-mitsui-hakone-luxury-collection/)
   - Publicado: 2026-12-26T18:01:14.265Z
-- [The 5 best airline credit cards with annual fees of $150 or less](https://thepointsguy.com/credit-cards/best-airline-credit-cards-with-annual-fees-150-or-less/)
-  - Publicado: 2026-12-26T16:00:55.027Z
-- [Guide to Fetch: How this program earns me even more points on my grocery trips](https://thepointsguy.com/loyalty-programs/fetch-app-turn-receipts-into-rewards/)
-  - Publicado: 2026-12-26T15:00:48.310Z
-- [Home sweet home in Rome: A review of Hotel Urbana, a Tribute Portfolio Hotel](https://thepointsguy.com/hotel/reviews/hotel-urbana-tribute-portfolio/)
-  - Publicado: 2026-12-26T14:01:23.653Z
-- [Brian Kelly's wallet: How I turn online ads into premium flights with the Sapphire Reserve for Business](https://thepointsguy.com/credit-cards/brian-kelly-wallet-chase-sapphire-reserve-for-business-worth-it/)
-  - Publicado: 2026-12-26T12:00:54.896Z
-- [Getting started with points, miles and credit cards to travel](https://thepointsguy.com/credit-cards/getting-started-points-miles/)
-  - Publicado: 2026-12-25T18:00:37.760Z
-- [A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
-  - Publicado: 2026-12-25T15:01:14.375Z
-- [I stopped maximizing hotel free nights and found more value](https://thepointsguy.com/credit-cards/i-stopped-maximizing-hotel-free-nights-and-found-more-value/)
-  - Publicado: 2026-12-24T21:00:16.000Z
-- [The best time to apply for these popular American Express cards based on offer history](https://thepointsguy.com/credit-cards/american-express-best-welcome-offers/)
-  - Publicado: 2026-12-24T19:00:55.000Z
