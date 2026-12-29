@@ -1,7 +1,15 @@
-# Aprender cine - 2026-12-28 19:40 AST
+# Aprender cine - 2026-12-29 17:04 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown](https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown)
+- [350 Famous Movie Quotes Everyone Should Know](https://nofilmschool.com/movie-quotes-everyone-should-know)
+- [How to Write Action Lines That Don't Slow Your Script Down](https://nofilmschool.com/action-beats-screenwriting)
+- [Classic Movies That Went Wildly Overbudget](https://nofilmschool.com/classic-overbudget-movies)
+- [Film Quote of the Day: The Line That Sank 'Madame Web' Isn't Even In The Movie](https://nofilmschool.com/film-quote-of-the-day-madame-web)
+- [9 Essential Horror Films of 1981](https://nofilmschool.com/essential-horror-films-of-1981)
+- [These Apple Mac Studio with M4 Max Models are On Sale and Going Fast](https://nofilmschool.com/apple-mac-studio-with-m4-max-deal)
+- [Bring Swirly Bokeh to All Your Shots With This 7Artisans Floral Bloom 3-Lens Kit](https://nofilmschool.com/7artisans-floral-bloom-t2-9-3-lens-kit)
 - [The Glossary of Architectural & Spatial Terms for Screenwriters](https://nofilmschool.com/architectural-spatial-terms-for-screenwriting)
 - [How a Simple Prop Can Make Your Screenplay More Dynamic](https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic)
 - [What Is Spielberg Face?](https://nofilmschool.com/spielberg-face)
@@ -14,11 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [When an '80s Horror Icon Celebrated a Bloody and Queer Christmas](https://nofilmschool.com/chucky-christmas-horror-episode)
 - [Who Has Directed the Most Christmas Classics?](https://nofilmschool.com/directors-most-christmas-movies)
 - [100 Ideas for Movies About Santa Claus](https://nofilmschool.com/ideas-for-movies-about-santa)
-- [DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story'](https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy)
-- [Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update](https://nofilmschool.com/krotos-studio-update-3-2-3)
-- [10 Christmas Horror Movies To Watch This Year](https://nofilmschool.com/10-christmas-horror-movies)
-- [The Best Performances That Missed Out on an Oscar Nomination](https://nofilmschool.com/best-performances-without-an-oscar-nomination)
-- [Adobe’s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features](https://nofilmschool.com/adobe-camera-raw-update-19-1)
-- [NANLITE Adds a Helpful Phone Clip to This Lil’ LED Mini Pocket Light](https://nofilmschool.com/nanlite-pico-led-mini)
-- [Hiding Exposition Inside Conflict](https://nofilmschool.com/hiding-exposition-inside-conflict)
-- ['It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise](https://nofilmschool.com/frank-capra-wonderful-life-structure)
