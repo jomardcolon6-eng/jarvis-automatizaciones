@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-29 00:13 UTC (11:15 AM AST)
+Actualizado: 2026-12-29 21:50 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [This Is a Bigger Risk to the Housing Market Than We Realize](https://www.biggerpockets.com/blog/on-the-market-490)
+  - Publicado: Tue, 29 Dec 2026 12:00:50 +0000
+- [She Started Investing in Her 50s, Now She’s Retired with 4 Rentals!](https://www.biggerpockets.com/blog/rookie-815)
+  - Publicado: Mon, 28 Dec 2026 12:00:56 +0000
 - [Making $10,000/Month Cash Flow from 5 Rental Properties in Just 5 Years](https://www.biggerpockets.com/blog/real-estate-1375)
   - Publicado: Mon, 28 Dec 2026 12:00:39 +0000
 - [The Lazy Investor’s Guide to Finding Rental Properties](https://www.biggerpockets.com/blog/rookie-814)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 18 Dec 2026 14:19:20 +0000
 - [Deal Diary: How Conner Kinney Used Seller Financing to Buy 68 Units by Age 23](https://www.biggerpockets.com/blog/deal-diary-conner-kinney)
   - Publicado: Fri, 18 Dec 2026 14:17:26 +0000
-- [Home Prices Finally Catch Up to Reality | Dec. 2026 Housing Market Update](https://www.biggerpockets.com/blog/real-estate-1371)
-  - Publicado: Fri, 18 Dec 2026 12:00:30 +0000
-- [Live in It Now, Rent It Later? A Rookie’s First-Rental Plan (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-811)
-  - Publicado: Fri, 18 Dec 2026 12:00:09 +0000
