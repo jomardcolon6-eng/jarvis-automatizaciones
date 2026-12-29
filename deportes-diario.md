@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-28
+# Deportes diario - 2026-12-29
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Colts' Charvarius Ward plans to play in '27 a year after considering retirement](https://www.espn.com/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027) - 2026-12-28T21:12:56Z
-- [Raiders starting center Tyler Linderbaum needs season-ending bicep surgery](https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery) - 2026-12-28T20:56:32Z
-- [Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?](https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland) - 2026-12-28T20:53:57Z
-- [Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings](https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad) - 2026-12-28T20:52:42Z
-- [Ipswich in advance talks with Carlos Corberan over head coach role - reports](https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town) - 2026-12-28T20:48:15Z
-- [New York Jets head coach Aaron Glenn makes waves with replay flag toss technique](https://www.espn.com/nfl/story/_/id/50902933/aaron-glenn-new-york-jets-challenge-flag-toss-viral) - 2026-12-28T20:43:34Z
-- [Sources: Nuggets granting veteran DeMar DeRozan his release](https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release) - 2026-12-28T20:20:47Z
-- [Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales](https://www.espn.com/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury) - 2026-12-28T20:03:24Z
-- [Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back](https://www.espn.com/fantasy/basketball/story/_/id/50902209/fantasy-basketball-risers-fallers-keep-cut-add-today) - 2026-12-28T19:53:44Z
-- [NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals) - 2026-12-28T19:33:03Z
-- [Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101](https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101) - 2026-12-28T19:29:43Z
-- [Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?](https://www.espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-28T18:58:19Z
-- [Fantasy hockey pickups: Check your league for Eberle, Stenberg ahead of busy week](https://www.espn.com/fantasy/hockey/story/_/id/50901677/fantasy-hockey-picks-forwards-defense-goalies-streamers) - 2026-12-28T17:30:10Z
-- [Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79](https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79) - 2026-12-28T16:23:00Z
-- [Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals](https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks) - 2026-12-28T15:43:59Z
+- [Man United relegation tracker: How close are they to going down?](https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league) - 2026-12-29T18:25:21Z
+- [Lions safety Branch 'doing good' after collision vs. Giants](https://www.espn.com/nfl/story/_/id/50910974/lions-safety-branch-doing-good-collision-vs-giants) - 2026-12-29T18:15:31Z
+- [Blazers' Damian Lillard to return after missing time due to blood clot concern](https://www.espn.com/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play) - 2026-12-29T18:08:51Z
+- [NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions](https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17) - 2026-12-29T18:07:57Z
+- [Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists](https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists) - 2026-12-29T17:47:57Z
+- [Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run](https://www.espn.com/fantasy/basketball/story/_/id/50910736/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-29T17:43:22Z
+- [Andoni Iraola still unsure of availability of key players for Aston Villa clash](https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries) - 2026-12-29T17:34:12Z
+- [Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more](https://www.espn.com/fantasy/basketball/story/_/id/50910604/fantasy-basketball-trends-nba-2026-2027) - 2026-12-29T17:30:21Z
+- [Fantasy football flex and superflex rankings for Week 17](https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te) - 2026-12-29T17:29:40Z
+- [Can the Giants stay afloat with J.J. McCarthy injured?](https://www.espn.com/video/clip/_/id/50910766/can-giants-stay-afloat-jj-mccarthy-injured) - 2026-12-29T17:20:37Z
+- [The cities in which I've loved you](https://www.espn.com/mlb/story/_/id/50900547/ufo-field-dreams-notre-dame-piedmont-missouri) - 2026-12-29T15:26:27Z
+- [Transfer rumors, news: Man United unlikely to sign striker Mateta](https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace) - 2026-12-29T14:57:44Z
+- [2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances](https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks) - 2026-12-29T14:29:35Z
+- [Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line](https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line) - 2026-12-29T14:17:05Z
+- [Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight](https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training) - 2026-12-29T14:01:32Z
