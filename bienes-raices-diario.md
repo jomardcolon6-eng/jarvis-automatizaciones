@@ -1,9 +1,15 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-27 19:50 UTC (11:15 AM AST)
+Actualizado: 2026-12-29 00:13 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Making $10,000/Month Cash Flow from 5 Rental Properties in Just 5 Years](https://www.biggerpockets.com/blog/real-estate-1375)
+  - Publicado: Mon, 28 Dec 2026 12:00:39 +0000
+- [The Lazy Investor’s Guide to Finding Rental Properties](https://www.biggerpockets.com/blog/rookie-814)
+  - Publicado: Fri, 25 Dec 2026 12:00:37 +0000
+- [The American Economy Enters Its “Lost Decade”](https://www.biggerpockets.com/blog/real-estate-1374)
+  - Publicado: Fri, 25 Dec 2026 12:00:35 +0000
 - [The “Lost Decade” Has Already Begun](https://www.biggerpockets.com/blog/on-the-market-489)
   - Publicado: Thu, 24 Dec 2026 12:00:33 +0000
 - [I Bought 6 Rentals, It Was “Enough,” So I Retired](https://www.biggerpockets.com/blog/real-estate-1373)
@@ -28,9 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Fri, 18 Dec 2026 12:00:30 +0000
 - [Live in It Now, Rent It Later? A Rookie’s First-Rental Plan (Rookie Reply)](https://www.biggerpockets.com/blog/rookie-811)
   - Publicado: Fri, 18 Dec 2026 12:00:09 +0000
-- [The Fed Was Right to Raise Rates.](https://www.biggerpockets.com/blog/on-the-market-487)
-  - Publicado: Thu, 17 Dec 2026 12:00:22 +0000
-- [7 Things I’m Done Doing as a Landlord in 2027 (The First One Cost Me $2,460)](https://www.biggerpockets.com/blog/landlord-mistakes-to-quit)
-  - Publicado: Wed, 16 Dec 2026 17:55:06 +0000
-- [Does a Duplex Beat a Single-Family Rental in 2027?](https://www.biggerpockets.com/blog/real-estate-1370)
-  - Publicado: Wed, 16 Dec 2026 12:00:44 +0000
