@@ -1,9 +1,11 @@
 # Finanzas personales
 
-Actualizado: 2026-12-28 21:39 UTC (7:30 AM AST)
+Actualizado: 2026-12-29 19:01 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
+- [5 Ways Amex Corporate™ Can Help Companies Better Handle Spending](https://www.nerdwallet.com/business/credit-cards/learn/amex-corporate-sponsored)
+  - Publicado: Tue, 29 Dec 2026 17:00:12 +0000
 - [3 Travel Trends to Watch in 2027](https://www.nerdwallet.com/travel/learn/travel-trends-2027)
   - Publicado: Mon, 28 Dec 2026 16:00:02 +0000
 - [The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners](https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored)
@@ -22,5 +24,3 @@ Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
   - Publicado: Mon, 21 Dec 2026 14:51:05 +0000
 - [Mortgage Rates Today,  Friday, December 18: Solidly Above 7%](https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026)
   - Publicado: Fri, 18 Dec 2026 13:42:46 +0000
-- [Another year, another weird economy. Let’s unpack.](https://www.nerdwallet.com/finance/news/2026-economy)
-  - Publicado: Thu, 17 Dec 2026 22:32:49 +0000
