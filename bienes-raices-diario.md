@@ -1,9 +1,13 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-29 21:50 UTC (11:15 AM AST)
+Actualizado: 2026-12-30 21:27 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [Morgan Housel: This Simple “System” Makes You Wealthy](https://www.biggerpockets.com/blog/real-estate-1376)
+  - Publicado: Wed, 30 Dec 2026 12:00:53 +0000
+- [The Easiest Way to Buy 10 Rentals (Stack Method)](https://www.biggerpockets.com/blog/rookie-816)
+  - Publicado: Wed, 30 Dec 2026 12:00:40 +0000
 - [This Is a Bigger Risk to the Housing Market Than We Realize](https://www.biggerpockets.com/blog/on-the-market-490)
   - Publicado: Tue, 29 Dec 2026 12:00:50 +0000
 - [She Started Investing in Her 50s, Now She’s Retired with 4 Rentals!](https://www.biggerpockets.com/blog/rookie-815)
@@ -30,7 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 21 Dec 2026 12:00:41 +0000
 - [From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)](https://www.biggerpockets.com/blog/rookie-812)
   - Publicado: Mon, 21 Dec 2026 12:00:18 +0000
-- [How to Become a Real Estate Developer Without Moving to Memphis](https://www.biggerpockets.com/blog/how-to-become-a-real-estate-developer)
-  - Publicado: Fri, 18 Dec 2026 14:19:20 +0000
-- [Deal Diary: How Conner Kinney Used Seller Financing to Buy 68 Units by Age 23](https://www.biggerpockets.com/blog/deal-diary-conner-kinney)
-  - Publicado: Fri, 18 Dec 2026 14:17:26 +0000
