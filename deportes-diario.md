@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-29
+# Deportes diario - 2026-12-30
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Man United relegation tracker: How close are they to going down?](https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league) - 2026-12-29T18:25:21Z
-- [Lions safety Branch 'doing good' after collision vs. Giants](https://www.espn.com/nfl/story/_/id/50910974/lions-safety-branch-doing-good-collision-vs-giants) - 2026-12-29T18:15:31Z
-- [Blazers' Damian Lillard to return after missing time due to blood clot concern](https://www.espn.com/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play) - 2026-12-29T18:08:51Z
-- [NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions](https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17) - 2026-12-29T18:07:57Z
-- [Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists](https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists) - 2026-12-29T17:47:57Z
-- [Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run](https://www.espn.com/fantasy/basketball/story/_/id/50910736/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-29T17:43:22Z
-- [Andoni Iraola still unsure of availability of key players for Aston Villa clash](https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries) - 2026-12-29T17:34:12Z
-- [Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more](https://www.espn.com/fantasy/basketball/story/_/id/50910604/fantasy-basketball-trends-nba-2026-2027) - 2026-12-29T17:30:21Z
-- [Fantasy football flex and superflex rankings for Week 17](https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te) - 2026-12-29T17:29:40Z
-- [Can the Giants stay afloat with J.J. McCarthy injured?](https://www.espn.com/video/clip/_/id/50910766/can-giants-stay-afloat-jj-mccarthy-injured) - 2026-12-29T17:20:37Z
-- [The cities in which I've loved you](https://www.espn.com/mlb/story/_/id/50900547/ufo-field-dreams-notre-dame-piedmont-missouri) - 2026-12-29T15:26:27Z
-- [Transfer rumors, news: Man United unlikely to sign striker Mateta](https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace) - 2026-12-29T14:57:44Z
-- [2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances](https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks) - 2026-12-29T14:29:35Z
-- [Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line](https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line) - 2026-12-29T14:17:05Z
-- [Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight](https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training) - 2026-12-29T14:01:32Z
+- [Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch](https://www.espn.com/nba/story/_/id/50920834/sacramento-kings-spongebob-squarepants-spongebo) - 2026-12-30T18:02:13Z
+- [ESPN ScoutCenter: Chelsea midfield targets for January transfer window](https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window) - 2026-12-30T17:32:55Z
+- [Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday](https://www.espn.com/fantasy/basketball/story/_/id/50920615/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-30T17:32:01Z
+- [Premier League live updates: Man United host Sunderland, Arsenal visit Fulham](https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal) - 2026-12-30T17:29:21Z
+- [Chelsea ban players and staff from Fantasy Premier League - sources](https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers) - 2026-12-30T17:25:31Z
+- [Malik Beasley sued for $1.7 million over unpaid debt](https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt) - 2026-12-30T16:37:40Z
+- [Why Mad Dog has more questions about about the Bears than the Lions](https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions) - 2026-12-30T16:36:12Z
+- [NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more](https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026) - 2026-12-30T16:30:00Z
+- [Our favorite baseball games of 2026: MLB playoffs, WBC, more](https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc) - 2026-12-30T15:48:17Z
+- [Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo](https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo) - 2026-12-30T15:48:10Z
+- [Jordan Rodgers calls for the Giants to sign his brother Aaron](https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron) - 2026-12-30T15:45:50Z
+- [Why Mad Dog thinks getting AD is 'excellent' for Warriors](https://www.espn.com/video/clip/_/id/50920175/why-mad-dog-thinks-getting-ad-excellent-warriors) - 2026-12-30T15:40:32Z
+- [Jordan Rodgers: Cowboys should hire Kirby Smart as head coach](https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach) - 2026-12-30T15:25:43Z
+- [NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals) - 2026-12-30T15:18:48Z
+- [Does Eli Manning deserve to be in the Hall of Fame?](https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame) - 2026-12-30T15:08:12Z
