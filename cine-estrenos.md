@@ -1,9 +1,25 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-29 20:47 UTC (9:15 AM AST)
+Actualizado: 2026-12-30 20:15 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [Marvel's X-Men Reboot To Introduce New Versions Of Two Avengers: Doomsday Characters](https://www.slashfilm.com/2360339/marvel-x-men-reboot-new-versions-avengers-doomsday-characters-beast-gambit/)
+  - Publicado: Wed, 30 Dec 2026 19:57:05 +0000
+- [Next Star Trek Movie: First Character Details Tease An All-New Crew](https://www.slashfilm.com/2360313/next-star-trek-movie-character-details-crew/)
+  - Publicado: Wed, 30 Dec 2026 19:45:11 +0000
+- [Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel](https://www.slashfilm.com/2360076/avengers-doomsday-natasha-romanoff-tribute-marvel/)
+  - Publicado: Wed, 30 Dec 2026 16:42:20 +0000
+- [Doctor Doom's Experiments In Avengers: Doomsday Flashbacks Explained By The Directors](https://www.slashfilm.com/2359812/doctor-doom-experiments-avengers-doomsday-flashbacks-explained/)
+  - Publicado: Wed, 30 Dec 2026 14:00:00 +0000
+- [34 Years Later, Home Alone 2's Best Line Is Still The Funniest New Year's Quote](https://www.slashfilm.com/2340881/home-alone-2-best-line-funniest-new-years-quote/)
+  - Publicado: Wed, 30 Dec 2026 09:10:00 +0000
+- [Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain](https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/)
+  - Publicado: Wed, 30 Dec 2026 01:45:00 +0000
+- [Jean Grey And Storm's Absence From Avengers: Doomsday, Explained By The Directors](https://www.slashfilm.com/2357055/jean-grey-storm-avengers-doomsday-absence-explained-directors/)
+  - Publicado: Tue, 29 Dec 2026 22:00:00 +0000
+- [How To Watch Wild Horse Nine At Home](https://www.slashfilm.com/2359470/how-watch-wild-horse-nine-home/)
+  - Publicado: Tue, 29 Dec 2026 21:24:31 +0000
 - [Marvel Releases First Official Look At Robert Downey Jr. As God Emperor Doom In Avengers: Doomsday](https://www.slashfilm.com/2359265/robert-downey-jr-god-emperor-doom-marvel-avengers-doomsday-official-photo/)
   - Publicado: Tue, 29 Dec 2026 19:06:46 +0000
 - [How To Watch Violent Night 2 At Home](https://www.slashfilm.com/2359226/how-watch-violent-night-2-home/)
@@ -18,19 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Tue, 29 Dec 2026 13:58:19 +0000
 - [Marvel Confirms Steve Rogers' Avengers: Doomsday Role Was Originally Much Smaller](https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/)
   - Publicado: Tue, 29 Dec 2026 12:45:00 +0000
-- [40 Years Later, Ferris Bueller's Best Line On Life Is Still The Greatest '80s Quote](https://www.slashfilm.com/2354482/ferris-bueller-best-line-life-greatest-80s-quote/)
-  - Publicado: Tue, 29 Dec 2026 09:10:00 +0000
-- [Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer](https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/)
-  - Publicado: Tue, 29 Dec 2026 01:45:00 +0000
-- [Brad Pitt's 101-Minute Survival Movie Is Officially Paramount+'s Biggest Streaming Hit](https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/)
-  - Publicado: Mon, 28 Dec 2026 23:07:32 +0000
-- [Anne Hathaway's Colleen Hoover Movie Is Officially Prime Video's Biggest Streaming Hit](https://www.slashfilm.com/2358400/anne-hathaway-colleen-hover-movie-verity-streaming-prime-video/)
-  - Publicado: Mon, 28 Dec 2026 22:01:09 +0000
-- [HBO's Harry Potter Rotten Tomatoes Scores Are In – Here's What Critics And Audiences Think](https://www.slashfilm.com/2358360/harry-potter-hbo-tv-series-rotten-tomatoes-scores-critics-audiences/)
-  - Publicado: Mon, 28 Dec 2026 21:39:10 +0000
-- [Scott Adkins And Dolph Lundgren's R-Rated Action Movie Is One Of Netflix's Biggest Streaming Hits](https://www.slashfilm.com/2358323/scott-adkins-dolph-lundgren-r-rated-action-movie-one-last-shot-streaming-netflix/)
-  - Publicado: Mon, 28 Dec 2026 21:26:03 +0000
-- [Harry Potter TV Series Breaks HBO Viewership Records, Surpassing House Of The Dragon](https://www.slashfilm.com/2358280/harry-potter-tv-series-hbo-viewership-records/)
-  - Publicado: Mon, 28 Dec 2026 21:12:00 +0000
-- [What Jumanji: Open World's Box Office Means For The Future Of The Franchise](https://www.slashfilm.com/2358078/jumanji-open-world-box-office-franchise-future-meaning/)
-  - Publicado: Mon, 28 Dec 2026 21:00:00 +0000
