@@ -1,6 +1,6 @@
 # Finanzas personales
 
-Actualizado: 2026-12-29 19:01 UTC (7:30 AM AST)
+Actualizado: 2026-12-30 18:40 UTC (7:30 AM AST)
 
 Fuente: NerdWallet — https://www.nerdwallet.com/blog/feed/
 
