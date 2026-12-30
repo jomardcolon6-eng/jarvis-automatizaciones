@@ -1,11 +1,21 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-29 22:13 UTC (12:15 PM AST)
+Actualizado: 2026-12-30 22:05 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
-- [TSA expands Touchless ID to most major airlines, eases 2 major TSA PreCheck hurdles](https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes/)
-  - Publicado: 2026-12-29T19:19:37.000Z
+- [How credit cards can help you kick off your New Year’s resolutions](https://thepointsguy.com/credit-cards/best-card-pair-with-new-years-resolution/)
+  - Publicado: 2026-12-30T19:01:05.333Z
+- [Lufthansa Miles & More: How to earn and redeem rewards, elite status and more](https://thepointsguy.com/loyalty-programs/lufthansa-miles-and-more/)
+  - Publicado: 2026-12-30T17:00:48.000Z
+- [How to use Google Flights to find cheap flights: A complete guide](https://thepointsguy.com/airline/google-flights-guide/)
+  - Publicado: 2026-12-30T16:01:11.451Z
+- [Desert cool: A review of the Thompson Palm Springs](https://thepointsguy.com/hotel/reviews/thompson-palm-springs-by-hyatt/)
+  - Publicado: 2026-12-30T15:01:28.156Z
+- [Last chance: Earn up to 200,000 bonus points with these Hilton Amex card offers](https://thepointsguy.com/credit-cards/hilton-honors-amex-current-offers/)
+  - Publicado: 2026-12-30T13:01:06.792Z
+- [TSA announces 4 major PreCheck changes, significant expansion of Touchless ID](https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes/)
+  - Publicado: 2026-12-30T00:20:37.000Z
 - [The ultimate guide to credit card application restrictions](https://thepointsguy.com/credit-cards/credit-card-application-restrictions/)
   - Publicado: 2026-12-29T19:00:32.745Z
 - [6 things to do to improve your credit score in 2027](https://thepointsguy.com/credit-cards/new-years-resolution-improve-credit/)
@@ -24,13 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-28T17:00:54.603Z
 - [Skip the lounge: The best dinosaur displays at US airports](https://thepointsguy.com/news/dinosaurs-us-airports/)
   - Publicado: 2026-12-28T16:00:30.932Z
-- [Chase Sapphire Reserve for Business review: A record-high bonus worth $4,200 is ending soon](https://thepointsguy.com/credit-cards/reviews/chase-sapphire-reserve-for-business-review/)
-  - Publicado: 2026-12-28T15:01:04.816Z
-- [Bilt Rent Day (Jan. 1): Last chance for double points and New Year’s Eve events](https://thepointsguy.com/news/bilt-rent-day-promo/)
-  - Publicado: 2026-12-28T14:00:07.000Z
-- [A getaway to historic Santa Fe is a creative adventure with a spicy kick](https://thepointsguy.com/travel/a-getaway-to-historic-santa-fe/)
-  - Publicado: 2026-12-28T12:30:49.000Z
-- [Delta sits out latest wave of airline loyalty shakeups, supersizes first-class cabins](https://thepointsguy.com/news/delta-sits-out-loyalty-shakeups-plans-bigger-first-class/)
-  - Publicado: 2026-12-28T12:01:07.928Z
-- [Higher annual fees, more spending requirements and beyond: TPG's 2027 credit card predictions](https://thepointsguy.com/credit-cards/tpg-predicts-2027-trends/)
-  - Publicado: 2026-12-27T19:01:03.638Z
