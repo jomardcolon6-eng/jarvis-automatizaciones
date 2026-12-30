@@ -1,7 +1,14 @@
-# Aprender cine - 2026-12-29 17:04 AST
+# Aprender cine - 2026-12-30 16:35 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Glenn Close's 7 Most Transformative Film Roles Over the Years](https://nofilmschool.com/glenn-close-transformative-film-roles)
+- [Writing Subtext When Characters Can't Say What They Mean](https://nofilmschool.com/writing-subtext)
+- [A Glossary of Terms For Directing Your Chase Scenes](https://nofilmschool.com/directing-your-chase-scenes)
+- [Writing Habits That'll Last Past January](https://nofilmschool.com/writing-habits-past-january)
+- [This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters](https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun)
+- [Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option](https://nofilmschool.com/shape-dry-camera-bag)
+- [Don’t Be Afraid of Beating Up Your Film Negative](https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative)
 - [Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown](https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown)
 - [350 Famous Movie Quotes Everyone Should Know](https://nofilmschool.com/movie-quotes-everyone-should-know)
 - [How to Write Action Lines That Don't Slow Your Script Down](https://nofilmschool.com/action-beats-screenwriting)
@@ -15,10 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [What Is Spielberg Face?](https://nofilmschool.com/spielberg-face)
 - [How 'Paper Tiger' Examines the Dark Side of the American Dream](https://nofilmschool.com/paper-tiger-and-the-american-dream)
 - [Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US](https://nofilmschool.com/more-fcc-bans-coming-down)
-- [How to Light a Scene with Nothing but Christmas Lights](https://nofilmschool.com/light-scene-christmas-lights)
-- [Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates](https://nofilmschool.com/vegas-pro-update-2027-0-2)
-- ['Ebenezer': Creating A New Take On A Classic Tale](https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale)
-- [Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses](https://nofilmschool.com/sigma-lenses-for-sony-cameras)
-- [When an '80s Horror Icon Celebrated a Bloody and Queer Christmas](https://nofilmschool.com/chucky-christmas-horror-episode)
-- [Who Has Directed the Most Christmas Classics?](https://nofilmschool.com/directors-most-christmas-movies)
-- [100 Ideas for Movies About Santa Claus](https://nofilmschool.com/ideas-for-movies-about-santa)
