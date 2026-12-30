@@ -1,36 +1,36 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-29 21:10 UTC (10:15 AM AST)
+Actualizado: 2026-12-30 20:44 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
-- [Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027](https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/)
-  - Publicado: Tue, 29 Dec 2026 19:02:01 +0000
-- [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/)
-  - Publicado: Tue, 29 Dec 2026 19:00:00 +0000
-- [BMW may have a luxury EV hit on its hands, and the sales numbers back it up](https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/)
-  - Publicado: Tue, 29 Dec 2026 17:25:08 +0000
-- [Tesla bans Cybercab resale without its OK, but can buy it back anytime](https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/)
-  - Publicado: Tue, 29 Dec 2026 15:00:15 +0000
-- [Volkswagen brings back a familiar name for its new affordable EV with Rivian tech](https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/)
-  - Publicado: Tue, 29 Dec 2026 14:57:26 +0000
-- [NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla](https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/)
-  - Publicado: Tue, 29 Dec 2026 14:14:55 +0000
-- [Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce](https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/)
-  - Publicado: Tue, 29 Dec 2026 01:58:50 +0000
-- [The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?](https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/)
-  - Publicado: Mon, 28 Dec 2026 22:19:11 +0000
-- [Chevy’s bigger electric SUV could be running out of time](https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/)
-  - Publicado: Mon, 28 Dec 2026 20:22:21 +0000
-- [Ireland just broke its wind power record – but there’s a catch](https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/)
-  - Publicado: Mon, 28 Dec 2026 20:20:12 +0000
-- [The UK’s largest offshore wind turbines just came online](https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/)
-  - Publicado: Mon, 28 Dec 2026 19:33:41 +0000
-- [Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more](https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/)
-  - Publicado: Mon, 28 Dec 2026 19:00:00 +0000
-- [The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less](https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/)
-  - Publicado: Mon, 28 Dec 2026 18:42:05 +0000
-- [Volkswagen’s next affordable EV has just been spotted for the first time [Images]](https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/)
-  - Publicado: Mon, 28 Dec 2026 17:36:16 +0000
-- [Tesla still doesn’t know how much compute self-driving needs](https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/)
-  - Publicado: Mon, 28 Dec 2026 16:51:36 +0000
+- [EV predictions for 2027: China nears 90%, US bets on Ford and Rivian](https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2/)
+  - Publicado: Wed, 30 Dec 2026 20:16:08 +0000
+- [Toyota’s next Yaris could become an affordable EV](https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev/)
+  - Publicado: Wed, 30 Dec 2026 20:13:05 +0000
+- [EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more](https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/)
+  - Publicado: Wed, 30 Dec 2026 19:00:00 +0000
+- [Ford’s Fiesta ST could make a comeback as an electric hot hatch](https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch/)
+  - Publicado: Wed, 30 Dec 2026 17:59:56 +0000
+- [Tesla lost access to Claude  after SpaceX used it to train Grok: report](https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/)
+  - Publicado: Wed, 30 Dec 2026 16:08:42 +0000
+- [China revives EV subsidies of nearly $2,000 and cuts off gas cars](https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/)
+  - Publicado: Wed, 30 Dec 2026 15:50:49 +0000
+- [Hyundai’s next IONIQ electric SUV is almost ready for its debut](https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/)
+  - Publicado: Wed, 30 Dec 2026 15:36:31 +0000
+- [Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says](https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/)
+  - Publicado: Wed, 30 Dec 2026 15:18:28 +0000
+- [Are EVs really ready for prime time? This delivery fleet is putting that to the test](https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test/)
+  - Publicado: Wed, 30 Dec 2026 13:54:50 +0000
+- [I found the perfect bike light for e-bike riders who forget to turn on their lights](https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/)
+  - Publicado: Wed, 30 Dec 2026 13:21:12 +0000
+- [Reefer madness: Aussie double-reefer road train gets going with electric power](https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/)
+  - Publicado: Wed, 30 Dec 2026 13:04:11 +0000
+- [E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS](https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/)
+  - Publicado: Wed, 30 Dec 2026 12:19:42 +0000
+- [300 XCMG autonomous, battery-swapping haul trucks get trucks to work](https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/)
+  - Publicado: Wed, 30 Dec 2026 01:47:41 +0000
+- [First-ever STIHL electric snow blower clears a 10 car driveway on a single charge](https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/)
+  - Publicado: Wed, 30 Dec 2026 01:08:20 +0000
+- [BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action](https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/)
+  - Publicado: Tue, 29 Dec 2026 23:11:24 +0000
