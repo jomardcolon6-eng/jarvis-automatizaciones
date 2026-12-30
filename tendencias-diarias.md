@@ -1,8 +1,8 @@
-# Tendencias diarias - 2026-12-29
+# Tendencias diarias - 2026-12-30
 
 Fuente: Google Trends (Estados Unidos), RSS publico: https://trends.google.com/trending/rss?geo=US
 
-Actualizado: 2026-12-29 (UTC)
+Actualizado: 2026-12-30 (UTC)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -13,303 +13,303 @@ Actualizado: 2026-12-29 (UTC)
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>everton vs man city</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<title>heather thompson day</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY</ht:picture>
-			<ht:picture_source>Sky Sports</ht:picture_source>
+			<pubDate>Wed, 30 Dec 2026 10:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJmf2egRUU0xlMnRGg9Tn1kiXJ9aQZh9wd2gltGj01mivZTC-bJpKhfuqG4HU</ht:picture>
+			<ht:picture_source>Religion News Service</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream</ht:news_item_title>
+				<ht:news_item_title>Charges dropped against Heather Thompson Day and Seth Day</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3m5nft-0Ftlok4GGWoPIfcejKxeUZT1OJDZ8QaP0aDYiJ1TUH3uq_wFjH3AY</ht:news_item_picture>
-				<ht:news_item_source>Sky Sports</ht:news_item_source>
+				<ht:news_item_url>https://religionnews.com/2026/12/30/charges-dropped-against-heather-thompson-day-and-seth-day/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJmf2egRUU0xlMnRGg9Tn1kiXJ9aQZh9wd2gltGj01mivZTC-bJpKhfuqG4HU</ht:news_item_picture>
+				<ht:news_item_source>Religion News Service</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI</ht:news_item_title>
+				<ht:news_item_title>Prosecutors in Texas Drop Child Abuse Charges Against Seth and Heather Day</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVZ4TYNkdp_KqeZQ80Uquruvku35QOVmyrds-W1u-89-6Tomalj23bW6rSDWY</ht:news_item_picture>
+				<ht:news_item_url>https://spectrummagazine.org/news/prosecutors-in-texas-drop-child-abuse-charges-against-seth-and-heather-day/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_puAbi_5ICFrz08Yf_s1bSmOW0-U3DlgEXzNh3W4lMaWVmIviCzsdmR_zcw</ht:news_item_picture>
+				<ht:news_item_source>SPECTRUM Magazine</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Texas district attorney declines to prosecute Christian authors Seth and Heather Thompson Day</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://roysreport.com/texas-district-attorney-declines-to-prosecute-christian-authors-seth-and-heather-thompson-day/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxFrkhuw3Do4itBYYQ_pn2ZNvSUNPLGKpwikHOSJ9XyQvh9xuBdxydOZO3ClA</ht:news_item_picture>
+				<ht:news_item_source>The Roys Report</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>man utd vs sunderland</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfgct2LoyVP7nyxrH-CSSGetlaWoQ9qIpusq4pQK9-InNgdWVCtKANOcghDA</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Man United vs. Sunderland LIVE: Premier League score, updates and commentary</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/football/story/_/id/50920637/man-united-sunderland-live-premier-league-updates</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjfgct2LoyVP7nyxrH-CSSGetlaWoQ9qIpusq4pQK9-InNgdWVCtKANOcghDA</ht:news_item_picture>
 				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Everton vs Manchester City live updates: Latest team news as Donnarumma, Barry dropped for Premier League match</ht:news_item_title>
+				<ht:news_item_title>Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrYxG4UNRd4NsT-pLKbEzG6ZyX1l9Nn4-XQVO3-mPfvlbe7j1fMMS4_RaEAVU</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
+				<ht:news_item_url>https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6QtsyekwP755rAvwxLKFYczgA9xVJCH-Ic1PIvSFoN8dQSMFS7nOPDNZYWzw</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Pochettino&apos;s side to take on Sunderland</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.manutd.com/en/news/mauricio-pochettino-names-side-to-take-on-sunderland-30-december</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBKrJWqBV5BQb_nlbmP1i8sNu4UBpq2o28FmOZ-db9kDseWWosouMmCQ27RDo</ht:news_item_picture>
+				<ht:news_item_source>Manchester United</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>princess charlotte christmas hair nod</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>fulham vs arsenal</title>
+			<ht:approx_traffic>5000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMPyOf8XC6apH_JgiaZDGmHl8QXPVvVIjnGvGSmvA7OLaPhFb4cFiY47Zlo0</ht:picture>
-			<ht:picture_source>People.com</ht:picture_source>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1VentiNqsv06cohqSmy7QkjI3tjT_PcDQpcFHzYt2E6DPNaInEI0uQ-uUKZk</ht:picture>
+			<ht:picture_source>Arsenal.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Princess Charlotte’s Christmas Hairstyle Had a Hidden Tribute to Mom Kate Middleton</ht:news_item_title>
+				<ht:news_item_title>Team news: Guimaraes returns to face Fulham</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://people.com/princess-charlotte-christmas-hairstyle-hidden-tribute-mom-kate-middleton-12427445</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMPyOf8XC6apH_JgiaZDGmHl8QXPVvVIjnGvGSmvA7OLaPhFb4cFiY47Zlo0</ht:news_item_picture>
-				<ht:news_item_source>People.com</ht:news_item_source>
+				<ht:news_item_url>https://www.arsenal.com/news/team-news-guimaraes-returns-to-face-fulham-a3S1o4G6jSyE</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1VentiNqsv06cohqSmy7QkjI3tjT_PcDQpcFHzYt2E6DPNaInEI0uQ-uUKZk</ht:news_item_picture>
+				<ht:news_item_source>Arsenal.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service</ht:news_item_title>
+				<ht:news_item_title>Fulham vs Arsenal: Premier League preview, team news, stats &amp; head-to-head</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRXd-ClsXHcyMPKxUktxPZjUty8l69evB5utNAe8pQBgLB6UvRGM47diT_s5o</ht:news_item_picture>
-				<ht:news_item_source>ELLE</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>How Kate Middleton&apos;s Fashion Influence Came Together in Princess Charlotte&apos;s Christmas 2026 Outfit</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://wwd.com/pop-culture/celebrity-news/princess-charlotte-chaterine-walker-coat-christmas-2026-1239513141/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLHr1DY4sX8ryLmHKui7e70f8innkTmhSeC1rUFYqEjH-0mDSn64_1LJGBfDg</ht:news_item_picture>
-				<ht:news_item_source>WWD</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>lakers news</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR0WyQ5s5s2g3KjvXC0vpgXI81v8qyRx_hoF3YBjp1M86ZJAx0oR3v_QcHGAQ</ht:picture>
-			<ht:picture_source>Yahoo Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>How to watch the Rockets vs. Lakers game without cable</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/nba/articles/watch-rockets-vs-lakers-game-190000132.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR0WyQ5s5s2g3KjvXC0vpgXI81v8qyRx_hoF3YBjp1M86ZJAx0oR3v_QcHGAQ</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Rockets poised to exploit Lakers&apos; defense</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcsports.com/watch/nba/houston-rockets-have-size-offensive-edge-against-los-angeles-lakers</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFg7TSKNDBv_SUD5YHDr7_Xq1DqDGFn2CncnHEsymOL5maSqirb2RfU6_LlPk</ht:news_item_picture>
-				<ht:news_item_source>NBC Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRELray_m6_AdPKg2FeoigRLjh22YDPSUqtppskxp80pbe__myaLV6Ysv2SFBI</ht:news_item_picture>
-				<ht:news_item_source>CBS Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>harvard basketball</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo</ht:picture>
-			<ht:picture_source>Sportsgambler</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Harvard vs Bryant Prediction, Picks &amp; Odds | 29 Dec 2026</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/harvard-crimson-vs-bryant-bulldogs-prediction-odds-2026-12-29/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo</ht:news_item_picture>
-				<ht:news_item_source>Sportsgambler</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Harvard vs Bryant Prediction 12/29/2026 Today’s College Basketball Picks</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://pickdawgz.com/college-basketball-picks/harvard-vs-bryant-prediction-12-29-2026-todays-college-basketball-picks/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoe3gKHwJztuoaqK57uJz2jvgRBe8XZrA5HThSNtYFizRpDKAt0oKMFLErJA</ht:news_item_picture>
-				<ht:news_item_source>PickDawgz</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Bryant vs. Harvard Preview: Crimson Seek to End Six-Game Losing Streak on Road</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://athlonsports.com/college-basketball/harvard-crimson-at-bryant-bulldogs-ncaab-prediction-picks-odds-dec29-2026</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3q9s7mHkWlGQDW1OE7SOksy5lqdifz4bn1Lt5NLD49jXoEOIyS6hbepDqik0</ht:news_item_picture>
-				<ht:news_item_source>Athlon Sports</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>watford vs wolves</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:picture>
-			<ht:picture_source>BBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Watford vs Wolverhampton Wanderers: Championship stats &amp; head-to-head</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.bbc.com/sport/football/live/cwnvvjnj10lqt</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1DjQCVpnnIH4YoVyYB3hoIBgZNDnFMsITKKgxaQ4Ldbo7Ze06F2lMx2EgdZQ</ht:news_item_picture>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/cqj66z19e67gt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZlxE2WFw8qmmBk97yQafMo4J-RseeJLrEROy2pAET9VK1iUIMzE6AGZUycSo</ht:news_item_picture>
 				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Preview: Watford vs Wolverhampton Wanderers - prediction, team news, lineups</ht:news_item_title>
+				<ht:news_item_title>Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmEiJ6zBgUpLlTiHc_HKYfs0DwvduZUWFdi_9in1KzRW1fnsW7BUNwBuqnISU</ht:news_item_picture>
-				<ht:news_item_source>Sports Mole</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Tripp: There&apos;s no point in dwelling on Swans draw</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.magzter.com/stories/newspaper/Birmingham-Mail/TRIPP-THERES-NO-POINT-IN-DWELLING-ON-SWANS-DRAW</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRY7c9et-BM09M_UyY9wjL3ivBSqfX_wH2oUiyBQU5THSmgPmzO1xWt_1BwFhg</ht:news_item_picture>
-				<ht:news_item_source>Magzter</ht:news_item_source>
+				<ht:news_item_url>https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrfeYmYBG17SvsNtHPrr9hQ7a7jRjeCRZEW5QlVqJH8ghpWw06Cghs-i6UKPE</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>texas a&amp;m-cc vs houston</title>
+			<title>newcastle vs nottm forest</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Newcastle United vs Nottingham Forest: Premier League preview, team news, stats &amp; head-to-head</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/cm4gg284p3qjt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Newcastle vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.skysports.com/football/live-blog/13610575/newcastle-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQC0ijMw9FDajPd8OHf3i5nxgZmmq7fmyQsrAN56OwYHVTibxfJjqX-XPNqOMU</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>LATEST TEAM NEWS: PLAYERS NURSING KNOCKS AHEAD OF NEWCASTLE CLASH</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nottinghamforest.co.uk/news/2026/december/29/latest-team-news--players-nursing-knocks-ahead-of-newcastle-clash/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8K9_lV7_Y-vgN3qmOJ1ln71MokzOUH2Pju24twtw5oOPxh4zz95WBI5b8l4I</ht:news_item_picture>
+				<ht:news_item_source>Nottingham Forest FC</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>palace vs bournemouth</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsPodTcX-wtqF5xL9-cG88lm6Ts1MUc5fORXEJfliIVDaRi9G0d2cyd-BVoK4</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Crystal Palace vs Bournemouth: Premier League preview, team news, stats &amp; head-to-head</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/c67445zx8kqwt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsPodTcX-wtqF5xL9-cG88lm6Ts1MUc5fORXEJfliIVDaRi9G0d2cyd-BVoK4</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9vxQp1JBQYLGvqtWkW04Q2ST5E1A37SXX4PMB8lmLJYyhxP0aPFAz-E0u9I</ht:news_item_picture>
+				<ht:news_item_source>Sports Mole</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>&apos;You need those big players - it&apos;s crucial&apos; - Frank</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/soccer/articles/those-big-players-crucial-frank-141144864.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbqTd9zA35m6X-FJbfM21BCGhFBrGmI7-LPkuq84vaxbLbx38yF0PdjY_RHDA</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>coventry vs brentford</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEUbxShOgXi30z-xgQbDYMYej3nwsdyaiBopbTd-P2gkw2U3XyDaX5tdEAicA</ht:picture>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuCEp9U1KhDznoprI7MgDuQyjSRaCR63M2TLPnf0B5onZdGtCVPDs_ZDVx8c</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Coventry City vs Brentford: Premier League preview, team news, stats &amp; head-to-head</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bbc.com/sport/football/live/cw077gd59gryt</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuCEp9U1KhDznoprI7MgDuQyjSRaCR63M2TLPnf0B5onZdGtCVPDs_ZDVx8c</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Coventry City v Brentford team news: Andrews confirms Jensen injury</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.brentfordfc.com/en/news/first-team-coventry-city-v-brentford-team-news-mathias-jensen-injury</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGNyX9XdZdONwsRHWMPFLqzE-3_Ik0iVA4XUmhQIm-hQnKUcIJ20lcDcdvXYA</ht:news_item_picture>
+				<ht:news_item_source>Brentford FC</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Preview: Coventry City vs. Brentford - prediction, team news, lineups</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN2Gc1jQP1iRFTqvpH8aWPOtw1Umr_pc40oiSObJ836gKEWLgbPSDiV-foizU</ht:news_item_picture>
+				<ht:news_item_source>Sports Mole</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>the town</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiWPOXOTg0uKOWQAzXZUgG_lf0YF7xuBXCwMGFZEG0s59vx4LR2GlJqKQXrEY</ht:picture>
+			<ht:picture_source>MovieWeb</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Forget &apos;Heat,&apos; Ben Affleck &amp; Jeremy Renner&apos;s 124-Minute Heist Thriller Hit Lands New Streaming Home</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://movieweb.com/the-town-affleck-renner-stream-paramount-plus-january-2027/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiWPOXOTg0uKOWQAzXZUgG_lf0YF7xuBXCwMGFZEG0s59vx4LR2GlJqKQXrEY</ht:news_item_picture>
+				<ht:news_item_source>MovieWeb</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ben Affleck&apos;s Acclaimed R-Rated Heist Thriller Is Coming to Paramount+</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbr.com/ben-afflecks-acclaimed-r-rated-heist-thriller-is-coming-to-paramount/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9N07H89cAqFTUn2yjn1gKCUfjEfvLvocq1mFjSmJHY9nMHvEkHPfzyKvyYYc</ht:news_item_picture>
+				<ht:news_item_source>Comic Book Resources</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Ben Affleck&apos;s Acclaimed R-Rated Heist Thriller Is Coming to Paramount+</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/movies/articles/ben-afflecks-acclaimed-r-rated-014511214.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREBQ0WTAeBmBj6zSeI7tXm-xn1sIPeYuvNd0lOxh_zjVuBzclcpJpFZzwKvFw</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>playoffs</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsR9hBoU3WFa9n22BMAfeBgYKQXh8rsKejGWyh0p0qZkuJL6wIwkBpjYfbn3w</ht:picture>
+			<ht:picture_source>NFL.com</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>NFL postseason probabilities: How Week 17 can impact AFC, NFC playoff pictures</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nfl.com/news/nfl-postseason-probabilities-how-week-17-can-impact-afc-nfc-playoff-pictures</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsR9hBoU3WFa9n22BMAfeBgYKQXh8rsKejGWyh0p0qZkuJL6wIwkBpjYfbn3w</ht:news_item_picture>
+				<ht:news_item_source>NFL.com</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsQ5lQ2A_9fb9yv9FPDovOI1jeap6row6bzYOAVE1WlbL7z3XqbREN5ZsMErY</ht:news_item_picture>
+				<ht:news_item_source>CBS Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQia5iddXvgRe0isY6DPbctTbcl9VMvkqy-5yzyueM-iIANRIgY9fVs1zG48po</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>chattanooga basketball</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 30 Dec 2026 10:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc</ht:picture>
 			<ht:picture_source>Sportsgambler</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Texas A&amp;M–Corpus Christi vs Houston Prediction, Picks &amp; Odds | 29 Dec 2026</ht:news_item_title>
+				<ht:news_item_title>Chattanooga vs Western Carolina Prediction, Picks &amp; Odds | 30 Dec 2026</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/texas-a-m-corpus-christi-islanders-vs-houston-cougars-prediction-odds-2026-12-29/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEUbxShOgXi30z-xgQbDYMYej3nwsdyaiBopbTd-P2gkw2U3XyDaX5tdEAicA</ht:news_item_picture>
+				<ht:news_item_url>https://www.sportsgambler.com/betting-tips/basketball/chattanooga-mocs-vs-western-carolina-catamounts-prediction-odds-2026-12-30/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc</ht:news_item_picture>
 				<ht:news_item_source>Sportsgambler</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>No. 3 Houston Cougars basketball vs. Texas A&amp;M-Corpus Christi: How to watch, what to know</ht:news_item_title>
+				<ht:news_item_title>Chattanooga Mocs vs Western Carolina Catamounts Picks, Prop Bets For December 30, 2026 - NCAAB Predictions</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/mens-college-basketball/articles/no-3-houston-cougars-basketball-120000010.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLzIqPTAFdy5DZb0ssIps-8S3aC-VRvnigWB4I2GEzrcFj-8kgOFMu4Bu4RC4</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.covers.com/sport/basketball/ncaab/matchup/385566/picks</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfY1g04qHlNZ5CvXM4BCpyesE4mDhFCrwXAJ5PL9oqaDHDeZcIyI6NS34x1is</ht:news_item_picture>
+				<ht:news_item_source>Covers.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>McCarty and No. 3 Houston host Texas A&amp;M-CC</ht:news_item_title>
+				<ht:news_item_title>McDowell-White leads Chattanooga against Western Carolina after 20-point showing</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.foxsports.com/articles/cbk/mccarty-and-no-3-houston-host-texas-amcc</ht:news_item_url>
+				<ht:news_item_url>https://www.foxsports.com/articles/cbk/mcdowellwhite-leads-chattanooga-against-western-carolina-after-20point-showing</ht:news_item_url>
 				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk</ht:news_item_picture>
 				<ht:news_item_source>FOX Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>jamie dimon</title>
+			<title>lacey evans</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWQR4c5G2uODZPxo6B5MWso3Y-LRtP8zgBPkXHe6O8qGfCwilFQr6K7n5ro5M</ht:picture>
-			<ht:picture_source>TheStreet</ht:picture_source>
+			<pubDate>Wed, 30 Dec 2026 10:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT55mok1ARECBCEgPjl87KiZZsnbLU5ObOLhDf62fxRTheKOij9tRsYT2IpAt4</ht:picture>
+			<ht:picture_source>Yahoo</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>JPMorgan CEO Jamie Dimon sends timely advice to American workers</ht:news_item_title>
+				<ht:news_item_title>Lacey Evans on Her Adult Content: &apos;I Will Tell My Kids to Tell Me Thank You&apos;</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thestreet.com/employment/jpmorgan-ceo-jamie-dimon-advice-on-ai-american-workers</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWQR4c5G2uODZPxo6B5MWso3Y-LRtP8zgBPkXHe6O8qGfCwilFQr6K7n5ro5M</ht:news_item_picture>
-				<ht:news_item_source>TheStreet</ht:news_item_source>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/articles/lacey-evans-her-adult-content-181839704.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT55mok1ARECBCEgPjl87KiZZsnbLU5ObOLhDf62fxRTheKOij9tRsYT2IpAt4</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019</ht:news_item_title>
+				<ht:news_item_title>Female Ex-WWE Star Begins Adult Career With Husband And Purchases House To Create Content In</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-own-stupid-080200662.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSOuODLdMzmu4Xg5QbB1HC02zX231xtsVCCVfc6l-_rh6vCIvRw5EFCx4DHdU</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
+				<ht:news_item_url>https://www.ibtimes.co.uk/lacey-evans-adult-content-business-property-purchases-1841831</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyqRjAjv4FVVfbrNjO8juT75Od4s2wFYjvtxMT-Nd2jKLLqWrYtbbxvDnAoME</ht:news_item_picture>
+				<ht:news_item_source>International Business Times UK</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jamie Dimon says ‘our own stupid policies’ are why you can’t afford a home and reveals a fix</ht:news_item_title>
+				<ht:news_item_title>Lacey Evans Expects Her Children To Thank Her For Doing OnlyFans</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.aol.com/articles/jamie-dimon-says-own-stupid-200700000.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaAFC9qw-nP0JRGC17lXrLlwqSU8mmU9K-kMYbg7RsuRmFpux7ChQ7iA6-Bc</ht:news_item_picture>
-				<ht:news_item_source>AOL.com</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>the rookie</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU</ht:picture>
-			<ht:picture_source>Deadline</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>&apos;The Rookie: North&apos;s Jay Ellis Talks Playing Black Cop On TV In 2027 &amp; More</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU</ht:news_item_picture>
-				<ht:news_item_source>Deadline</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://collider.com/the-rookie-season-9-rookie-north-crossover-chenford/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_zpWG8nn5ma0LELy8g-VXtN9viJqLbA1o6iacUTgw0iqPMiDcnESEtKQcjc</ht:news_item_picture>
-				<ht:news_item_source>Collider</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfg1M1ROCONMmKmNVwC8E3LEcI0BTj7DdVvk_sxvnxGFWdOUdJAukkmGgyaCg</ht:news_item_picture>
-				<ht:news_item_source>Entertainment Weekly</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>jakarta</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 11:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c</ht:picture>
-			<ht:picture_source>BroadwayWorld</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>WONDER BALLET SERIES: TRIBUTE TO TCHAIKOVSKY Will Be Staged in Jakarta in January 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.broadwayworld.com/indonesia/article/WONDER-BALLET-SERIES-TRIBUTE-TO-TCHAIKOVSKY-Will-Be-Staged-in-Jakarta-in-January-2027-20261229</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c</ht:news_item_picture>
-				<ht:news_item_source>BroadwayWorld</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Indonesia secures 70 radio frequencies for BTS Jakarta concert</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8jZScicsCXl9-YiIIQONlF8zyEyXYQ3hgq6S9a8-PP9np5fwZkDdr-8qR9DU</ht:news_item_picture>
-				<ht:news_item_source>ANTARA News</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Licensable picture: BTS World Tour ARIRANG Concludes in Jakarta</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.reutersconnect.com/item/bts-world-tour-arirang-concludes-in-jakarta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWDcySlE</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjqiUwe5Mjedc3ywtGF6oaczTBma4bY2JAKRTJDu4kT7tdArADRVs19xVXnrQ</ht:news_item_picture>
-				<ht:news_item_source>Reuters Connect</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>steph curry</title>
-			<ht:approx_traffic>5000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 29 Dec 2026 10:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Warriors&apos; Stephen Curry day-to-day with right knee bone bruise</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Warriors catch break: Stephen Curry listed as day-to-day with knee bone bruise, should return soon</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.yahoo.com/nba/articles/warriors-catch-break-stephen-curry-174936565.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-5pigM6_SL27DXbGxhEFju7ensz7C98tml8-qf0rPrh7EUlQd0F7Z7IDl7ok</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Fantastic Finish: Warriors deliver in final minute, poaching victory vs. Timberwolves</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nba.com/watch/video/fantastic-finish-yaxel-lendeborg-comes-in-clutch-vs-timberwolves</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTdrZPgytdKlnf6acsga0fzr5YV_vEnUJys6Oa7KbOMUXn6UGrUMDFOgGaKc</ht:news_item_picture>
-				<ht:news_item_source>NBA.com</ht:news_item_source>
+				<ht:news_item_url>https://www.newsbreak.com/ewrestlingnews-335779906/5094484105201-lacey-evans-expects-her-children-to-thank-her-for-doing-onlyfans</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1ZSB7U76xGostFgPbE8g1qJw8tC2-bwgwNPNHcuPc9IKrYbj-pkiuII6_jCA</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
