@@ -1,9 +1,25 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-29 20:54 UTC (9:30 AM AST)
+Actualizado: 2026-12-30 20:21 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
+  - Publicado: Wed, 30 Dec 2026 18:49:46 +0000
+- [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+  - Publicado: Wed, 30 Dec 2026 17:05:00 +0000
+- [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
+  - Publicado: Wed, 30 Dec 2026 16:45:00 +0000
+- [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
+  - Publicado: Wed, 30 Dec 2026 15:43:18 +0000
+- [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+  - Publicado: Wed, 30 Dec 2026 15:27:00 +0000
+- [The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/)
+  - Publicado: Wed, 30 Dec 2026 15:00:00 +0000
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+  - Publicado: Wed, 30 Dec 2026 00:02:26 +0000
+- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
+  - Publicado: Tue, 29 Dec 2026 23:23:56 +0000
 - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
   - Publicado: Tue, 29 Dec 2026 20:15:00 +0000
 - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
@@ -18,19 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Tue, 29 Dec 2026 15:45:00 +0000
 - [The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/)
   - Publicado: Tue, 29 Dec 2026 15:00:00 +0000
-- [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
-  - Publicado: Mon, 28 Dec 2026 22:30:28 +0000
-- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-  - Publicado: Mon, 28 Dec 2026 21:27:00 +0000
-- [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
-  - Publicado: Mon, 28 Dec 2026 21:24:37 +0000
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
-  - Publicado: Mon, 28 Dec 2026 20:33:01 +0000
-- [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
-  - Publicado: Mon, 28 Dec 2026 19:41:10 +0000
-- [How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/)
-  - Publicado: Mon, 28 Dec 2026 19:08:14 +0000
-- [The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/)
-  - Publicado: Mon, 28 Dec 2026 16:00:00 +0000
-- [The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
-  - Publicado: Mon, 28 Dec 2026 15:00:00 +0000
