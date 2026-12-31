@@ -1,9 +1,19 @@
 # Tecnología diaria
 
-Actualizado: 2026-12-30 20:21 UTC (9:30 AM AST)
+Actualizado: 2026-12-31 20:38 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+  - Publicado: Thu, 31 Dec 2026 19:27:58 +0000
+- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+  - Publicado: Thu, 31 Dec 2026 18:30:00 +0000
+- [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
+  - Publicado: Thu, 31 Dec 2026 18:13:23 +0000
+- [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
+  - Publicado: Thu, 31 Dec 2026 16:10:00 +0000
+- [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
+  - Publicado: Thu, 31 Dec 2026 16:00:00 +0000
 - [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
   - Publicado: Wed, 30 Dec 2026 18:49:46 +0000
 - [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
@@ -24,13 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Tue, 29 Dec 2026 20:15:00 +0000
 - [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
   - Publicado: Tue, 29 Dec 2026 19:44:30 +0000
-- [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
-  - Publicado: Tue, 29 Dec 2026 16:17:00 +0000
-- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
-  - Publicado: Tue, 29 Dec 2026 16:05:00 +0000
-- [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
-  - Publicado: Tue, 29 Dec 2026 16:00:00 +0000
-- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
-  - Publicado: Tue, 29 Dec 2026 15:45:00 +0000
-- [The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/)
-  - Publicado: Tue, 29 Dec 2026 15:00:00 +0000
