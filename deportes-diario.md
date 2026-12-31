@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-30
+# Deportes diario - 2026-12-31
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch](https://www.espn.com/nba/story/_/id/50920834/sacramento-kings-spongebob-squarepants-spongebo) - 2026-12-30T18:02:13Z
-- [ESPN ScoutCenter: Chelsea midfield targets for January transfer window](https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window) - 2026-12-30T17:32:55Z
-- [Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday](https://www.espn.com/fantasy/basketball/story/_/id/50920615/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-30T17:32:01Z
-- [Premier League live updates: Man United host Sunderland, Arsenal visit Fulham](https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal) - 2026-12-30T17:29:21Z
-- [Chelsea ban players and staff from Fantasy Premier League - sources](https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers) - 2026-12-30T17:25:31Z
-- [Malik Beasley sued for $1.7 million over unpaid debt](https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt) - 2026-12-30T16:37:40Z
-- [Why Mad Dog has more questions about about the Bears than the Lions](https://www.espn.com/video/clip/_/id/50920497/why-mad-dog-more-questions-bears-lions) - 2026-12-30T16:36:12Z
-- [NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more](https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026) - 2026-12-30T16:30:00Z
-- [Our favorite baseball games of 2026: MLB playoffs, WBC, more](https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc) - 2026-12-30T15:48:17Z
-- [Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo](https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo) - 2026-12-30T15:48:10Z
-- [Jordan Rodgers calls for the Giants to sign his brother Aaron](https://www.espn.com/video/clip/_/id/50920185/jordan-rodgers-calls-giants-sign-brother-aaron) - 2026-12-30T15:45:50Z
-- [Why Mad Dog thinks getting AD is 'excellent' for Warriors](https://www.espn.com/video/clip/_/id/50920175/why-mad-dog-thinks-getting-ad-excellent-warriors) - 2026-12-30T15:40:32Z
-- [Jordan Rodgers: Cowboys should hire Kirby Smart as head coach](https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach) - 2026-12-30T15:25:43Z
-- [NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals) - 2026-12-30T15:18:48Z
-- [Does Eli Manning deserve to be in the Hall of Fame?](https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame) - 2026-12-30T15:08:12Z
+- [Sources: Falcons release Pearce after 2 fights with teammate Smith](https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate) - 2026-12-31T18:06:19Z
+- [Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys](http://www.espn.com/nfl/preview?gameId=401873165) - 2026-12-31T17:38:33Z
+- [Why Ogden can't rule out Rashford leaving Man Utd in January](https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january) - 2026-12-31T17:32:44Z
+- [Jaguars host Commanders with playoff implications and a franchise first at stake](http://www.espn.com/nfl/preview?gameId=401873160) - 2026-12-31T17:27:36Z
+- [No margin for error as the Browns need a win over the Colts and help to reach playoffs](http://www.espn.com/nfl/preview?gameId=401873162) - 2026-12-31T17:18:33Z
+- [Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs](http://www.espn.com/nfl/preview?gameId=401873158) - 2026-12-31T16:40:33Z
+- [ESPN's Premier League midseason awards: Best players, worst signings, more](https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players) - 2026-12-31T16:34:03Z
+- [Source: Lightning's Nikita Kucherov willing to miss rest of season](https://www.espn.com/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season) - 2026-12-31T16:31:14Z
+- [Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up](https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-31T15:53:10Z
+- [Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026](https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics) - 2026-12-31T14:14:25Z
+- [The biggest sports moments of 2026](https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026) - 2026-12-31T14:14:18Z
+- [Daniel Farke signs new contract at high-flying Leeds United](https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united) - 2026-12-31T14:11:10Z
+- [Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino](https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino) - 2026-12-31T14:06:39Z
+- [Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus](https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league) - 2026-12-31T12:50:49Z
+- [Wysh List: How Coyotes fans feel about the Mammoth in the Winter Classic](https://www.espn.com/nhl/story/_/id/50922545/nhl-2026-27-winter-classic-utah-mammoth-arizona-coyotes-fans-relocation-wyshynski) - 2026-12-31T12:36:15Z
