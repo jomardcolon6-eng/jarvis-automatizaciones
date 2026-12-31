@@ -1,14 +1,14 @@
-# Cine diario - 2026-12-30 15:59 AST
+# Cine diario - 2026-12-31 16:20 AST
 
 Fuente: https://www.hollywoodreporter.com/feed/
 
-- [Sidney Kimmel, Fashion Mogul Turned Film Financier and Producer, Dies at 98](https://www.hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497/)
-- [Chopard Will Honor Two Rising Stars and Host a Green Room Under New Golden Globes Partnership](https://www.hollywoodreporter.com/tv/tv-news/chopard-golden-globes-partnership-2027-green-room-award-1236787439/)
-- [Wall Street’s Hollywood Stock Picks for 2027](https://www.hollywoodreporter.com/business/business-news/wall-street-hollywood-stock-picks-2027-1236781643/)
-- [Clint Eastwood’s Ex-Wife Dina Ruiz Reflects on Their Nearly 20-Year Marriage as His Long-Lost Daughter Laurie Murray Shares Rare Photos](https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-ex-wife-dina-ruiz-long-lost-daughter-photos-1236787372/)
-- [Joyce Carol Oates Apologizes to Seth Rogen (and His Mom): “I Am Genuinely Sorry”](https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-oates-apologizes-seth-rogen-mom-1236787427/)
-- [Jeffrey Galpin, HIV Researcher and Contributor to ‘Designing Women,’ Dies at 81](https://www.hollywoodreporter.com/tv/tv-news/jeffrey-galpin-dead-designing-women-hiv-researcher-1236787440/)
-- [Heat Vision’s Top 10 Movies of 2026](https://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/)
-- [NYC Gay Bar Profusely Apologizes for Playing HBO’s ‘Harry Potter’ During Happy Hour](https://www.hollywoodreporter.com/tv/tv-news/new-york-gay-bar-apology-harry-potter-1236787404/)
-- [‘Baywatch’ Review: Stephen Amell Leads a Sequel Splashy Enough to Stay Afloat, but Too Frothy to Leave an Impression](https://www.hollywoodreporter.com/tv/tv-reviews/baywatch-review-stephen-amell-shay-mitchell-fox-1236787264/)
-- [From Marlon Brando to Cliff Booth, Casa Vega Remains Hollywood’s Favorite Hideaway](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/casa-vega-marlon-brando-cliff-booth-70th-anniversary-1236787358/)
+- [How to Watch the Times Square New Year’s Eve Celebration and 2027 Ball Drop Live](https://www.hollywoodreporter.com/tv/tv-news/watch-times-square-ball-drop-new-years-eve-2027-1236787792/)
+- [‘Pendulum’ Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror](https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/)
+- [How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online](https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/)
+- [Jill Townsend, Actress in ‘Cimarron Strip’ and ‘Alfie Darling,’ Dies at 81](https://www.hollywoodreporter.com/tv/tv-news/jill-townsend-dead-cimarron-strip-alfie-darling-1236787964/)
+- [Andy Cohen Is Engaged to Kevin Sobieski](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/)
+- [Jon Bernthal Reveals Side Hustle as Elite Middle School Football Coach](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/jon-bernthal-sidwell-friends-middle-school-football-coach-1236787864/)
+- [Bob Iger Bids Adieu to Disney as He Steps Down From Board: “Filled With Gratitude and Optimism”](https://www.hollywoodreporter.com/business/business-news/bob-iger-steps-down-disney-board-directors-1236787885/)
+- [Target Just Released a Massive Bravo Collection That Celebrates the Channel’s Best Reality Series](https://www.hollywoodreporter.com/lifestyle/shopping/target-bravo-collection-where-to-buy-merch-online-1236787523/)
+- [Caroline Thompson, ‘Edward Scissorhands’ and ‘Nightmare Before Christmas’ Screenwriter, Dies at 70](https://www.hollywoodreporter.com/movies/movie-news/caroline-thompson-dead-edward-scissorhands-addams-family-1236787897/)
+- [How to Watch ‘New Year’s Eve Live’ 2027 With Anderson Cooper and Andy Cohen Online](https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-anderson-cooper-andy-cohen-2027-free-cnn-1236787445/)
