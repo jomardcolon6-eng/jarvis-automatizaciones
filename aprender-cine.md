@@ -1,7 +1,16 @@
-# Aprender cine - 2026-12-30 16:35 AST
+# Aprender cine - 2026-12-31 16:48 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [What's Next For Christopher Nolan?](https://nofilmschool.com/whats-next-for-nolan)
+- [6 Things I Learned as a Filmmaker in 2026](https://nofilmschool.com/jo-light-first-indie-feature)
+- [A Case for This Pelican Protector Carry-On Being the Best Travel Case for Videographers](https://nofilmschool.com/pelican-1510-protector-carry-on-case)
+- [50 Iconic Opening Lines in Movie History](https://nofilmschool.com/iconic-opening-lines-in-movies)
+- [Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix](https://nofilmschool.com/pixeltools-hot-splice)
+- [The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight](https://nofilmschool.com/movie-midnight-countdown)
+- [Brutal and Intense: This 2019 Folk Horror Movie Is Waiting To Terrify You](https://nofilmschool.com/impetigore-2019-folk-horror)
+- [Horror Movies That Turn Road Trips into Nightmares](https://nofilmschool.com/10-best-road-trip-horror-movies)
+- [Could 'La Bola Negra' Earn Netflix Its First Best Picture Win?](https://nofilmschool.com/la-bola-negra-might-win-best-picture)
 - [Glenn Close's 7 Most Transformative Film Roles Over the Years](https://nofilmschool.com/glenn-close-transformative-film-roles)
 - [Writing Subtext When Characters Can't Say What They Mean](https://nofilmschool.com/writing-subtext)
 - [A Glossary of Terms For Directing Your Chase Scenes](https://nofilmschool.com/directing-your-chase-scenes)
@@ -13,12 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [350 Famous Movie Quotes Everyone Should Know](https://nofilmschool.com/movie-quotes-everyone-should-know)
 - [How to Write Action Lines That Don't Slow Your Script Down](https://nofilmschool.com/action-beats-screenwriting)
 - [Classic Movies That Went Wildly Overbudget](https://nofilmschool.com/classic-overbudget-movies)
-- [Film Quote of the Day: The Line That Sank 'Madame Web' Isn't Even In The Movie](https://nofilmschool.com/film-quote-of-the-day-madame-web)
-- [9 Essential Horror Films of 1981](https://nofilmschool.com/essential-horror-films-of-1981)
-- [These Apple Mac Studio with M4 Max Models are On Sale and Going Fast](https://nofilmschool.com/apple-mac-studio-with-m4-max-deal)
-- [Bring Swirly Bokeh to All Your Shots With This 7Artisans Floral Bloom 3-Lens Kit](https://nofilmschool.com/7artisans-floral-bloom-t2-9-3-lens-kit)
-- [The Glossary of Architectural & Spatial Terms for Screenwriters](https://nofilmschool.com/architectural-spatial-terms-for-screenwriting)
-- [How a Simple Prop Can Make Your Screenplay More Dynamic](https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic)
-- [What Is Spielberg Face?](https://nofilmschool.com/spielberg-face)
-- [How 'Paper Tiger' Examines the Dark Side of the American Dream](https://nofilmschool.com/paper-tiger-and-the-american-dream)
-- [Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US](https://nofilmschool.com/more-fcc-bans-coming-down)
