@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-30
+# Música diaria - 2026-12-31
 
 Fuente: https://www.billboard.com/feed/
 
-- [ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’](https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/) - Wed, 30 Dec 2026 20:01:07 +0000
-- [Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit](https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/) - Wed, 30 Dec 2026 20:00:34 +0000
-- [Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More](https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/) - Wed, 30 Dec 2026 18:08:24 +0000
-- [Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple](https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/) - Wed, 30 Dec 2026 18:05:51 +0000
-- [The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song](https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/) - Wed, 30 Dec 2026 17:38:02 +0000
-- [The Songs With the Most Weeks at No. 1 on Every Billboard Airplay Chart](https://www.billboard.com/lists/songs-most-weeks-number-one-every-billboard-airplay-chart/) - Wed, 30 Dec 2026 17:26:41 +0000
-- [‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart](https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/) - Wed, 30 Dec 2026 17:02:51 +0000
-- [Becky G Talks Coachella, New Music & Her Favorite New Year’s Eve Memory](https://www.billboard.com/video/becky-g-interview-2026/) - Wed, 30 Dec 2026 17:00:00 +0000
-- [Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart](https://www.billboard.com/music/chart-beat/bruno-mars-just-might-number-1-record-hot-rb-songs-chart-1236414955/) - Wed, 30 Dec 2026 16:52:00 +0000
-- [Zach Bryan Reveals Wife Samantha Is Expecting Their First Baby: ‘Haven’t Stopped Smiling in Months’](https://www.billboard.com/music/music-news/zach-bryan-wife-samantha-pregnant-couple-first-baby-1236414952/) - Wed, 30 Dec 2026 16:46:21 +0000
+- [NHL Winter Classic 2026: Here’s Where to Watch Colorado Avalanche vs. Utah Mammoth Live Online Free](https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/) - Thu, 31 Dec 2026 21:00:00 +0000
+- [Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists](https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/) - Thu, 31 Dec 2026 20:54:43 +0000
+- [The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’](https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/) - Thu, 31 Dec 2026 20:23:19 +0000
+- [ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch](https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/) - Thu, 31 Dec 2026 19:34:16 +0000
+- [The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum](https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/) - Thu, 31 Dec 2026 19:03:58 +0000
+- [Madonna Reflects on ‘Confessions II’ Era in Star-Studded Year-End Recap: ‘I Burned 2026 to the Ground!’](https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/) - Thu, 31 Dec 2026 19:02:10 +0000
+- [Zara Larsson Addresses Street Fight Rumors After Video Goes Viral](https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/) - Thu, 31 Dec 2026 18:06:53 +0000
+- [Billboard’s Music Industry Events Calendar](https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/) - Thu, 31 Dec 2026 17:46:00 +0000
+- [7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100](https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/) - Thu, 31 Dec 2026 17:38:07 +0000
+- [John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’](https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/) - Thu, 31 Dec 2026 16:48:35 +0000
