@@ -1,9 +1,11 @@
 # Bienes raíces diario
 
-Actualizado: 2026-12-30 21:27 UTC (11:15 AM AST)
+Actualizado: 2026-12-31 21:25 UTC (11:15 AM AST)
 
 Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
 
+- [How We’d Invest $100,000 TODAY in Real Estate (Would We?) w/One Rental at a Time](https://www.biggerpockets.com/blog/on-the-market-491)
+  - Publicado: Thu, 31 Dec 2026 12:00:44 +0000
 - [Morgan Housel: This Simple “System” Makes You Wealthy](https://www.biggerpockets.com/blog/real-estate-1376)
   - Publicado: Wed, 30 Dec 2026 12:00:53 +0000
 - [The Easiest Way to Buy 10 Rentals (Stack Method)](https://www.biggerpockets.com/blog/rookie-816)
@@ -32,5 +34,3 @@ Fuente: BiggerPockets Blog — https://www.biggerpockets.com/blog/feed
   - Publicado: Mon, 21 Dec 2026 19:38:07 +0000
 - [Making $6,000+/Month from Small Multifamily Units (In Only 5 Years)](https://www.biggerpockets.com/blog/real-estate-1372)
   - Publicado: Mon, 21 Dec 2026 12:00:41 +0000
-- [From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)](https://www.biggerpockets.com/blog/rookie-812)
-  - Publicado: Mon, 21 Dec 2026 12:00:18 +0000
