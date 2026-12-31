@@ -1,9 +1,17 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-30 22:05 UTC (12:15 PM AST)
+Actualizado: 2026-12-31 21:52 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [The best ski resorts in the US for your next trip to the slopes](https://thepointsguy.com/hotel/best-ski-resorts-in-the-us/)
+  - Publicado: 2026-12-31T18:01:26.238Z
+- [This app pays you to walk. Here's how it works](https://thepointsguy.com/loyalty-programs/weward-how-to-get-paid-to-walk/)
+  - Publicado: 2026-12-31T16:01:12.419Z
+- [The best airport amenities of 2026](https://thepointsguy.com/guide/2026-best-airport-amenities/)
+  - Publicado: 2026-12-31T14:01:10.927Z
+- [New year, new approach: How to choose your best credit card strategy for 2027](https://thepointsguy.com/credit-cards/new-year-credit-card-inventory-strategies/)
+  - Publicado: 2026-12-31T13:01:21.831Z
 - [How credit cards can help you kick off your New Year’s resolutions](https://thepointsguy.com/credit-cards/best-card-pair-with-new-years-resolution/)
   - Publicado: 2026-12-30T19:01:05.333Z
 - [Lufthansa Miles & More: How to earn and redeem rewards, elite status and more](https://thepointsguy.com/loyalty-programs/lufthansa-miles-and-more/)
@@ -26,11 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-29T14:00:42.699Z
 - [3 unexpected reasons this was one of my best business-class flights yet](https://thepointsguy.com/guide/best-business-class-flight-for-sleep/)
   - Publicado: 2026-12-29T13:01:15.310Z
-- [How many credit cards should you have?](https://thepointsguy.com/credit-cards/how-many-credit-cards-should-you-have/)
-  - Publicado: 2026-12-28T19:00:22.000Z
-- [Nor'easter snarls holiday air travel, disrupts more than 6,600 flights](https://thepointsguy.com/news/airline-cancelations-delays-winter-week-flights/)
-  - Publicado: 2026-12-28T17:09:20.000Z
-- [13 great European destinations to visit in winter](https://thepointsguy.com/travel/great-european-winter-destinations/)
-  - Publicado: 2026-12-28T17:00:54.603Z
-- [Skip the lounge: The best dinosaur displays at US airports](https://thepointsguy.com/news/dinosaurs-us-airports/)
-  - Publicado: 2026-12-28T16:00:30.932Z
