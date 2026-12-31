@@ -1,9 +1,23 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-30 20:44 UTC (10:15 AM AST)
+Actualizado: 2026-12-31 20:54 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [These were the coolest, wildest, and strangest non-car electric vehicles I tested this year](https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/)
+  - Publicado: Thu, 31 Dec 2026 13:55:47 +0000
+- [MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven](https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/)
+  - Publicado: Thu, 31 Dec 2026 13:52:56 +0000
+- [Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make](https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/)
+  - Publicado: Thu, 31 Dec 2026 12:47:08 +0000
+- [China just rolled out a massive 25 MW offshore wind turbine](https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/)
+  - Publicado: Wed, 30 Dec 2026 23:13:41 +0000
+- [BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028](https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/)
+  - Publicado: Wed, 30 Dec 2026 22:33:44 +0000
+- [Podcast: our predictions in electrification in 2027](https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/)
+  - Publicado: Wed, 30 Dec 2026 22:07:08 +0000
+- [Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version](https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/)
+  - Publicado: Wed, 30 Dec 2026 22:00:00 +0000
 - [EV predictions for 2027: China nears 90%, US bets on Ford and Rivian](https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2/)
   - Publicado: Wed, 30 Dec 2026 20:16:08 +0000
 - [Toyota’s next Yaris could become an affordable EV](https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev/)
@@ -20,17 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Wed, 30 Dec 2026 15:36:31 +0000
 - [Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says](https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/)
   - Publicado: Wed, 30 Dec 2026 15:18:28 +0000
-- [Are EVs really ready for prime time? This delivery fleet is putting that to the test](https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test/)
-  - Publicado: Wed, 30 Dec 2026 13:54:50 +0000
-- [I found the perfect bike light for e-bike riders who forget to turn on their lights](https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/)
-  - Publicado: Wed, 30 Dec 2026 13:21:12 +0000
-- [Reefer madness: Aussie double-reefer road train gets going with electric power](https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/)
-  - Publicado: Wed, 30 Dec 2026 13:04:11 +0000
-- [E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS](https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/)
-  - Publicado: Wed, 30 Dec 2026 12:19:42 +0000
-- [300 XCMG autonomous, battery-swapping haul trucks get trucks to work](https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/)
-  - Publicado: Wed, 30 Dec 2026 01:47:41 +0000
-- [First-ever STIHL electric snow blower clears a 10 car driveway on a single charge](https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/)
-  - Publicado: Wed, 30 Dec 2026 01:08:20 +0000
-- [BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action](https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/)
-  - Publicado: Tue, 29 Dec 2026 23:11:24 +0000
