@@ -1,14 +1,14 @@
-# Música diaria - 2026-12-31
+# Música diaria - 2027-01-01
 
 Fuente: https://www.billboard.com/feed/
 
-- [NHL Winter Classic 2026: Here’s Where to Watch Colorado Avalanche vs. Utah Mammoth Live Online Free](https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/) - Thu, 31 Dec 2026 21:00:00 +0000
-- [Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists](https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/) - Thu, 31 Dec 2026 20:54:43 +0000
-- [The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’](https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/) - Thu, 31 Dec 2026 20:23:19 +0000
-- [ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch](https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/) - Thu, 31 Dec 2026 19:34:16 +0000
-- [The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum](https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/) - Thu, 31 Dec 2026 19:03:58 +0000
-- [Madonna Reflects on ‘Confessions II’ Era in Star-Studded Year-End Recap: ‘I Burned 2026 to the Ground!’](https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/) - Thu, 31 Dec 2026 19:02:10 +0000
-- [Zara Larsson Addresses Street Fight Rumors After Video Goes Viral](https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/) - Thu, 31 Dec 2026 18:06:53 +0000
-- [Billboard’s Music Industry Events Calendar](https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/) - Thu, 31 Dec 2026 17:46:00 +0000
-- [7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100](https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/) - Thu, 31 Dec 2026 17:38:07 +0000
-- [John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’](https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/) - Thu, 31 Dec 2026 16:48:35 +0000
+- [Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration](https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/) - Fri, 01 Jan 2027 20:49:29 +0000
+- [Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’](https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/) - Fri, 01 Jan 2027 19:15:22 +0000
+- [JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’](https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/) - Fri, 01 Jan 2027 17:55:52 +0000
+- [Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’](https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/) - Fri, 01 Jan 2027 16:13:04 +0000
+- [Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/) - Fri, 01 Jan 2027 15:00:00 +0000
+- [27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More](https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/) - Fri, 01 Jan 2027 14:00:00 +0000
+- [Alicia Keys Set to Host 2027 Grammys](https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/) - Fri, 01 Jan 2027 05:20:00 +0000
+- [Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73](https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/) - Fri, 01 Jan 2027 04:53:52 +0000
+- [Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance](https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/) - Fri, 01 Jan 2027 02:11:01 +0000
+- [Here’s Where to Watch ‘A Toast to 2026!’ Live Online for Free](https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/) - Fri, 01 Jan 2027 01:30:00 +0000
