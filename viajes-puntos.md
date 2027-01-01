@@ -1,9 +1,21 @@
 # Viajes y puntos diario
 
-Actualizado: 2026-12-31 21:52 UTC (12:15 PM AST)
+Actualizado: 2027-01-01 22:15 UTC (12:15 PM AST)
 
 Fuente: The Points Guy — https://thepointsguy.com/feed
 
+- [From snowscapes to sand dunes, these 10 national parks are better in the winter](https://thepointsguy.com/travel/national-parks-winter/)
+  - Publicado: 2027-01-01T21:01:21.510Z
+- [Discover's Q1 2027 cash-back categories are now live: Earn 5% back at grocery stores, home improvement stores and department stores.](https://thepointsguy.com/credit-cards/activate-discover-cash-back-quarterly-categories/)
+  - Publicado: 2027-01-01T19:01:40.801Z
+- [Chase Freedom Q1 categories now live: Earn 5% cash back on groceries and streaming](https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/)
+  - Publicado: 2027-01-01T17:01:36.845Z
+- [The best credit card welcome bonuses of January 2027](https://thepointsguy.com/credit-cards/limited-time-card-offers/)
+  - Publicado: 2027-01-01T15:01:03.988Z
+- [Sephora just unveiled its 2027 free birthday gifts — here's the full list](https://thepointsguy.com/news/sephora-birthday-gifts-2027/)
+  - Publicado: 2027-01-01T14:01:05.387Z
+- [Will consumers reject high airfare? 11 air travel storylines we’ll be watching in 2027](https://thepointsguy.com/guide/top-air-travel-storylines-2027/)
+  - Publicado: 2027-01-01T12:01:32.670Z
 - [The best ski resorts in the US for your next trip to the slopes](https://thepointsguy.com/hotel/best-ski-resorts-in-the-us/)
   - Publicado: 2026-12-31T18:01:26.238Z
 - [This app pays you to walk. Here's how it works](https://thepointsguy.com/loyalty-programs/weward-how-to-get-paid-to-walk/)
@@ -22,15 +34,3 @@ Fuente: The Points Guy — https://thepointsguy.com/feed
   - Publicado: 2026-12-30T15:01:28.156Z
 - [Last chance: Earn up to 200,000 bonus points with these Hilton Amex card offers](https://thepointsguy.com/credit-cards/hilton-honors-amex-current-offers/)
   - Publicado: 2026-12-30T13:01:06.792Z
-- [TSA announces 4 major PreCheck changes, significant expansion of Touchless ID](https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes/)
-  - Publicado: 2026-12-30T00:20:37.000Z
-- [The ultimate guide to credit card application restrictions](https://thepointsguy.com/credit-cards/credit-card-application-restrictions/)
-  - Publicado: 2026-12-29T19:00:32.745Z
-- [6 things to do to improve your credit score in 2027](https://thepointsguy.com/credit-cards/new-years-resolution-improve-credit/)
-  - Publicado: 2026-12-29T17:00:43.195Z
-- [11 unforgettable winter-only dining experiences at hotels around the world](https://thepointsguy.com/hotel/winter-only-dining-experiences-hotels/)
-  - Publicado: 2026-12-29T14:30:49.596Z
-- [Love it or leave it: TPG lead writer Katie Genter’s elite status plans for 2027](https://thepointsguy.com/loyalty-programs/elite-status-plans-kgenter/)
-  - Publicado: 2026-12-29T14:00:42.699Z
-- [3 unexpected reasons this was one of my best business-class flights yet](https://thepointsguy.com/guide/best-business-class-flight-for-sleep/)
-  - Publicado: 2026-12-29T13:01:15.310Z
