@@ -1,9 +1,11 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2026-12-31 20:54 UTC (10:15 AM AST)
+Actualizado: 2027-01-01 21:18 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed](https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/)
+  - Publicado: Fri, 01 Jan 2027 00:08:33 +0000
 - [These were the coolest, wildest, and strangest non-car electric vehicles I tested this year](https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/)
   - Publicado: Thu, 31 Dec 2026 13:55:47 +0000
 - [MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven](https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/)
@@ -32,5 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Wed, 30 Dec 2026 15:50:49 +0000
 - [Hyundai’s next IONIQ electric SUV is almost ready for its debut](https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/)
   - Publicado: Wed, 30 Dec 2026 15:36:31 +0000
-- [Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says](https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/)
-  - Publicado: Wed, 30 Dec 2026 15:18:28 +0000
