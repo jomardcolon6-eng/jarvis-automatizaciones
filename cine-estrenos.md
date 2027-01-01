@@ -1,9 +1,21 @@
 # Cine estrenos diario
 
-Actualizado: 2026-12-31 20:32 UTC (9:15 AM AST)
+Actualizado: 2027-01-01 20:52 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [Avengers: Doomsday Detail Suggests Doctor Doom's Original Plan For Thor Failed](https://www.slashfilm.com/2361710/avengers-doomsday-detail-doctor-doom-plan-thor-fail/)
+  - Publicado: Fri, 01 Jan 2027 18:30:43 +0000
+- [5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Jan. 1-3)](https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/)
+  - Publicado: Fri, 01 Jan 2027 17:00:00 +0000
+- [Jean Grey's MCU Age Officially Confirmed By Spider-Man: Brand New Day Screenplay](https://www.slashfilm.com/2361405/jean-grey-mcu-age-spider-man-brand-new-day-screenplay/)
+  - Publicado: Fri, 01 Jan 2027 15:00:00 +0000
+- [All 3 Seasons Of Gilligan's Island Have A New Streaming Home](https://www.slashfilm.com/2353508/gilligans-island-seasons-streaming-prime-video/)
+  - Publicado: Fri, 01 Jan 2027 14:00:00 +0000
+- [25 Years Later, Uncle Ben's Best Spider-Man Line Is Still The Greatest Superhero Quote Ever](https://www.slashfilm.com/2354066/uncle-ben-best-spider-man-line-greatest-superhero-quote/)
+  - Publicado: Fri, 01 Jan 2027 09:10:00 +0000
+- [Ahsoka Season 2 Trailer: Grand Admiral Thrawn And The Empire Strike Back](https://www.slashfilm.com/2361509/ahsoka-season-2-trailer-thrawn/)
+  - Publicado: Fri, 01 Jan 2027 02:31:02 +0000
 - [Morgan Stark Actress Lexi Rabe Reacts To Avengers: Doomsday](https://www.slashfilm.com/2360262/morgan-stark-actress-lexi-rabe-avengers-doomsday-reaction/)
   - Publicado: Thu, 31 Dec 2026 17:00:00 +0000
 - [Avengers: Secret Wars Filming Locations Tease A Battleworld Region From Marvel Comics](https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/)
@@ -22,15 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Thu, 31 Dec 2026 04:50:31 +0000
 - [Marvel Announces Two New Additions To Avengers: Doomsday's Theatrical Release](https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/)
   - Publicado: Thu, 31 Dec 2026 03:03:08 +0000
-- [Marvel's X-Men Reboot To Introduce New Versions Of Two Avengers: Doomsday Characters](https://www.slashfilm.com/2360339/marvel-x-men-reboot-new-versions-avengers-doomsday-characters-beast-gambit/)
-  - Publicado: Wed, 30 Dec 2026 19:57:05 +0000
-- [Next Star Trek Movie: First Character Details Tease An All-New Crew](https://www.slashfilm.com/2360313/next-star-trek-movie-character-details-crew/)
-  - Publicado: Wed, 30 Dec 2026 19:45:11 +0000
-- [Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel](https://www.slashfilm.com/2360076/avengers-doomsday-natasha-romanoff-tribute-marvel/)
-  - Publicado: Wed, 30 Dec 2026 16:42:20 +0000
-- [Doctor Doom's Experiments In Avengers: Doomsday Flashbacks Explained By The Directors](https://www.slashfilm.com/2359812/doctor-doom-experiments-avengers-doomsday-flashbacks-explained/)
-  - Publicado: Wed, 30 Dec 2026 14:00:00 +0000
-- [34 Years Later, Home Alone 2's Best Line Is Still The Funniest New Year's Quote](https://www.slashfilm.com/2340881/home-alone-2-best-line-funniest-new-years-quote/)
-  - Publicado: Wed, 30 Dec 2026 09:10:00 +0000
-- [Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain](https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/)
-  - Publicado: Wed, 30 Dec 2026 01:45:00 +0000
