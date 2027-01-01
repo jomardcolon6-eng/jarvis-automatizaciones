@@ -1,19 +1,19 @@
-# Deportes diario - 2026-12-31
+# Deportes diario - 2027-01-01
 
 Fuente: API pública de ESPN (https://site.api.espn.com) — respaldo, porque el RSS de ESPN no respondió desde el ejecutor de GitHub Actions
 
-- [Sources: Falcons release Pearce after 2 fights with teammate Smith](https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate) - 2026-12-31T18:06:19Z
-- [Jameis Winston is back in charge for New York's playoff push as Giants visit Cowboys](http://www.espn.com/nfl/preview?gameId=401873165) - 2026-12-31T17:38:33Z
-- [Why Ogden can't rule out Rashford leaving Man Utd in January](https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january) - 2026-12-31T17:32:44Z
-- [Jaguars host Commanders with playoff implications and a franchise first at stake](http://www.espn.com/nfl/preview?gameId=401873160) - 2026-12-31T17:27:36Z
-- [No margin for error as the Browns need a win over the Colts and help to reach playoffs](http://www.espn.com/nfl/preview?gameId=401873162) - 2026-12-31T17:18:33Z
-- [Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs](http://www.espn.com/nfl/preview?gameId=401873158) - 2026-12-31T16:40:33Z
-- [ESPN's Premier League midseason awards: Best players, worst signings, more](https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players) - 2026-12-31T16:34:03Z
-- [Source: Lightning's Nikita Kucherov willing to miss rest of season](https://www.espn.com/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season) - 2026-12-31T16:31:14Z
-- [Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up](https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today) - 2026-12-31T15:53:10Z
-- [Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026](https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics) - 2026-12-31T14:14:25Z
-- [The biggest sports moments of 2026](https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026) - 2026-12-31T14:14:18Z
-- [Daniel Farke signs new contract at high-flying Leeds United](https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united) - 2026-12-31T14:11:10Z
-- [Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino](https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino) - 2026-12-31T14:06:39Z
-- [Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus](https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league) - 2026-12-31T12:50:49Z
-- [Wysh List: How Coyotes fans feel about the Mammoth in the Winter Classic](https://www.espn.com/nhl/story/_/id/50922545/nhl-2026-27-winter-classic-utah-mammoth-arizona-coyotes-fans-relocation-wyshynski) - 2026-12-31T12:36:15Z
+- [Titans without Carnell Tate, Cor'Dale Flott vs. Steelers](https://www.espn.com/nfl/story/_/id/50939233/titans-carnell-tate-cordale-flott-vs-steelers) - 2027-01-01T18:38:06Z
+- [Bears rookie TE Roush's season now over with cut to kidney he played through](https://www.espn.com/nfl/story/_/id/50939292/lacerated-kidney-knocks-bears-rookie-te-roush-season) - 2027-01-01T18:37:42Z
+- [Falcons RB Robinson, WR London to play; no injury designation for DE Smith](https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints) - 2027-01-01T18:36:27Z
+- [Source: WR Jennings to make Commanders debut vs. Jaguars](https://www.espn.com/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars) - 2027-01-01T18:26:52Z
+- [WR CeeDee Lamb not expected to clear protocol ahead of Giants game, coach says](https://www.espn.com/nfl/story/_/id/50938742/wr-ceedee-lamb-not-expected-clear-concussion-protocol) - 2027-01-01T17:54:01Z
+- [Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs](https://www.espn.com/fantasy/basketball/story/_/id/50935472/fantasy-basketball-tips-nba-betting-picks-today) - 2027-01-01T17:29:10Z
+- [NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals) - 2027-01-01T16:41:58Z
+- [Seven big questions that will shape the NBA season in 2027](https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics) - 2027-01-01T16:32:24Z
+- [Iraola rules Van Dijk out of Liverpool's clash with Coventry](https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry) - 2027-01-01T15:32:05Z
+- [Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso](https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology) - 2027-01-01T13:00:57Z
+- [NHL Power Rankings: The top January game for all 32 teams](https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections) - 2027-01-01T12:00:19Z
+- [NHL Tonight: What to watch in the first five games of 2027](https://www.espn.com/nhl/story/_/id/50930824/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting) - 2027-01-01T11:55:43Z
+- [Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?](https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids) - 2027-01-01T10:24:28Z
+- [Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues](https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly) - 2027-01-01T09:23:37Z
+- [Canucks take road losing streak into game against the Mammoth](http://www.espn.com/nhl/preview?gameId=401893058) - 2027-01-01T09:11:41Z
