@@ -1,9 +1,16 @@
-# Aprender cine - 2026-12-31 16:48 AST
+# Aprender cine - 2027-01-01 17:11 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [The Best Advice We Got from Filmmakers Last Year](https://nofilmschool.com/best-filmmaking-advice-2026)
+- [Could This Tiny Macro LED Light Help You Better Illuminate Your Up-Close-and-Personal Shots?](https://nofilmschool.com/smallrig-rm-06b-mini-macro-photography-led-light)
+- [Every Movie That Beat 'Gone With the Wind' at the Oscars](https://nofilmschool.com/every-movie-beat-gone-with-the-wind-for-oscars)
+- [Iconic Films That Almost Had Sequels](https://nofilmschool.com/films-that-almost-had-sequels)
+- [50 Iconic Final Lines in Movie History](https://nofilmschool.com/iconic-final-lines-in-movies)
+- [101 New Year's Day Movie Ideas Across All Genres](https://nofilmschool.com/new-years-day-movie-ideas)
+- [All 6 ‘Hunger Games’ Movies, Ranked](https://nofilmschool.com/hunger-games-movies-ranked)
 - [What's Next For Christopher Nolan?](https://nofilmschool.com/whats-next-for-nolan)
-- [6 Things I Learned as a Filmmaker in 2026](https://nofilmschool.com/jo-light-first-indie-feature)
+- [6 Things I Learned as an Ultra Low-Budget Filmmaker in 2026](https://nofilmschool.com/jo-light-first-indie-feature)
 - [A Case for This Pelican Protector Carry-On Being the Best Travel Case for Videographers](https://nofilmschool.com/pelican-1510-protector-carry-on-case)
 - [50 Iconic Opening Lines in Movie History](https://nofilmschool.com/iconic-opening-lines-in-movies)
 - [Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix](https://nofilmschool.com/pixeltools-hot-splice)
@@ -15,10 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [Writing Subtext When Characters Can't Say What They Mean](https://nofilmschool.com/writing-subtext)
 - [A Glossary of Terms For Directing Your Chase Scenes](https://nofilmschool.com/directing-your-chase-scenes)
 - [Writing Habits That'll Last Past January](https://nofilmschool.com/writing-habits-past-january)
-- [This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters](https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun)
-- [Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option](https://nofilmschool.com/shape-dry-camera-bag)
-- [Don’t Be Afraid of Beating Up Your Film Negative](https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative)
-- [Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown](https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown)
-- [350 Famous Movie Quotes Everyone Should Know](https://nofilmschool.com/movie-quotes-everyone-should-know)
-- [How to Write Action Lines That Don't Slow Your Script Down](https://nofilmschool.com/action-beats-screenwriting)
-- [Classic Movies That Went Wildly Overbudget](https://nofilmschool.com/classic-overbudget-movies)
