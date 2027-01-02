@@ -1,9 +1,13 @@
 # Tecnología diaria
 
-Actualizado: 2027-01-01 20:57 UTC (9:30 AM AST)
+Actualizado: 2027-01-02 18:59 UTC (9:30 AM AST)
 
 Fuente: TechCrunch — https://techcrunch.com/feed/
 
+- [Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’](https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/)
+  - Publicado: Sat, 02 Jan 2027 18:53:25 +0000
+- [A bad week for Anthropic and privacy](https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/)
+  - Publicado: Sat, 02 Jan 2027 18:12:30 +0000
 - [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
   - Publicado: Fri, 01 Jan 2027 18:00:00 +0000
 - [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
@@ -30,7 +34,3 @@ Fuente: TechCrunch — https://techcrunch.com/feed/
   - Publicado: Wed, 30 Dec 2026 15:43:18 +0000
 - [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
   - Publicado: Wed, 30 Dec 2026 15:27:00 +0000
-- [The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/)
-  - Publicado: Wed, 30 Dec 2026 15:00:00 +0000
-- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
-  - Publicado: Wed, 30 Dec 2026 00:02:26 +0000
