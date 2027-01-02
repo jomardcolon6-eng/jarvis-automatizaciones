@@ -1,9 +1,23 @@
 # Cine estrenos diario
 
-Actualizado: 2027-01-01 20:52 UTC (9:15 AM AST)
+Actualizado: 2027-01-02 18:57 UTC (9:15 AM AST)
 
 Fuente: SlashFilm — https://www.slashfilm.com/feed/
 
+- [HBO's Harry Potter Premiere Has A Voldemort Easter Egg That Sets Up Goblet Of Fire](https://www.slashfilm.com/2360865/harry-potter-hbo-premiere-voldemort-goblet-of-fire-easter-egg-rat/)
+  - Publicado: Sat, 02 Jan 2027 18:00:00 +0000
+- [How Ahsoka Season 2 Sets Up Dave Filoni's Future Star Wars Stories](https://www.slashfilm.com/2359583/ahsoka-season-2-dave-filoni-star-wars-stories-setup-explained/)
+  - Publicado: Sat, 02 Jan 2027 17:00:00 +0000
+- [15 Best Sci-Fi TV Shows Adapted From Books, Ranked](https://www.slashfilm.com/2347915/best-sci-fi-tv-shows-adapted-books-ranked/)
+  - Publicado: Sat, 02 Jan 2027 16:10:00 +0000
+- [Sgt. Rock Director Explains What Happened To Colin Farrell's R-Rated DC Movie](https://www.slashfilm.com/2361387/sgt-rock-director-what-happened-colin-farrell-r-rated-dc-movie/)
+  - Publicado: Sat, 02 Jan 2027 16:00:00 +0000
+- [Marvel Officially Confirms Its Plans For MCU Output After Avengers: Secret Wars](https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/)
+  - Publicado: Sat, 02 Jan 2027 15:00:00 +0000
+- [Why Avengers: Doomsday's Directors Ignores Marvel Criticism On Social Media](https://www.slashfilm.com/2358632/why-avengers-doomsday-directors-ignore-marvel-criticism-social-media/)
+  - Publicado: Sat, 02 Jan 2027 14:00:00 +0000
+- [20 Years Later, Gusteau's Best Ratatouille Line Is Still The Greatest Pixar Quote Ever](https://www.slashfilm.com/2357195/gusteau-best-ratatouille-line-greatest-pixar-quote/)
+  - Publicado: Sat, 02 Jan 2027 09:10:00 +0000
 - [Avengers: Doomsday Detail Suggests Doctor Doom's Original Plan For Thor Failed](https://www.slashfilm.com/2361710/avengers-doomsday-detail-doctor-doom-plan-thor-fail/)
   - Publicado: Fri, 01 Jan 2027 18:30:43 +0000
 - [5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Jan. 1-3)](https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/)
@@ -20,17 +34,3 @@ Fuente: SlashFilm — https://www.slashfilm.com/feed/
   - Publicado: Thu, 31 Dec 2026 17:00:00 +0000
 - [Avengers: Secret Wars Filming Locations Tease A Battleworld Region From Marvel Comics](https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/)
   - Publicado: Thu, 31 Dec 2026 15:49:53 +0000
-- [Alien: Romulus Sequel Gets A Disappointing Update From Rain Actress Cailee Spaeny](https://www.slashfilm.com/2360975/alien-romulus-sequel-update-rain-actress-cailee-spaeny/)
-  - Publicado: Thu, 31 Dec 2026 15:21:05 +0000
-- [Avengers: Doomsday Photo Shows Robert Downey Jr. As Doctor Doom Before His Accident](https://www.slashfilm.com/2360122/avengers-doomsday-photo-robert-downey-jr-doctor-doom-before-accident/)
-  - Publicado: Thu, 31 Dec 2026 13:00:00 +0000
-- [Big Changes Are Coming To Harry Potter In 2027](https://www.slashfilm.com/2360835/harry-potter-2027-changes-explained/)
-  - Publicado: Thu, 31 Dec 2026 12:36:01 +0000
-- [37 Years Later, When Harry Met Sally's Line Remains The Greatest New Year's Eve Quote](https://www.slashfilm.com/2351056/when-harry-met-sally-line-greatest-new-years-eve-quote/)
-  - Publicado: Thu, 31 Dec 2026 09:10:00 +0000
-- [Original Doctor Doom Actor Shares BTS Photos From Avengers: Doomsday Throne Room Set](https://www.slashfilm.com/2360771/original-doctor-doom-actor-avengers-doomsday-throne-room-set-photos/)
-  - Publicado: Thu, 31 Dec 2026 05:40:01 +0000
-- [Bradley Cooper's G.I. Joe Reboot Will Bring Back An Iconic Franchise Villain](https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/)
-  - Publicado: Thu, 31 Dec 2026 04:50:31 +0000
-- [Marvel Announces Two New Additions To Avengers: Doomsday's Theatrical Release](https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/)
-  - Publicado: Thu, 31 Dec 2026 03:03:08 +0000
