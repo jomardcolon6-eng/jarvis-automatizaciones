@@ -1,14 +1,14 @@
-# Música diaria - 2027-01-01
+# Música diaria - 2027-01-02
 
 Fuente: https://www.billboard.com/feed/
 
+- [Rose Bowl 2026: Here’s Where to Watch Texas Longhorns vs. Wake Forest Demon Deacons Live Online Free](https://www.billboard.com/culture/product-recommendations/rose-bowl-2026-watch-college-football-game-live-online-free-1236411975/) - Sat, 02 Jan 2027 19:00:00 +0000
+- [Abraham Vazquez, Corridos Tumbados Singer-Songwriter Signed to Double P Records, Dies at 28](https://www.billboard.com/music/latin/abraham-vazquez-death-corridos-tumbados-singer-dies-1236415985/) - Sat, 02 Jan 2027 18:41:14 +0000
+- [A Timeline of Gracie Abrams & Paul Mescal’s Relationship](https://www.billboard.com/lists/gracie-abrams-paul-mescal-relationship-timeline/) - Sat, 02 Jan 2027 18:23:21 +0000
+- [Gracie Abrams and Paul Mescal Are Engaged](https://www.billboard.com/music/music-news/gracie-abrams-paul-mescal-engaged-1236415977/) - Sat, 02 Jan 2027 18:14:14 +0000
+- [Jamie Miller Earns First No. 1 of 2027 on U.K. Singles Chart With ‘Babydoll’](https://www.billboard.com/music/rb-hip-hop/jamie-miller-first-2027-uk-chart-number-one-babydoll-1236415972/) - Sat, 02 Jan 2027 17:02:29 +0000
+- [Dolly Parton Is the 2027 Rose Parade’s Posthumous Grand Marshal: Here’s How to Watch the Annual Event Free Online](https://www.billboard.com/culture/product-recommendations/2027-pasadena-rose-parade-how-to-watch-free-online-1236414892/) - Sat, 02 Jan 2027 14:00:00 +0000
+- [Looking Ahead: A Release Calendar of Upcoming Albums in 2027](https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/) - Fri, 01 Jan 2027 23:52:28 +0000
+- [First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives](https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/) - Fri, 01 Jan 2027 23:28:46 +0000
 - [Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration](https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/) - Fri, 01 Jan 2027 20:49:29 +0000
 - [Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’](https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/) - Fri, 01 Jan 2027 19:15:22 +0000
-- [JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’](https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/) - Fri, 01 Jan 2027 17:55:52 +0000
-- [Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’](https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/) - Fri, 01 Jan 2027 16:13:04 +0000
-- [Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music](https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/) - Fri, 01 Jan 2027 15:00:00 +0000
-- [27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More](https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/) - Fri, 01 Jan 2027 14:00:00 +0000
-- [Alicia Keys Set to Host 2027 Grammys](https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/) - Fri, 01 Jan 2027 05:20:00 +0000
-- [Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73](https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/) - Fri, 01 Jan 2027 04:53:52 +0000
-- [Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance](https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/) - Fri, 01 Jan 2027 02:11:01 +0000
-- [Here’s Where to Watch ‘A Toast to 2026!’ Live Online for Free](https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/) - Fri, 01 Jan 2027 01:30:00 +0000
