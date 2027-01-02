@@ -1,11 +1,15 @@
-# Cripto noticias - 2027-01-01
+# Cripto noticias - 2027-01-02
 
 Fuente: https://cointelegraph.com/rss
 
-- [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 17:53:39 +0000
+- [AI meets crypto in 2027: Beyond the hype, where is the demand?](https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 16:36:46 +0000
+- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 14:15:41 +0000
+- [Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction](https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 16:28:27 +0000
+- [December crypto hack losses fall 25% to $206M, PeckShield says](https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 16:28:27 +0000
+- [China proposes AI law requiring companies to keep systems under control](https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 16:28:27 +0000
+- [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Sat, 02 Jan 2027 16:28:27 +0000
 - [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 16:42:30 +0000
 - [US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 16:32:22 +0000
-- [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 13:54:57 +0000
 - [Bitcoin starts 2027 below $50K as economist warns of familiar risks](https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 16:32:22 +0000
 - [Relay halts services as 2027 kicks off with suspected $11M exploit](https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 16:32:22 +0000
 - [Crypto’s New Year’s resolutions: What industry leaders want to see in 2027](https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 01:01:00 +0000
@@ -13,7 +17,3 @@ Fuente: https://cointelegraph.com/rss
 - [Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk](https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Fri, 01 Jan 2027 01:01:00 +0000
 - [A serial hacker? Bittensor attacker’s wallets linked to 19 incidents](https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:39:43 +0000
 - [Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock](https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:39:49 +0000
-- [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:39:38 +0000
-- [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:39:38 +0000
-- [Bitcoin dev stands by Waystone compromise despite NSA warning](https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:39:49 +0000
-- [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) - Thu, 31 Dec 2026 15:38:54 +0000
