@@ -1,7 +1,8 @@
-# Aprender cine - 2027-01-01 17:11 AST
+# Aprender cine - 2027-01-02 15:14 AST
 
 Fuente: https://nofilmschool.com/rss.xml
 
+- [Save Big on These PNY Internal SSDs for Your Media Storage Needs](https://nofilmschool.com/pny-internal-ssds)
 - [The Best Advice We Got from Filmmakers Last Year](https://nofilmschool.com/best-filmmaking-advice-2026)
 - [Could This Tiny Macro LED Light Help You Better Illuminate Your Up-Close-and-Personal Shots?](https://nofilmschool.com/smallrig-rm-06b-mini-macro-photography-led-light)
 - [Every Movie That Beat 'Gone With the Wind' at the Oscars](https://nofilmschool.com/every-movie-beat-gone-with-the-wind-for-oscars)
@@ -21,4 +22,3 @@ Fuente: https://nofilmschool.com/rss.xml
 - [Glenn Close's 7 Most Transformative Film Roles Over the Years](https://nofilmschool.com/glenn-close-transformative-film-roles)
 - [Writing Subtext When Characters Can't Say What They Mean](https://nofilmschool.com/writing-subtext)
 - [A Glossary of Terms For Directing Your Chase Scenes](https://nofilmschool.com/directing-your-chase-scenes)
-- [Writing Habits That'll Last Past January](https://nofilmschool.com/writing-habits-past-january)
