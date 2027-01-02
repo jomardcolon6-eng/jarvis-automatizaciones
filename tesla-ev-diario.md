@@ -1,9 +1,11 @@
 # Tesla y autos eléctricos diario
 
-Actualizado: 2027-01-01 21:18 UTC (10:15 AM AST)
+Actualizado: 2027-01-02 19:23 UTC (10:15 AM AST)
 
 Fuente: Electrek — https://electrek.co/feed/
 
+- [Tesla (TSLA) Q4 2026 deliveries hit record 511,037, beating estimates](https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record/)
+  - Publicado: Sat, 02 Jan 2027 15:13:42 +0000
 - [2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed](https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/)
   - Publicado: Fri, 01 Jan 2027 00:08:33 +0000
 - [These were the coolest, wildest, and strangest non-car electric vehicles I tested this year](https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/)
@@ -32,5 +34,3 @@ Fuente: Electrek — https://electrek.co/feed/
   - Publicado: Wed, 30 Dec 2026 16:08:42 +0000
 - [China revives EV subsidies of nearly $2,000 and cuts off gas cars](https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/)
   - Publicado: Wed, 30 Dec 2026 15:50:49 +0000
-- [Hyundai’s next IONIQ electric SUV is almost ready for its debut](https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/)
-  - Publicado: Wed, 30 Dec 2026 15:36:31 +0000
